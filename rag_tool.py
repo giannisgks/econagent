@@ -172,7 +172,7 @@ class RAGTool:
                     "repec_handle": meta["repec_handle"],
                     "authors": meta["authors"],
                     "chunk_idx": meta["chunk_idx"],
-                    "score": 1 - dist, # Similarity score
+                    "score": float(1 - dist), # Similarity score
                     "source": "vector"
                 })
 
@@ -187,7 +187,7 @@ class RAGTool:
         for idx in top_n_idx:
             if bm25_scores[idx] > 0: # Only include if there's a keyword match
                 hit = self.bm25_docs[idx].copy()
-                hit["score"] = bm25_scores[idx]
+                hit["score"] = float(bm25_scores[idx])
                 hit["source"] = "bm25"
                 bm25_hits.append(hit)
 

@@ -65,8 +65,16 @@ Question: "{state['original_question']}"
 Output ONLY a JSON list of strings."""
 
     response = llm.invoke([HumanMessage(content=prompt)])
-    queries = extract_json_list(response.content) or [state['original_question']]
+    raw_queries = extract_json_list(response.content) or [state['original_question']]
     
+    # Ensure all queries are strings (sometimes models return dicts)
+    queries = []
+    for q in raw_queries:
+        if isinstance(q, dict):
+            queries.append(next(iter(q.values())) if q.values() else str(q))
+        else:
+            queries.append(str(q))
+            
     return {"queries_to_search": queries, "is_out_of_scope": False}
 
 def retriever_evaluator_node(state: AgentState):
@@ -157,8 +165,9 @@ if __name__ == "__main__":
     
     print(f"Starting Agentic RAG Pipeline with {OLLAMA_MODEL}...\\n")
     
-    # Run the graph
-    final_state = app.invoke(initial_state)
+    # Run the graph with a thread_id (required for memory)
+    config = {"configurable": {"thread_id": "test_run"}}
+    final_state = app.invoke(initial_state, config=config)
     
     print("\\n=======================================================")
     print("FINAL ANSWER:")
