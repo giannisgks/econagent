@@ -97,11 +97,22 @@ def synthesizer_node(state: AgentState):
     if state.get("is_out_of_scope"): return state
     
     print("--- [Synthesizer] Generating final answer ---")
+    
+    if not state.get('retrieved_documents'):
+         return {"final_answer": "I'm sorry, but I couldn't find any relevant research papers in my database to answer your question accurately."}
+
     passages = [f"TITLE: {h['title']}\n[ID: {h['repec_handle']}]\n{h['text']}" for h in state['retrieved_documents']]
     context = "\n\n".join(passages)
     
     prompt = f"""You are an economics research assistant. 
-Use the context below to answer the user's question. 
+Your primary goal is to answer the user's question using ONLY the provided research paper abstracts.
+
+STRICT INSTRUCTIONS:
+1. If the context does not contain enough information to provide a clear and accurate answer, you MUST explicitly state: "I'm sorry, but the provided research papers do not contain enough information to answer this question."
+2. DO NOT make up information or use outside knowledge.
+3. If relevant information is found, summarize the findings and cite the paper using its ID, e.g., [ID: repec:123].
+4. Maintain a professional academic tone.
+
 Context:
 {context}
 
