@@ -42,7 +42,7 @@ The RAG pipeline is implemented in `rag_tool.py` as a reusable tool for the agen
 - **Hybrid Search:** Combines **Vector Search** (ChromaDB) with **Keyword Search (BM25)**. This ensures that the system catches specific academic terms even if the embeddings are slightly off.
 - **Embedding Model:** `sentence-transformers/all-MiniLM-L6-v2` (local).
 - **Vector Store:** `ChromaDB` (persistent).
-- **Chunking Strategy:** `RecursiveCharacterTextSplitter` with a chunk size of 500 characters and an overlap of 50 characters.
+- **Chunking Strategy:** `RecursiveCharacterTextSplitter` with a chunk size of 3000 characters (~750 tokens) and an overlap of 400 characters (~100 tokens), aligned with assignment recommendations for optimal context preservation.
 - **Deduplication:** Papers are indexed using their unique **RePEc handles** to prevent duplicate entries and ensure correct citations.
 
 ## 4. Agent Implementation

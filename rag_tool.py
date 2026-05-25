@@ -13,9 +13,9 @@ class RAGTool:
         self.chroma_path = Path(chroma_path)
         self.collection_name = collection_name
         
-        # Chunking settings
-        self.chunk_size = 500
-        self.chunk_overlap = 50
+        # Chunking settings (Aligned with assignment: ~750 tokens)
+        self.chunk_size = 3000  # Approx 750 tokens
+        self.chunk_overlap = 400 # Approx 100 tokens
         
         # Initialize embedding function
         self.embedding_fn = SentenceTransformerEmbeddingFunction(model_name="all-MiniLM-L6-v2")
