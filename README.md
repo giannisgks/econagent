@@ -52,6 +52,3 @@ Start the web application:
 python3 app.py
 ```
 Open your browser and navigate to **`http://localhost:8000`**.
-
-## 📄 Project Report
-For a detailed breakdown of the architecture, challenges, and evaluation, see the [PROJECT_REPORT.md](PROJECT_REPORT.md).
