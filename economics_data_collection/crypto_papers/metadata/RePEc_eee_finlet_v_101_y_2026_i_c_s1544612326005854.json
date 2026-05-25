@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Finance Research Letters",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/finlet.html",
+    "handle": "repec:eee:finlet"
+  },
+  "status": "valid",
+  "handle": "repec:eee:finlet:v:101:y:2026:i:c:s1544612326005854",
+  "author": "Wang, Gefei & Liang, Yinhe",
+  "doi": "10.1016/j.frl.2026.110056",
+  "link": "https://ideas.repec.org/a/eee/finlet/v101y2026ics1544612326005854.html",
+  "abstract": "This study examines the effects of relaxing internal migration restrictions on household financial behavior in China. By exploiting temporal and spatial variations in the implementation of the 2014 hukou reform across prefectures, we find that the reform significantly increases the likelihood of migrant households holding risky financial assets. Mechanism analysis indicates that the expansion of social insurance and improvements in financial literacy contribute to increased participation in risky financial assets among migrant households. The findings demonstrate that inclusive hukou policies not only facilitate social integration but also promote financial inclusion by reducing institutional barriers. However, the policies tend to benefit more advantaged migrants, exacerbating inequality within the group.",
+  "keywords": "Hukou reform; Financial participation; Migration; Financial Inclusion; China",
+  "jel": "G11 J61 D10",
+  "bibliographic": {
+    "handle": "eee:finlet:v:101:y:2026:i:c:s1544612326005854",
+    "title": "Relaxing migration barriers and household financial participation: evidence from China",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 101,
+    "download": "3"
+  },
+  "extracted_title": "Relaxing migration barriers and household financial participation: evidence from China"
+}

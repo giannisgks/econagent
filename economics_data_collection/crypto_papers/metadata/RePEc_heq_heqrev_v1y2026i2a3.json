@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Hequation Review",
+    "publisher": "Hequation",
+    "link": "https://ideas.repec.org/s/heq/heqrev.html",
+    "handle": "repec:heq:heqrev"
+  },
+  "status": "valid",
+  "handle": "repec:heq:heqrev:v1y2026i2a3",
+  "author": "Olaniyi Evans",
+  "doi": "10.6084/m9.figshare.32354496",
+  "link": "https://ideas.repec.org/a/heq/heqrev/v1y2026i2a3.html",
+  "abstract": "As of mid-2026, only 16 of 54 African states have launched national AI strategies, while the European Union, Singapore, and Brazil have operationalised or near-finalised binding risk-based regulatory frameworks. This article analyses the structural divergence in global AI governance architectures, examines Nigeria's emerging high-risk licensing regime as Africa's most advanced statutory response, and evaluates the investment and compliance implications for businesses operating across jurisdictions of asymmetric regulatory intensity. Using comparative regulatory analysis, the article argues that the 2025-2026 window is decisive: delay in African statutory action increases compliance-cost importation and reduces regulatory sovereignty for a generation.",
+  "keywords": "AI governance; regulatory convergence; African Union; EU AI Act; Nigeria; risk classification; compl",
+  "jel": "O33 O55 K20 L86 D73 O38",
+  "bibliographic": {
+    "handle": "heq:heqrev:v1y2026i2a3",
+    "title": "Risk Classification, Regulatory Sovereignty, and Africa's Decisive Window in Global AI Governance",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "13-18",
+    "journal": null,
+    "volume": 1,
+    "download": "2"
+  },
+  "extracted_title": "Risk Classification, Regulatory Sovereignty, and Africa's Decisive Window in Global AI Governance"
+}

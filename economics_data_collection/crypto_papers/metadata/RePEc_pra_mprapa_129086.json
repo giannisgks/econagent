@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "MPRA Paper",
+    "publisher": "University Library of Munich, Germany",
+    "link": "https://ideas.repec.org/s/pra/mprapa.html",
+    "handle": "repec:pra:mprapa"
+  },
+  "status": "valid",
+  "handle": "repec:pra:mprapa:129086",
+  "author": "Fujii, Yuki",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/pra/mprapa/129086.html",
+  "abstract": "This paper formalises, through the concept of user cost, the structural isomorphism between the depreciation rate δ of health capital in Grossman (1972) and the demurrage rate µ in the Gesell (1916) tradition. This isomorphism is termed the Depreciation–Demurrage Equivalence; the δ-µ matching principle is used as a derivative term denoting its normative content. The central result, Proposition 1, establishes that, under µ = δ, the canonical user-cost rate components r + δ (Grossman/Jorgenson type) and r + µ coincide to first order—and that, under a discrete-time gross-up normalization, substituting µ = δ yields the conditional identity (r + µ)/(1 − µ) = (r + δ)/(1 − δ) (see §5.1 of the manuscript). This delivers coherence in the time structure of the local arbitrage condition for health investment; it does not constitute a complete proof of dynamic general-equilibrium efficiency, since establishing the absence of allocative distortions in general equilibrium requires an explicit model of household problems, firm behaviour, exchange markets, the government budget, price determination, and income effects, an analysis that is deferred to a companion paper. Under µ = δ, the steady-state balance M* = p_I · H* and the self-financing condition µ · M* = F (an accounting equality between the demurrage flow and the new-issuance flow) hold (Theorem 5, Corollary 5.1). This paper formalises this structure as a six-axiom system together with associated propositions, theorems, and conjectures. The principle provides a theoretical foundation for the self-financing design of healthcare financing in the nominal accounting sense: a demurrage-currency arrangement, by aligning the duration of the benefit period of health-care provision (the depreciation rate of health capital) with that of the financing repayment horizon (the demurrage rate of currency), offers a formal accounting route for aligning the time structure of healthcare benefits and financing burdens, and a path for reconcil",
+  "keywords": "delta-mu matching principle; Depreciation-Demurrage equivalence; health capital; health depreciation",
+  "jel": "D91 E40 E42 E52 E58 E62 E63 H51 I12 J11",
+  "bibliographic": {
+    "handle": "pra:mprapa:129086",
+    "title": "The Depreciation‒Demurrage Equivalence: A User Cost and Self- Financing Theory of Health Capital and Money",
+    "creationdate": "10 May 2026",
+    "revisiondate": "",
+    "number": "129086",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "The Depreciation‒Demurrage Equivalence: A User Cost and Self- Financing Theory of Health Capital and Money"
+}

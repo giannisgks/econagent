@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Paper Series",
+    "publisher": "Gaidar Institute for Economic Policy",
+    "link": "https://ideas.repec.org/s/gai/rpaper.html",
+    "handle": "repec:gai:rpaper"
+  },
+  "status": "valid",
+  "handle": "repec:gai:rpaper:rpaper-2003-58p-1566",
+  "author": "Sergey Drobyshevsky & Anna Kozlovskaya & D. Levchenko & S. Ponomarenko & Pavel Trunin & Sergey Chetverikov",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/gai/rpaper/rpaper-2003-58p-1566.html",
+  "abstract": "This study conducts an empirical analysis of the impact of monetary policy on real output in",
+  "keywords": "monetary policy",
+  "jel": "E51 E52 E58",
+  "bibliographic": {
+    "handle": "gai:rpaper:rpaper-2003-58p-1566",
+    "title": "A comparative analysis of monetary policy in transition economies",
+    "year": 2003,
+    "month": null,
+    "issue": "58P",
+    "pages": "244-244",
+    "journal": null,
+    "volume": null,
+    "download": "2"
+  },
+  "extracted_title": "A comparative analysis of monetary policy in transition economies"
+}

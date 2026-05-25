@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20526",
+  "author": "Campante, Filipe & Durante, Ruben & Hagemeister, Felix & Sen, Ananya",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20526.html",
+  "abstract": "We study how AI-generated misinformation affects demand for trustworthy news, using data from a field experiment by a major German outlet, SÃ¼ddeutsche Zeitung (SZ). Readers were randomly assigned to a treatment highlighting the challenge of distinguishing real from AI-generated images. The treatment raised concern with misinformation (0.3 s.d.) and reduced trust in news (0.1 s.d.), including SZ. Importantly, it affected post-survey browsing behavior: daily visits to SZ digital content rose by 2.5% in the immediate aftermath of the treatment. Moreover, we find that subscriber retention increased by 1.1% after five months, corresponding to about a one-third drop in attrition rate. Results are consistent with a model where the relative value of trustworthy news sources increases with the prevalence of misinformation, which may thus boost engagement with those sources even while lowering trust in news content.",
+  "keywords": "Generative AI; Misinformation; News media; Trust",
+  "jel": "D12 L82 L86",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20526",
+    "title": "GenAI Misinformation, Trust, and News Consumption: Evidence from a Field Experiment",
+    "creationdate": "Aug 2025",
+    "revisiondate": "",
+    "number": "20526",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Aug"
+  },
+  "extracted_title": "GenAI Misinformation, Trust, and News Consumption: Evidence from a Field Experiment"
+}

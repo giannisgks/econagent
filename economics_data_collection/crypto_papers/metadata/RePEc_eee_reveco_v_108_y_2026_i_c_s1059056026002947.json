@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026002947",
+  "author": "Li, Xinming & Wang, Yixuan & Jiang, Zixin & Zhang, Xiaolin",
+  "doi": "10.1016/j.iref.2026.105181",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026002947.html",
+  "abstract": "In light of the accelerated efforts by global monetary authorities to establish digital currencies, central bank digital currencies (CBDCs) are impacting banks' intermediary functions and profitability. This paper uses bank-level data from 43 countries between 2017 and 2022, combined with a central bank CBDC stance index based on official statements, to examine how CBDC development affects bank profitability. The study finds that a more positive stance by central banks toward CBDCs can significantly improve banks' net interest margin (NIM). To cope with increasingly fierce deposit competition, banks will raise deposit rates to retain funds, but this will also lead to higher lending rates. This research provides a new perspective on the integration of sovereign digital currencies with traditional financial intermediaries.",
+  "keywords": "Central bank digital currencies; Net interest margin; Financing costs",
+  "jel": "E42 E58 G28",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026002947",
+    "title": "Central bank digital currencies and bank net interest margin",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Central bank digital currencies and bank net interest margin"
+}

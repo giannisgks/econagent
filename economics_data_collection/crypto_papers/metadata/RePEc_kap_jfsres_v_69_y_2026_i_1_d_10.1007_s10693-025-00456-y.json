@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Services Research",
+    "publisher": "Springer;Western Finance Association",
+    "link": "https://ideas.repec.org/s/kap/jfsres.html",
+    "handle": "repec:kap:jfsres"
+  },
+  "status": "valid",
+  "handle": "repec:kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00456-y",
+  "author": "Valentina Hartarska & Kerda Varaku & Robin Sickles",
+  "doi": "10.1007/s10693-025-00456-y",
+  "link": "https://ideas.repec.org/a/kap/jfsres/v69y2026i1d10.1007_s10693-025-00456-y.html",
+  "abstract": " Microfinance institutions (MFIs) expand financial inclusion by providing credit and savings services to low-income households excluded from formal finance. Because the poor face multiple needs, many MFIs offer “plus” services—either financial (e.g., insurance, remittances) or nonfinancial (e.g., education, business training, health promotion, gender empowerment). We use a doubly robust, random-forest–based approach to obtain semiparametrically efficient estimates of the average treatment effect (ATE), estimating the ATE of each plus service on both outreach (social mission) and financial performance, while accounting for heterogeneity in MFI characteristics and operating environments. The results show that nonfinancial plus services enable MFIs to both deepen and broaden outreach. By contrast, MFIs that add only financial plus products serve fewer and less-poor clients, consistent with mission drift. The policy implications are that, to advance financial inclusion, stakeholders should prioritize nonfinancial ‘plus’ services and be cautious about promoting only bank-like financial products.",
+  "keywords": "Microfinance institutions; Microfinance plus; Machine learning; ATE",
+  "jel": "G21 O1 F3",
+  "bibliographic": {
+    "handle": "kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00456-y",
+    "title": "The Effect of “Plus” Services in Microfinance: A Doubly Robust Machine Learning Approach",
+    "year": 2026,
+    "month": "April",
+    "issue": "1",
+    "pages": "17-38",
+    "journal": null,
+    "volume": 69,
+    "download": "3"
+  },
+  "extracted_title": "The Effect of “Plus” Services in Microfinance: A Doubly Robust Machine Learning Approach"
+}

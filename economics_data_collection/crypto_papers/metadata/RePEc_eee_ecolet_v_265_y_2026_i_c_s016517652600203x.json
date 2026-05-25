@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Economics Letters",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/ecolet.html",
+    "handle": "repec:eee:ecolet"
+  },
+  "status": "valid",
+  "handle": "repec:eee:ecolet:v:265:y:2026:i:c:s016517652600203x",
+  "author": "He, Yi-Ting & Huang, Po-Chao & Ko, Kuan-Cheng & Lo, Wen-Chi",
+  "doi": "10.1016/j.econlet.2026.113009",
+  "link": "https://ideas.repec.org/a/eee/ecolet/v265y2026ics016517652600203x.html",
+  "abstract": "The maturity premium, a newly proposed anomaly, characterizes higher returns of stocks adopting more long-term debt. Motivated by the stylized facts of declines in the use and dispersion in long-term debt for the U.S. companies, we hypothesize that the maturity premium has attenuated in recent periods. Applying Bai and Perron’s (1998) structural-change test, we detect one structural break at June 2000. The abnormal maturity premium is significant before this date but becomes insignificant afterwards. Our results are robust to different factor models and the concentration of the smallest firms.",
+  "keywords": "Corporate debt maturity; Maturity premium; Structural-change test; Factor models",
+  "jel": "G11 G12 G14",
+  "bibliographic": {
+    "handle": "eee:ecolet:v:265:y:2026:i:c:s016517652600203x",
+    "title": "Has the maturity premium attenuated over time?",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 265,
+    "download": "3"
+  },
+  "extracted_title": "Has the maturity premium attenuated over time?"
+}

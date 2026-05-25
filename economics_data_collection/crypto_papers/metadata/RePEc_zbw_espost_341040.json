@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "EconStor Open Access Articles and Book Chapters",
+    "publisher": "ZBW - Leibniz Information Centre for Economics",
+    "link": "https://ideas.repec.org/s/zbw/espost.html",
+    "handle": "repec:zbw:espost"
+  },
+  "status": "valid",
+  "handle": "repec:zbw:espost:341040",
+  "author": "Jackson, William A.",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/zbw/espost/341040.html",
+  "abstract": "No abstract is available for this item.",
+  "keywords": "macroeconomics; unemployment; New Keynesian economics; Post Keynesian economics",
+  "jel": "B22 E12 E24 E51",
+  "bibliographic": {
+    "handle": "zbw:espost:341040",
+    "title": "New Keynesian Economics/Post Keynesian Alternatives, edited by Roy J. Rotheim, London: Routledge, 1998, ISBN 0 415 12388 7",
+    "year": 1999,
+    "month": null,
+    "issue": "4",
+    "pages": "1721-1722",
+    "journal": null,
+    "volume": 37,
+    "download": "2"
+  },
+  "extracted_title": "New Keynesian Economics/Post Keynesian Alternatives, edited by Roy J. Rotheim, London: Routledge, 1998, ISBN 0 415 12388 7"
+}

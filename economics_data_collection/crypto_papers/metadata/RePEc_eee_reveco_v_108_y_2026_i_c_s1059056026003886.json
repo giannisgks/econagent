@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003886",
+  "author": "Wu, Liang & Tong, Zhijie & Liu, Yujia & Liu, Chang",
+  "doi": "10.1016/j.iref.2026.105275",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026003886.html",
+  "abstract": "This paper studies the role of endogenous trading in shaping market efficiency, using tick data from the CSI 300 stock index futures market. We quantify endogenous trading intensity with the branching ratio from a Hawkes process and detect price overreaction through the variance ratio. Our results show: (1) Endogenous trading is a strong driver of price overreaction, considerably larger than that of external information shocks. (2) Stronger contemporaneous endogenous trading intensity predicts more pronounced reversals in subsequent period returns. (3) Liquidity plays a stabilizing role. Buyer-side illiquidity reduces upward overreaction driven by endogenous buying, while seller-side illiquidity dampens downward overreaction induced by endogenous selling.",
+  "keywords": "Endogenous trading; Overreaction; Liquidity; Hawkes process",
+  "jel": "G10 G11 G14",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026003886",
+    "title": "Endogenous trading and price overreaction",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Endogenous trading and price overreaction"
+}

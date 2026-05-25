@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Hequation Review",
+    "publisher": "Hequation",
+    "link": "https://ideas.repec.org/s/heq/heqrev.html",
+    "handle": "repec:heq:heqrev"
+  },
+  "status": "valid",
+  "handle": "repec:heq:heqrev:v2y2026i1a1",
+  "author": "Olaniyi Evans",
+  "doi": "10.6084/m9.figshare.32358453",
+  "link": "https://ideas.repec.org/a/heq/heqrev/v2y2026i1a1.html",
+  "abstract": "Over 800 million people globally lack official proof of identity, with sub-Saharan Africa bearing a disproportionate share of that deficit. This article analyses the emerging architecture of Digital Public Infrastructure (DPI), with specific focus on foundational digital identity systems, open-source deployment models, and cross-border payment interoperability. Drawing on Ethiopia's Fayda programme, the Modular Open Source Identity Platform (MOSIP), Africa's pan-continental payment initiatives, and Latin America's Pix-driven experience, the analysis identifies structural constraints, governance risks, and private-sector investment opportunities. The central argument is that Africa's ability to realise the AfCFTA's projected $275 billion trade dividend depends materially on sovereign, open-source digital rails deployed at continental scale.",
+  "keywords": "Digital Public Infrastructure; digital identity; financial inclusion; platform interoperability; ope",
+  "jel": "G21 O33 L86 O38 O55",
+  "bibliographic": {
+    "handle": "heq:heqrev:v2y2026i1a1",
+    "title": "Digital Identity, Open-Source Platforms, and African Economic Integration",
+    "year": 2026,
+    "month": "June",
+    "issue": "1",
+    "pages": "1-6",
+    "journal": null,
+    "volume": 2,
+    "download": "2"
+  },
+  "extracted_title": "Digital Identity, Open-Source Platforms, and African Economic Integration"
+}

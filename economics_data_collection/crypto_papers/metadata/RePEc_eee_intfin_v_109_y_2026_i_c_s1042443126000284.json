@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Financial Markets, Institutions and Money",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/intfin.html",
+    "handle": "repec:eee:intfin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000284",
+  "author": "Cheng, Tingting & Xing, Shuo & Yan, Cheng & Pilbeam, Keith",
+  "doi": "10.1016/j.intfin.2026.102312",
+  "link": "https://ideas.repec.org/a/eee/intfin/v109y2026ics1042443126000284.html",
+  "abstract": "This paper evaluates the performance of mutual funds in China with the bootstrap-based false discovery rate (FDR) method based on a battery of factor models. We find robust evidence of a significantly higher proportion of skilled funds in China (19.25 percent) than is found for developed countries in the existing literature. We also examine the heterogeneity across sub-samples of different fund styles and find positive alphas for 27 percent of growth funds, 14.56 percent for balance-oriented funds and 11.6 percent for value-oriented funds. We complement the FDR accuracy assessment literature by validating the applicability of the FDR method through elaborate simulations.",
+  "keywords": "Mutual fund performance; Skill vs. luck; False discovery; Bootstrap; Simulation",
+  "jel": "C10 G11 G23",
+  "bibliographic": {
+    "handle": "eee:intfin:v:109:y:2026:i:c:s1042443126000284",
+    "title": "Do active Chinese equity fund managers produce positive alpha? A comprehensive performance evaluation",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 109,
+    "download": "3"
+  },
+  "extracted_title": "Do active Chinese equity fund managers produce positive alpha? A comprehensive performance evaluation"
+}

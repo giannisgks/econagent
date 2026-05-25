@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20583",
+  "author": "Bofinger, Peter",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20583.html",
+  "abstract": "The paper discusses the functions and potential of stablecoins as an innovative payment system. It is important to distinguish between bond-based and bank-based stablecoins. Bond-based stablecoins have an attractive business model, offering international direct payments based on a secure transaction asset. Market dynamics reveal significant network effects, with a single currency denomination, a duopoly of two issuers, and a limited number of blockchains. The dominant issuers have demonstrated resilience during periods of economic shock. The macroeconomic effects of bank-based stablecoins are limited, since they cannot create loans. However, bond-based stablecoins can create money by purchasing government bonds. While bank-based stablecoins create financial stability risks by interconnecting banks and stablecoin issuers, bond-based stablecoins do not present this risk. The Digital Euro is not an alternative to stablecoins. Its use is limited to the euro area, it is designed for retail payments, and it only allows asset holdings for private households.",
+  "keywords": "Stablecoins; Blockchain; Cryptocurrencies; Central Bank Digital Money CBDC",
+  "jel": "E42 E52 E58 G15 G21 G23",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20583",
+    "title": "Stablecoins and the Future of Money: Economic Principles and Policy Implications",
+    "creationdate": "Aug 2025",
+    "revisiondate": "",
+    "number": "20583",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Aug"
+  },
+  "extracted_title": "Stablecoins and the Future of Money: Economic Principles and Policy Implications"
+}

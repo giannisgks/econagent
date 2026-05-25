@@ -1,0 +1,28 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Industrial Economic Review",
+    "publisher": "Korea Institute for Industrial Economics and Trade",
+    "link": "https://ideas.repec.org/s/ris/kieter.html",
+    "handle": "repec:ris:kieter"
+  },
+  "status": "valid",
+  "handle": "repec:ris:kieter:022561",
+  "author": "Minsung Kang",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/ris/kieter/022561.html",
+  "abstract": "This paper analyzes R&D investment and Digital Transformation (DX) technology utilization at South Korean manufacturing and service enterprises during the period from 2017 to 2023 using data extracted from the Survey of Business Activities by the Ministry of Data and Statistics. Overall, R&D activity levels are higher, more consistent, and more intensive in the manufacturing sector than in the service sector, but even as service firms are less likely to engage in R&D, they have pursued digital transformation (DX) at a higher rate, albeit with greater variability and significant size-based polarization. DX contributes more to competitiveness in services than in manufacturing, and small firms lag significantly in both sectors. Based on the results of the analysis, the paper recommends expanding customized integrated support packages, building a full-cycle DX support system with strong human capital development, and shifting the regulatory sandbox toward a more flexible, ex post regulation framework to accelerate adoption and reduce disparities.",
+  "keywords": "innovation; innovation activities; research and development; R&D; corporate R&D; R&D investment; dig",
+  "jel": "O31 O32 O33 O38 L60",
+  "bibliographic": {
+    "handle": "ris:kieter:022561",
+    "title": "Korea’s Corporate R&D and Digital Transformation: Present Landscape and Strategic Directions",
+    "creationdate": "2026",
+    "revisiondate": "",
+    "number": "022561",
+    "length": null,
+    "download": "3",
+    "year": "2026"
+  },
+  "extracted_title": "Korea’s Corporate R&D and Digital Transformation: Present Landscape and Strategic Directions"
+}

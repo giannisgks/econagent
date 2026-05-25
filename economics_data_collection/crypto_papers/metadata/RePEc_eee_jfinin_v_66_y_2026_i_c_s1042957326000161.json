@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Intermediation",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jfinin.html",
+    "handle": "repec:eee:jfinin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jfinin:v:66:y:2026:i:c:s1042957326000161",
+  "author": "Girotti, Mattia & Meade, Richard",
+  "doi": "10.1016/j.jfi.2026.101209",
+  "link": "https://ideas.repec.org/a/eee/jfinin/v66y2026ics1042957326000161.html",
+  "abstract": "We empirically study how banks’ conversions from mutual to stock ownership affect depositor welfare. Using U.S. data and a discrete choice model of deposit account demand, we show that when a bank is mutual, depositors are less sensitive to price, and each unit of cash and liquidity services is valued more positively. We then examine how mutual-to-stock conversions affect deposit account characteristics and combine these changes with our demand estimates to assess conversions’ impact on depositor welfare. Our estimates indicate that conversions increase depositor welfare, challenging the premise that mutual banks operate for the benefit of their members.",
+  "keywords": "Mutual ownership; Demutualization; Deposit account choice; Demand estimation",
+  "jel": "G21 D12 L21 P13",
+  "bibliographic": {
+    "handle": "eee:jfinin:v:66:y:2026:i:c:s1042957326000161",
+    "title": "Mutual-to-stock conversions and depositor welfare: Evidence from U.S. savings banks",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 66,
+    "download": "3"
+  },
+  "extracted_title": "Mutual-to-stock conversions and depositor welfare: Evidence from U.S. savings banks"
+}

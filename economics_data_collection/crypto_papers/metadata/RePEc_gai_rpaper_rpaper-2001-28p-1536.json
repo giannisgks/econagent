@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Paper Series",
+    "publisher": "Gaidar Institute for Economic Policy",
+    "link": "https://ideas.repec.org/s/gai/rpaper.html",
+    "handle": "repec:gai:rpaper"
+  },
+  "status": "valid",
+  "handle": "repec:gai:rpaper:rpaper-2001-28p-1536",
+  "author": "Sergey Drobyshevsky & Georgy Trofimov & Pavel Kadochnikov",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/gai/rpaper/rpaper-2001-28p-1536.html",
+  "abstract": "This collection brings together three papers devoted to the analysis of various aspects of monetary policy in a transition economy. S. Drobyshevskyâ€™s article",
+  "keywords": "Russian economy; monetary policy; external debt.",
+  "jel": "E5 E51 E52",
+  "bibliographic": {
+    "handle": "gai:rpaper:rpaper-2001-28p-1536",
+    "title": "Some issues of monetary policy in transition economy",
+    "year": 2001,
+    "month": null,
+    "issue": "28P",
+    "pages": "195-195",
+    "journal": null,
+    "volume": null,
+    "download": "2"
+  },
+  "extracted_title": "Some issues of monetary policy in transition economy"
+}

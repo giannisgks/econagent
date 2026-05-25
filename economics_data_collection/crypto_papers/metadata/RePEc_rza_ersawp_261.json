@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "ERSA Working Paper Series",
+    "publisher": "Economic Research Southern Africa",
+    "link": "https://ideas.repec.org/s/rza/ersawp.html",
+    "handle": "repec:rza:ersawp"
+  },
+  "status": "valid",
+  "handle": "repec:rza:ersawp:261",
+  "author": "Guangling Liu & Christopher Solomon",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/rza/ersawp/261.html",
+  "abstract": "Conventional macroeconomics has viewed inflation as a monetary phenomenon through the Quantity Theory of Money. Ever-increasing sovereign debt globally has caused concern among economists. These concerns follow not from the ability of governments to repay their debt, but rather from the impact of sizeable debt portfolios on price levels. The Fiscal Theory of the Price Level epitomizes these concerns, contrasting the traditional view on inflation by arguing that it is a fiscal phenomenon caused by debt issuance without real backing. This study uses this fiscal inflation theory to analyse South Africa's inflation through a fiscal-monetary VAR model, finding that South Africa's inflation dynamics are accurately described by both monetary and fiscal factors, but more so by the latter.",
+  "keywords": "Monetary and fiscal interactions; Fiscal theory of the price level; Inflation",
+  "jel": "E31 E4 E51 E58 E61",
+  "bibliographic": {
+    "handle": "rza:ersawp:261",
+    "title": "South Africa's inflation: Monetary or fiscal",
+    "creationdate": "Mar 2026",
+    "revisiondate": "",
+    "number": "261",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Mar"
+  },
+  "extracted_title": "South Africa's inflation: Monetary or fiscal"
+}

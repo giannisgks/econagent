@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Ekonomski pregled",
+    "publisher": "Hrvatsko društvo ekonomista (Croatian Society of Economists)",
+    "link": "https://ideas.repec.org/s/hde/epregl.html",
+    "handle": "repec:hde:epregl"
+  },
+  "status": "valid",
+  "handle": "repec:hde:epregl:v:77:y:2026:i:2:p:93-107",
+  "author": "Maja Vujičić",
+  "doi": "10.32910/ep.77.2.2",
+  "link": "https://ideas.repec.org/a/hde/epregl/v77y2026i2p93-107.html",
+  "abstract": "The focus of the research is aimed at establishing a theoretical model derived from the Technology Acceptance Model (TAM), adapted to specific crisis conditions and analysed in a real-life scenario – pandemic crisis related to COVID-19. In the described environment and in the mobile banking segment, the purpose of the study is to develop a conceptual framework based on the TAM and to find out impact of the variables analysed (perceived usefulness, perceived benevolence, and perceived risk) on customer advocacy as well as behavioural intention. Within field research the survey was conducted and the gathered data analysed by means of structural equation modeling (SEM). The key findings emphasize that perceived benevolence plays the key role in the model, stressing the importance of having clients’ interests and their wellbeing in the focus of service providers, especially in the times of crisis. Perceived benevolence has a positive impact on customer advocacy and customer advocacy has a positive impact on behavioural intention. Moreover, perceived benevolence is a mediator between perceived usefulness and perceived risk on one side and customer advocacy on the other, further reflecting on behavioural intention. The research findings shed light on the concept of perceived benevolence of service providers and show its important role, especially in times of crisis.",
+  "keywords": "technology acceptance model (TAM); mobile banking; service marketing; COVID-19.",
+  "jel": "M31 G21",
+  "bibliographic": {
+    "handle": "hde:epregl:v:77:y:2026:i:2:p:93-107",
+    "title": "The Importance of Service Providers’ Perceived Benevolence in the Segment of Mobile Banking",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "93-107",
+    "journal": null,
+    "volume": 77,
+    "download": "2"
+  },
+  "extracted_title": "The Importance of Service Providers’ Perceived Benevolence in the Segment of Mobile Banking"
+}

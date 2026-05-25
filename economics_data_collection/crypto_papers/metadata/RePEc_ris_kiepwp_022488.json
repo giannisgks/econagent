@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Working Papers",
+    "publisher": "Korea Institute for International Economic Policy",
+    "link": "https://ideas.repec.org/s/ris/kiepwp.html",
+    "handle": "repec:ris:kiepwp"
+  },
+  "status": "valid",
+  "handle": "repec:ris:kiepwp:022488",
+  "author": "Jiheum Yeon & Xiaohan Zhang",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/ris/kiepwp/022488.html",
+  "abstract": "Digital platforms have become central to modern economies, as consumers increasingly spend leisure time online and platform firms transform user engagement into economic value. This study develops a multi-country, multi-industry open economy general equilibrium model to analyze how web traffic—measured as visits to platform domains—can be converted into “data capital” through big data and AI algorithms and then used as a non-rival input for production and innovation. To ground the analysis, we construct a new dataset that links domain-level web traffic to corporate ownership across countries. The evidence reveals sharp cross country differences in the geographic origin of users. U.S. platforms attract a strongly international audience, with domestic users accounting for less than one-third of visits on average. Chinese platforms are more domestically concentrated, though TikTok stands out as a global exception with a highly international user base. Korean platforms, by contrast, rely overwhelmingly on domestic users, with less than ten percent of traffic originating abroad. Comparing these patterns with international service trade statistics, we find that countries with higher shares of foreign users are systematically more active in exporting online services. Qualitative analysis provides further insight into user behavior. Consumers allocate more time to a platform when they experience greater content satisfaction, which depends on both technological quality and country-specific content preferences. When the quality of foreign platform content improves, consumers reallocate time away from domestic platforms toward foreign ones. The extent of this shift is influenced by the elasticity of leisure demand, the substitutability across platforms, and the share of time already devoted to foreign platforms. The general equilibrium model allows us to simulate counterfactual scenarios and evaluate policy-relevant outcomes. Reducing cross-border frictions to foreign content ",
+  "keywords": "Cross-country time allocation; Online leisure; Digital Platforms; Cross country services trade; Non-",
+  "jel": "F41 E22 J22 L86",
+  "bibliographic": {
+    "handle": "ris:kiepwp:022488",
+    "title": "Online Leisure Activity and Digital Platforms in an Open Economy",
+    "creationdate": "14 Nov 2025",
+    "revisiondate": "",
+    "number": "25-3",
+    "length": "56",
+    "download": "2",
+    "year": "2025",
+    "month": "Nov"
+  },
+  "extracted_title": "Online Leisure Activity and Digital Platforms in an Open Economy"
+}

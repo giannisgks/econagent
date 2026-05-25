@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20105",
+  "author": "Ferrari Minesso, Massimo & Mehl, Arnaud & Triay Bagur, Olga & Vansteenkiste, Isabel",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20105.html",
+  "abstract": "This paper, for the first time, analyzes the role of economic, technical, and geopolitical factors in interlinking of payment systems across 117 countries, using new data on fast payment links from 2016 to 2023. We test whether links are governed by standard gravity variables influencing international trade patterns, technical features or by insteadâ€”or in additionâ€”geopolitical factors. While we find support for the role of economic factors and technical features, the most striking finding is the strength of geopolitical effects. Our estimates suggests that the reduction in the probability of payment links between geopolitically distant countries is as much as twice stronger than for geographically distant ones. Instrumental variable estimates suggest that the effect is causal. The results are in line with the hypothesis that alignment in country-preferences on sensitive features of contractual agreements along with incentives associated with higher opportunity costs of war emphasized in recent theoretical models play key roles in the establishment of interlinking arrangements.",
+  "keywords": "",
+  "jel": "E42 F15 F30",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20105",
+    "title": "Geopolitics and Global Interlinking of Fast Payment Systems",
+    "creationdate": "Apr 2025",
+    "revisiondate": "",
+    "number": "20105",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Apr"
+  },
+  "extracted_title": "Geopolitics and Global Interlinking of Fast Payment Systems"
+}

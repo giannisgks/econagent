@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CSEF Working Papers",
+    "publisher": "Centre for Studies in Economics and Finance (CSEF), University of Naples, Italy",
+    "link": "https://ideas.repec.org/s/sef/csefwp.html",
+    "handle": "repec:sef:csefwp"
+  },
+  "status": "valid",
+  "handle": "repec:sef:csefwp:783",
+  "author": "Ignazio Angeloni & Marco Pagano",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/sef/csefwp/783.html",
+  "abstract": "The European Union’s proposed Savings and Investments Union seeks to address a longstanding paradox: Europe has abundant private savings but struggles to channel them into productive, long-term and risk-bearing investment. This article argues that the SIU will succeed only if it avoids treating capital-market development as an alternative to banking integration. Europe remains a bank-centered financial system, especially in financing small and medium-sized enterprises, and its capital markets can realistically develop only through the active participation of stronger, larger, and more cross-border banks. The article proposes four mutually reinforcing lines of action: creating a country-blind regulatory framework for cross-border banking groups; resisting national political interference in banking consolidation; developing simple and portable savings and pension instruments that mobilize household wealth for risk capital; and reviving securitization through standardization, sound regulation, and market-making support. The central message is that the SIU can become more than another European policy slogan only if it connects Banking Union and Capital Markets Union in a practical institutional strategy: using banks as the bridge between European savings and European investment needs.",
+  "keywords": "Savings and Investments Union; Banking Union; Capital Markets Union; financial Integration; cross-bo",
+  "jel": "G21 G23 G28 F36",
+  "bibliographic": {
+    "handle": "sef:csefwp:783",
+    "title": "Europe’s Savings and Investments Union: Another Slogan, or a Strategy That Can Work?",
+    "creationdate": "19 May 2026",
+    "revisiondate": "",
+    "number": "783",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "Europe’s Savings and Investments Union: Another Slogan, or a Strategy That Can Work?"
+}

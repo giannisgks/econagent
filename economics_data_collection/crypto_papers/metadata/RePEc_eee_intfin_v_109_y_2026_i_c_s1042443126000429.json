@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Financial Markets, Institutions and Money",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/intfin.html",
+    "handle": "repec:eee:intfin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000429",
+  "author": "Lara-Bueno, Paula & Tercero-Lucas, David",
+  "doi": "10.1016/j.intfin.2026.102326",
+  "link": "https://ideas.repec.org/a/eee/intfin/v109y2026ics1042443126000429.html",
+  "abstract": "This paper examines whether cryptocurrency investors differ from traditional stock market participants and identifies a third group that combines both asset types. Using data from the 2021 wave of the Survey of Financial Competencies conducted by the Bank of Spain, we analyze a nationally representative sample of Spanish households through logistic and multinomial regression models. Results show that crypto investors are more likely to be younger, male, and have lower income and educational attainment. They are also less likely to own pension products or feel confident about their retirement planning compared to stock market investors. In contrast, dual investors—those holding both crypto and traditional assets—exhibit higher financial literacy and greater risk tolerance, but do not differ significantly in income or education from stock investors. Our results reveal the existence of distinct investor profiles and highlight the need for tailored financial education and regulatory approaches that reflect the heterogeneity of market participants.",
+  "keywords": "Cryptocurrency; Stock market; Investors; Financial literacy; Household finance",
+  "jel": "G11 G41 D14 O33",
+  "bibliographic": {
+    "handle": "eee:intfin:v:109:y:2026:i:c:s1042443126000429",
+    "title": "Two financial worlds and the bridge between them: profiling crypto, traditional, and dual investors",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 109,
+    "download": "3"
+  },
+  "extracted_title": "Two financial worlds and the bridge between them: profiling crypto, traditional, and dual investors"
+}

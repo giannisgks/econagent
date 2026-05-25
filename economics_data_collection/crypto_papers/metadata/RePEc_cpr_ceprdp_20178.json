@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20178",
+  "author": "Aquilina, Matteo & Cornelli, Giulio & Frost, Jon & Gambacorta, Leonardo",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20178.html",
+  "abstract": "Cryptocurrencies and decentralised finance (DeFi) aim to replicate many of the economic functions of traditional finance (TradFi), but their distinctive features introduce new financial stability risks. We analyse these features, and examine key developments, such as smart contracts, decentralised exchanges (DEXs), stablecoins and new forms of central bank money. Our findings suggest that while the underlying economic drivers are not different than in TradFi, DeFi poses significant challenges, including new forms of information asymmetries, market inefficiencies and the risk of cryptoisation in emerging markets. We propose tailored regulatory interventions, such as embedding rules within smart contracts and strengthening the oversight of stablecoins, to manage financial stability risks. Finally, we provide a framework for prudential regulation that can mitigate risks while fostering innovation in the rapidly evolving crypto ecosystem.",
+  "keywords": "Decentralised Finance; Financial stability; smart contract; Central bank digital currency; Stablecoi",
+  "jel": "E42 G23 G28 O33 F38",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20178",
+    "title": "Cryptocurrencies and decentralised finance: functions and financial stability implications",
+    "creationdate": "Apr 2025",
+    "revisiondate": "",
+    "number": "20178",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Apr"
+  },
+  "extracted_title": "Cryptocurrencies and decentralised finance: functions and financial stability implications"
+}

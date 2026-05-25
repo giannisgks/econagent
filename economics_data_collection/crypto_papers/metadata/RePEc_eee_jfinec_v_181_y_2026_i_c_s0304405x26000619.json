@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Economics",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jfinec.html",
+    "handle": "repec:eee:jfinec"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000619",
+  "author": "Li, Dan & Petrasek, Lubomir & Tian, Mary",
+  "doi": "10.1016/j.jfineco.2026.104290",
+  "link": "https://ideas.repec.org/a/eee/jfinec/v181y2026ics0304405x26000619.html",
+  "abstract": "We show that self-imposed risk limits significantly constrain dealers’ risk-taking and Treasury market intermediation, especially during market stress. Dealers near value-at-risk (VaR) limits reduce positions and demand higher compensation for risk. During March 2020, constrained dealers sold more Treasuries to the Fed at lower prices and provided less liquidity to clients. An aggregate measure of dealer VaR constraints closely tracks Treasury market illiquidity. Our findings offer a micro-foundation for the volatility–liquidity link and show that, in crises, policy actions that remove risk from intermediary balance sheets may be more effective at supporting Treasury market functioning than regulatory relief.",
+  "keywords": "Dealer intermediation capacity; Treasury market; Risk limits; Regulation; Market liquidity",
+  "jel": "G01 G23 E52",
+  "bibliographic": {
+    "handle": "eee:jfinec:v:181:y:2026:i:c:s0304405x26000619",
+    "title": "Risk-averse dealers in a risk-free market—The role of trading desk risk limits",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 181,
+    "download": "3"
+  },
+  "extracted_title": "Risk-averse dealers in a risk-free market—The role of trading desk risk limits"
+}

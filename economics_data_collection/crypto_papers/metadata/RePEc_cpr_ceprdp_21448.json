@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21448",
+  "author": "Milne, Alistair & Niepelt, Dirk & Skeie, David",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21448.html",
+  "abstract": "We assess retail central bank digital currency (CBDC) against the objective of the uniformity of money. The central questions that arise are whether CBDC could help support the uniformity of money across public and private monies in day-to-day payments; how it interacts with the unit of account and monetary sovereignty; and how its design choices impact its contribution.",
+  "keywords": "Uniformity; Money; Central Bank Digital Money CBDC",
+  "jel": "E42 E51 E58",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21448",
+    "title": "Money Uniformity and Retail CBDC",
+    "creationdate": "May 2026",
+    "revisiondate": "",
+    "number": "21448",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "Money Uniformity and Retail CBDC"
+}

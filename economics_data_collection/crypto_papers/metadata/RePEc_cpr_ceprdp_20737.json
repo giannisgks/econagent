@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20737",
+  "author": "Albuquerque, Rui & Zawadowski, Adam",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20737.html",
+  "abstract": "A maturity wall arises when private credit funds reach the end of their term and can no longer roll over loans. Unlike banks, which face no maturity wall, private credit funds use the maturity wall as a credible commitment to liquidate distressed borrowers, thereby strengthening ex-ante incentives, albeit at the cost of ine!cient liquidation. The model predicts that private credit ex-pands aggregate credit supply, reallocates riskier loans away from banks, and amplifies aggregate downturns. Private credit funds emerge as a mechanism that approximates the second-best optimal contract when full commitment is unattainable.",
+  "keywords": "Systemic risk",
+  "jel": "G21 G23 G28",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20737",
+    "title": "Private Credit: Risks and Benefits of a Maturity Wall",
+    "creationdate": "Oct 2025",
+    "revisiondate": "",
+    "number": "20737",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Oct"
+  },
+  "extracted_title": "Private Credit: Risks and Benefits of a Maturity Wall"
+}

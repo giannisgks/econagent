@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19579",
+  "author": "Barwick, Panle & Chen, Siyu & Fu, Chao & Li, Teng",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19579.html",
+  "abstract": "Concerns about excessive mobile phone use among youth are mounting. We present estimates of both behavioral and contextual peer effects, along with comprehensive evidence on how students' own and their peers' app usage affect academic performance, physical health, and labor market outcomes. Our analysis draws on administrative data from a Chinese university covering three student cohorts over four years. We exploit random roommate assignments, differential exposure to a policy shock (gaming restrictions for minors), and differential exposure to a discrete event (the introduction of a blockbuster video game) for identification. App usage is contagious: a one s.d. increase in roommates' in-college app usage raises own usage by 5.8%. High app usage is harmful across all measured outcomes. A one s.d. increase in app usage reduces GPAs by 36.2% of a within-cohort-major s.d. and lowers wages by 2.3%. Roommates' app usage reduces a student's GPAs and wages through both disruptions and behavioral spillovers, generating a total negative effect that exceeds half the magnitude of the impact from the student's own app usage. Extending China's three-hour-per-week gaming restriction for minors to college students would boost their initial wages by 0.9%. High-frequency GPS and app usage data show that heavy app users spend less time in study halls, are more frequently late or absent from class, and get less sleep.",
+  "keywords": "",
+  "jel": "E24 D91 I23 L82 L86",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19579",
+    "title": "Digital Distractions with Peer Influence: The Impact of Mobile App Usage on Academic and Labor Market Outcomes",
+    "creationdate": "Oct 2024",
+    "revisiondate": "",
+    "number": "19579",
+    "length": null,
+    "download": "2",
+    "year": "2024",
+    "month": "Oct"
+  },
+  "extracted_title": "Digital Distractions with Peer Influence: The Impact of Mobile App Usage on Academic and Labor Market Outcomes"
+}

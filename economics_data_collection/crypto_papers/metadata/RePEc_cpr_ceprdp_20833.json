@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20833",
+  "author": "Ahmed, Rashad & Rebucci, Alessandro & Clouse, James & Natalucci, Fabio & Sun, Geyue",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20833.html",
+  "abstract": "The GENIUS Act, recently signed into law, establishes a dual federal and state regulatory framework for stablecoins, effectively segmenting the USD stablecoin market into GENIUS-compliant stablecoins and those that are not. This paper discusses the use cases and potential benefits of stablecoins in terms of payment system efficiency and costs, as well as their substitutability with money market mutual funds and bank deposits. It then analyzes the financial stability risks associated with both GENIUS-compliant and unregulated stablecoins using empirical analysis and historical case studies. It concludes by discussing the economic implications of the emergence of a large dollar stablecoin ecosystem. The discussion is supported by a new survey of expert opinions canvassed through Large Language Model (LLM) analysis of all U.S. podcast episodes on stablecoins from January 20 to July 17, 2025.",
+  "keywords": "Cryptocurrency; Stablecoins",
+  "jel": "E42 F33 G21 G23 O33",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20833",
+    "title": "Stablecoins: A Revolutionary Payment Technology with Financial Risks",
+    "creationdate": "Nov 2025",
+    "revisiondate": "",
+    "number": "20833",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Nov"
+  },
+  "extracted_title": "Stablecoins: A Revolutionary Payment Technology with Financial Risks"
+}

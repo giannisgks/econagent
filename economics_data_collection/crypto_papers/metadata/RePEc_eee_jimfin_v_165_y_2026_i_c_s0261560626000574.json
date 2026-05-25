@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Money and Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jimfin.html",
+    "handle": "repec:eee:jimfin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jimfin:v:165:y:2026:i:c:s0261560626000574",
+  "author": "Blau, Benjamin M. & Griffith, Todd G. & Reese, Sarah G. & Whitby, Ryan J.",
+  "doi": "10.1016/j.jimonfin.2026.103572",
+  "link": "https://ideas.repec.org/a/eee/jimfin/v165y2026ics0261560626000574.html",
+  "abstract": "This study investigates the relationship between public interest in financial bubbles and Bitcoin volatility. Our findings indicate that higher search volumes on Google for phrases related to financial bubbles, in both cryptocurrency markets and broader financial markets, correlate with increased volatility in Bitcoin. These results are consistent within a vector autoregressive (VAR) model that treats search volume as exogenous. Impulse Response Functions from these VARs demonstrate that exogenous shocks to Google search volumes lead to a significant rise in Bitcoin volatility, persisting for up to four months. This study contributes to the existing literature by identifying factors influencing Bitcoin volatility and underscoring the impact of public attention on its price dynamics.",
+  "keywords": "Bitcoin; Cryptocurrency; Bubbles; Google Search Volume; Bitcoin Volatility",
+  "jel": "E40 E42 G10 G14",
+  "bibliographic": {
+    "handle": "eee:jimfin:v:165:y:2026:i:c:s0261560626000574",
+    "title": "Bitcoin volatility and the Public’s attention towards financial bubbles",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 165,
+    "download": "3"
+  },
+  "extracted_title": "Bitcoin volatility and the Public’s attention towards financial bubbles"
+}

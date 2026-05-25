@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Banking Regulation",
+    "publisher": "Palgrave Macmillan",
+    "link": "https://ideas.repec.org/s/pal/jbkreg.html",
+    "handle": "repec:pal:jbkreg"
+  },
+  "status": "valid",
+  "handle": "repec:pal:jbkreg:v:27:y:2026:i:2:d:10.1057_s41261-026-00326-0",
+  "author": "Roberto Moro-Visconti",
+  "doi": "10.1057/s41261-026-00326-0",
+  "link": "https://ideas.repec.org/a/pal/jbkreg/v27y2026i2d10.1057_s41261-026-00326-0.html",
+  "abstract": " This article develops a simulation-based framework linking tariff shocks, transfer pricing (TP) distortions, AI-supported compliance capacity, and the network structure of multinational enterprises. Stylised simulations indicate three consistent patterns: tariff exposure is associated with greater deviation from arm’s-length pricing and wider profit misallocation; stronger AI compliance capacity reduces these distortions; and mitigation effects are stronger when compliance capabilities are deployed at structurally central entities within the network. The framework has indirect prudential relevance. Indicators derived from tariff exposure, pricing deviation, and network centrality may serve as informational overlays for monitoring large cross-border corporate borrowers, helping identify cases where intra-group opacity warrants closer supervisory or credit risk review. The study is exploratory: results derive from stylised simulations rather than observed firm-level data and should be interpreted as indicative patterns within an assumed system.",
+  "keywords": "Credit risk; Counterparty risk; Regulatory risk; Geopolitical risk; AI-driven compliance; Banking su",
+  "jel": "F23 H25 C63 L86 O33",
+  "bibliographic": {
+    "handle": "pal:jbkreg:v:27:y:2026:i:2:d:10.1057_s41261-026-00326-0",
+    "title": "Transfer pricing, tariff-induced risk, and artificial intelligence supervision: a networked compliance model for banks and regulators",
+    "year": 2026,
+    "month": "June",
+    "issue": "2",
+    "pages": "1-16",
+    "journal": null,
+    "volume": 27,
+    "download": "3"
+  },
+  "extracted_title": "Transfer pricing, tariff-induced risk, and artificial intelligence supervision: a networked compliance model for banks and regulators"
+}

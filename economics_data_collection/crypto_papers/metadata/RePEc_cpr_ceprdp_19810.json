@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19810",
+  "author": "Copestake, Alexander & Furceri, Davide & Terracciano, Tammaro",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19810.html",
+  "abstract": "We examine aggregate fluctuations in crypto markets and their relationship to global equity markets and US monetary policy. First, we document that changes in the correlation between crypto and global equity markets can be explained by changes in the participation of institutional investors in crypto markets. Second, we find that US monetary policy significantly affects crypto markets, but only when the participation of institutional investors is high. Finally, we rationalize our empirical results in a heterogeneous-agent model with time-varying aggregate risk aversion, in which large investors holding both asset classes create a direct link between them.",
+  "keywords": "US monetary policy shocks",
+  "jel": "E42",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19810",
+    "title": "The Crypto Cycle and Institutional Investors",
+    "creationdate": "Dec 2024",
+    "revisiondate": "",
+    "number": "19810",
+    "length": null,
+    "download": "2",
+    "year": "2024",
+    "month": "Dec"
+  },
+  "extracted_title": "The Crypto Cycle and Institutional Investors"
+}

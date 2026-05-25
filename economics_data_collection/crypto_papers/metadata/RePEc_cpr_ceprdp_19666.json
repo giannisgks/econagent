@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19666",
+  "author": "Ndiaye, Abdoulaye",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19666.html",
+  "abstract": "This paper investigates how pricing schemes can achieve efficient allocations in blockchain systems featuring multiple transaction queues under a global capacity constraint. I model a capacity-constrained blockchain where users submit transactions to different queuesâ€”each representing a submarket with unique demand characteristicsâ€”and decide to participate based on posted prices and expected delays. I find that revenue maximization tends to allocate capacity to the highest-paying queue, whereas welfare maximization generally serves all queues. Optimal relative pricing of different queues depends on factors such as market size, demand elasticity, and the balance between local and global congestion. My results have implications for the implementation of local congestion pricing for evolving blockchain architectures, including parallel transaction execution, directed acyclic graph (DAG)-based systems, and multiple concurrent proposers.",
+  "keywords": "Blockchain; Fintech; Transactions; Parallel computing; Transaction costs; Consensus",
+  "jel": "D47 D85 G23 G12 L86 O33",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19666",
+    "title": "Parallel Execution Fee Mechanisms",
+    "creationdate": "Nov 2024",
+    "revisiondate": "",
+    "number": "19666",
+    "length": null,
+    "download": "2",
+    "year": "2024",
+    "month": "Nov"
+  },
+  "extracted_title": "Parallel Execution Fee Mechanisms"
+}

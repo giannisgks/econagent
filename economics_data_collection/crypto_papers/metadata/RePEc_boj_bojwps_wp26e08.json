@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Bank of Japan Working Paper Series",
+    "publisher": "Bank of Japan",
+    "link": "https://ideas.repec.org/s/boj/bojwps.html",
+    "handle": "repec:boj:bojwps"
+  },
+  "status": "valid",
+  "handle": "repec:boj:bojwps:wp26e08",
+  "author": "Kakuho Furukawa & Komei Suzuki",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/boj/bojwps/wp26e08.html",
+  "abstract": "This paper investigates the impact of flood disasters on banks' financial conditions. Using granular, municipality-level data from Japan, we exploit exogenous variation in the timing and location of floods to identify how the effects of these flood events are transmitted to banks' balance sheets. We find that flood exposure impairs asset quality and profitability, evidenced by elevated non-performing loan ratios and credit cost ratios alongside reduced returns on assets. However, the estimated magnitudes of the impairments are economically small relative to their average level, suggesting that the impact of floods on banks' financial conditions has been quantitatively limited thus far. Simultaneously, banks expand credit supply in affected regions following floods, possibly reflecting heightened credit demand of firms and households, driven by reconstruction and liquidity needs. In addition, we observe that the responses of variables are heterogeneous: banks exposed to regions where land prices decline sharply following floods experience larger declines in financial performance and a more muted expansion of credit. These observations are further pronounced for banks with a high proportion of their total lending secured by real estate. Our findings suggest that the depreciation of collateral value can also be an important transmission channel of climate-related physical risks to the banking sector.",
+  "keywords": "natural disasters; climate change; bank stability; credit supply; collateral channel",
+  "jel": "G21 Q54 R33",
+  "bibliographic": {
+    "handle": "boj:bojwps:wp26e08",
+    "title": "How Do Floods Affect Banks' Financial Conditions? Evidence from Japan",
+    "creationdate": "22 May 2026",
+    "revisiondate": "",
+    "number": "26-E-8",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "How Do Floods Affect Banks' Financial Conditions? Evidence from Japan"
+}

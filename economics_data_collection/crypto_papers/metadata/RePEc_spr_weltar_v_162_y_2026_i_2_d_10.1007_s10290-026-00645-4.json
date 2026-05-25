@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Review of World Economics (Weltwirtschaftliches Archiv)",
+    "publisher": "Springer;Institut für Weltwirtschaft (Kiel Institute for the World Economy)",
+    "link": "https://ideas.repec.org/s/spr/weltar.html",
+    "handle": "repec:spr:weltar"
+  },
+  "status": "valid",
+  "handle": "repec:spr:weltar:v:162:y:2026:i:2:d:10.1007_s10290-026-00645-4",
+  "author": "Chiara Criscuolo & Keiko Ito & Jonathan Timmis",
+  "doi": "10.1007/s10290-026-00645-4",
+  "link": "https://ideas.repec.org/a/spr/weltar/v162y2026i2d10.1007_s10290-026-00645-4.html",
+  "abstract": " This paper explores how changes in the relative position in the Global Value Chains (GVCs) affect firms’ innovation activities. The analysis combines matched patent-firm data with information on GVC networks from the OECD Inter-Country Input–Output Tables for the period 1995–2015. It also leverages patent quality indicators provided in the OECD Patent Quality Database. The analysis shows that centrality in GVC networks is positively linked with firms’ innovation output and technological diversification for firms with initially higher technological capabilities. The positive relationship implies that firms closer to central hubs in GVCs are more likely to have access to a greater breadth of knowledge, with higher potential for knowledge spillovers, and therefore, they are able to develop higher-quality technologies. However, only firms with sufficient absorptive capacity are likely to realize higher quality innovation and technological diversification by utilizing knowledge spillovers through the input–output linkages in the GVC network.",
+  "keywords": "Network centrality; Global value chains; Patent quality; Micro data",
+  "jel": "F14 L25 O33 O50",
+  "bibliographic": {
+    "handle": "spr:weltar:v:162:y:2026:i:2:d:10.1007_s10290-026-00645-4",
+    "title": "The changing structure of global value chains and technological change: evidence from the firm-level patent data",
+    "year": 2026,
+    "month": "May",
+    "issue": "2",
+    "pages": "539-566",
+    "journal": null,
+    "volume": 162,
+    "download": "3"
+  },
+  "extracted_title": "The changing structure of global value chains and technological change: evidence from the firm-level patent data"
+}

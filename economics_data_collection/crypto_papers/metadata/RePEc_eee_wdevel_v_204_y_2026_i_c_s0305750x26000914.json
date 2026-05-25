@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "World Development",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/wdevel.html",
+    "handle": "repec:eee:wdevel"
+  },
+  "status": "valid",
+  "handle": "repec:eee:wdevel:v:204:y:2026:i:c:s0305750x26000914",
+  "author": "Cachanosky, Nicolás & Gibson, John D. & Ocampo, Emilio",
+  "doi": "10.1016/j.worlddev.2026.107402",
+  "link": "https://ideas.repec.org/a/eee/wdevel/v204y2026ics0305750x26000914.html",
+  "abstract": "This study examines whether dollarization can mitigate the negative macroeconomic impact of populist policies. We initially consider this question using a cross-country dataset that includes many countries. The results from System Generalized Method of Moments (GMM) and staggered Difference-in-Differences (DiD) estimation point to dollarization’s mitigating effect on populist policies. However, some complications in the data induce noise and make our estimates less precise. As a follow-up, we present a series of theoretical and empirical approaches to test our hypothesis within a case study comparing Argentina and Ecuador. Both countries adopted similar populist policies almost simultaneously under different currency regimes: the former with its own currency and the latter having the dollar as legal tender. These results consistently suggest that the adverse macroeconomic effects of populism are less severe under official dollarization, highlighting an important potential benefit of this currency regime for countries that are incapable of establishing and/or maintaining their central bank independence.",
+  "keywords": "Dollarization; Populism; Economic growth; Argentina; Ecuador",
+  "jel": "E42 E50",
+  "bibliographic": {
+    "handle": "eee:wdevel:v:204:y:2026:i:c:s0305750x26000914",
+    "title": "Can dollarization mitigate the macroeconomic cost of populism? Lessons from Latin America",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 204,
+    "download": "3"
+  },
+  "extracted_title": "Can dollarization mitigate the macroeconomic cost of populism? Lessons from Latin America"
+}

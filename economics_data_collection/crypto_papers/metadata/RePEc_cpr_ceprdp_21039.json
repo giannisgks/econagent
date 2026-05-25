@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21039",
+  "author": "Agarwal, Sumit & Mayordomo, Sergio & Rodriguez Moreno, Maria & Tarantino, Emanuele",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21039.html",
+  "abstract": "We study how household balance-sheet adjustments shape the transmission of monetary policy to bank credit supply. Using Spanish credit registry data around the ECBâ€™s 2022â€“2023 rates hike, we show that high-income households with floating-rate mortgages accelerated repayments, generating bank-specific liquidity inflows. Banks more exposed to these inflows expanded credit to micro and small firms, while consumer credit, mortgages, and investment assets were unaffected. This reallocation did not increase delinquency or risk-taking. Our results complement alternative transmission channels and highlight a cross-segment mechanism linking household financial behavior to the bank lending channel, exploiting predetermined mortgage-rate exposure around monetary policy tightening.",
+  "keywords": "",
+  "jel": "D14 E43 E51 E52 G21 G28",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21039",
+    "title": "Mortgage Liquidity Shocks and Corporate Lending: Evidence from Household-Initiated Bank Balance Sheet Adjustment",
+    "creationdate": "Jan 2026",
+    "revisiondate": "",
+    "number": "21039",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Jan"
+  },
+  "extracted_title": "Mortgage Liquidity Shocks and Corporate Lending: Evidence from Household-Initiated Bank Balance Sheet Adjustment"
+}

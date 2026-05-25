@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Paper Series",
+    "publisher": "Gaidar Institute for Economic Policy",
+    "link": "https://ideas.repec.org/s/gai/rpaper.html",
+    "handle": "repec:gai:rpaper"
+  },
+  "status": "valid",
+  "handle": "repec:gai:rpaper:rpaper-2003-69p-1577",
+  "author": "Revold Entov & Oleg Lugovoy & S. Paschenko & Dmitry Polevoy & D. Skripkin",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/gai/rpaper/rpaper-2003-69p-1577.html",
+  "abstract": "This study examines certain issues regarding the current state and prospects for the development of the Russian financial sector, and in particular, the stock market and the banking system. The study consists of three parts. The first part examines the degree to which the Russian securities market is integrated into the global financial system. The second part examines the factors of volatility and returns on Russian stock market assets. The objective of the third part is to address certain issues of efficiency in the banking sector, specifically, to examine the effects of economies of scale in the operations of Russian credit institutions.",
+  "keywords": "Russian economy; financial markets; stock market; banking system; securities market; volatility; cre",
+  "jel": "E44 G14 G15 G21 G24 G28 G32",
+  "bibliographic": {
+    "handle": "gai:rpaper:rpaper-2003-69p-1577",
+    "title": "Financial markets in transition economies: Some issues of development",
+    "year": 2003,
+    "month": null,
+    "issue": "69P",
+    "pages": "171-171",
+    "journal": null,
+    "volume": null,
+    "download": "2"
+  },
+  "extracted_title": "Financial markets in transition economies: Some issues of development"
+}

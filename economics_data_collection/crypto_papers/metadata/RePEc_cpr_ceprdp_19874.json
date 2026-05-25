@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19874",
+  "author": "Auer, Raphael & Koepfer, David & Sveda, Josef",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19874.html",
+  "abstract": "How exposed is the labour market to ever-advancing AI capabilities, to what extent does this substitute human labour, and how will it affect inequality? We address these questions in a simulation of 711 US occupations classified by the importance and level of cognitive skills. We base our simulations on the notion that AI can only perform skills that are within its capabilities and involve computer interaction. At low AI capabilities, 7% of skills are exposed to AI uniformly across the wage spectrum. At moderate and high AI capabilities, 17% and 36% of skills are exposed on average, and up to 45% in the highest wage quartile. Examining complementary versus substitution, we model the impact on side versus core occupational skills. For example, AI capable of bookkeeping helps doctors with administrative work, freeing up time for medical examinations, but risks the jobs of bookkeepers. We find that low AI capabilities complement all workers, as side skills are simpler than core skills. However, as AI capabilities advance, core skills in lower-wage jobs become exposed, threatening substitution and increased inequality. In contrast to the intuitive notion that the rise of AI may harm white-collar workers, we find that those remain safe longer as their core skills are hard to automate.",
+  "keywords": "Labour markets; Artificial intelligence; Employment; Inequality; Automation; ChatGPT; Gpt; Large Lan",
+  "jel": "E24 E51 G21 G28 J23 J24 M48 O30 O33",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19874",
+    "title": "The Rise of Generative AI: Modelling Exposure, Substitution, and Inequality Effects on the US Labour Market",
+    "creationdate": "Jan 2025",
+    "revisiondate": "",
+    "number": "19874",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Jan"
+  },
+  "extracted_title": "The Rise of Generative AI: Modelling Exposure, Substitution, and Inequality Effects on the US Labour Market"
+}

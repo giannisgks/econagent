@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Working Papers ECARES",
+    "publisher": "ULB -- Universite Libre de Bruxelles",
+    "link": "https://ideas.repec.org/s/eca/wpaper.html",
+    "handle": "repec:eca:wpaper"
+  },
+  "status": "valid",
+  "handle": "repec:eca:wpaper:2013/406859",
+  "author": "Sirui Li & Jing Su",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/eca/wpaper/2013-406859.html",
+  "abstract": "This paper studies how consumers’ concerns about fairness interact with third-degreeprice discrimination of a two-sided monopoly platform. We show that the presenceof fairness concerns creates a negative demand externality from low-willingness-to-payto high-willingness-to-pay consumers, that is, charging less to the former reduces thelatter’s demand. With this novel externality, price-discriminating among consumerstriggers fairness concerns, which lowers consumer-side demand and ultimately restrictsthe platform’s profit exploitation from the seller side. Hence, a platform whose profitpotential from sellers is larger would take consumers’ fairness concerns more seriouslyand price-discriminate less. The results can explain why some major online platforms—despite the huge profit potential of targeting prices—shy away from price discriminationin response to consumers’ fairness concerns, while others care little about unfairnesscomplaints when price-discriminating among consumers.",
+  "keywords": "fairness concerns; price descrimination; two-sided markets",
+  "jel": "D42 D91 L11 L86",
+  "bibliographic": {
+    "handle": "eca:wpaper:2013/406859",
+    "title": "Consumer Fairness Concerns and Price Discrimination of Two-Sided Platforms",
+    "creationdate": "11 May 2026",
+    "revisiondate": "",
+    "number": "2026-14",
+    "length": "39 p.",
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "Consumer Fairness Concerns and Price Discrimination of Two-Sided Platforms"
+}

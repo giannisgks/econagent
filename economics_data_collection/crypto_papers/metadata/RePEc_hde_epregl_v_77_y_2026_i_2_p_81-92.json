@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Ekonomski pregled",
+    "publisher": "Hrvatsko društvo ekonomista (Croatian Society of Economists)",
+    "link": "https://ideas.repec.org/s/hde/epregl.html",
+    "handle": "repec:hde:epregl"
+  },
+  "status": "valid",
+  "handle": "repec:hde:epregl:v:77:y:2026:i:2:p:81-92",
+  "author": "Monika Timková",
+  "doi": "10.32910/ep.77.2.1",
+  "link": "https://ideas.repec.org/a/hde/epregl/v77y2026i2p81-92.html",
+  "abstract": "The aim of this paper is to focus on new, innovative financial instruments, specifically modifications of express certificates, namely Step-down and Memory express certificates. The creation techniques are introduced, employing a combination of zero-coupon bonds and vanilla put and/or barrier put options that play a significant role in financial engineering. The analyzed creation of express certificates is examined from the perspectives of issuers and potential investors. The methodology of the paper is based on European-style vanilla put and barrier put options. Due to the lack of real-traded European vanilla options and barrier options, the calculations of option premiums are conducted using the statistical program R. The evaluation of the analyzed express certificates is scrutinized with an emphasis on costs and profits for the issuer and potential investor. The theoretical evaluation of the introduced modifications of the express certificates is applied to the stocks of the European company Bayer AG. Additionally, an analysis of profitability for the issuer and investor is performed at maturity. Specific characteristics of the proposed modifications of the express certificates are highlighted and compared with one another. The minimum profit is presented for the issuer and the investor in an ideal situation. Proposed certificates can be part of a personal investment portfolio. The main objective is to demonstrate the nature of the creation of Step-down and Memory express certificates while enhancing the knowledge of all potential investors. The research has one limitation, which is the unavailability of European vanilla put and barrier put options for European companies. Therefore, the theoretical prices are calculated.",
+  "keywords": "Investment certificate; express certificate; vanilla option; barrier option; option pricing.",
+  "jel": "G11 G13 H27",
+  "bibliographic": {
+    "handle": "hde:epregl:v:77:y:2026:i:2:p:81-92",
+    "title": "Design of Modified Express Certificates on One Underlying Asset",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "81-92",
+    "journal": null,
+    "volume": 77,
+    "download": "2"
+  },
+  "extracted_title": "Design of Modified Express Certificates on One Underlying Asset"
+}

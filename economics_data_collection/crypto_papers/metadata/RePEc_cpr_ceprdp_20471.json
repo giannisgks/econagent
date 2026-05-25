@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20471",
+  "author": "Chupilkin, Maxim & Javorcik, Beata & Peeva, Aleksandra & Plekhanov, Alexander",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20471.html",
+  "abstract": "This paper examines the impact of economic sanctions on the choice of invoicing currencies in international trade, focusing on the sanctions imposed on Russia following its full-scale invasion of Ukraine in February 2022. Using transaction-level data on Russiaâ€™s imports from 2016 to 2023, we document a significant shift away from US dollar (USD) invoicing toward increased use of the Chinese renminbi (CNY), particularly in trade with China and other neutral economies. By the second half of 2023, the CNY accounted for over a third of Russiaâ€™s import value, up from less than 4 percent in 2021. Employing a difference-in-difference approach, we identify several mechanisms driving this shift: geopolitical alignment, financial infrastructure such as currency swap lines with the Peopleâ€™s Bank of China, the threat of secondary sanctions, and rising transaction costs in Western currencies. Strategic complementarities and the exit of Western firms further accelerated this currency switching. Our findings suggest that trade sanctions, beyond reshaping trade flows, also contribute to fragmentation in the international monetary system, with long-term implications for the dominance of the USD in global commerce.",
+  "keywords": "China; Russia",
+  "jel": "E42 F14 F31 F51",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20471",
+    "title": "Exorbitant Privilege and Economic Sanctions",
+    "creationdate": "Jul 2025",
+    "revisiondate": "",
+    "number": "20471",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Jul"
+  },
+  "extracted_title": "Exorbitant Privilege and Economic Sanctions"
+}

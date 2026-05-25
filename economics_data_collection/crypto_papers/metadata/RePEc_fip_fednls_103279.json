@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Liberty Street Economics",
+    "publisher": "Federal Reserve Bank of New York",
+    "link": "https://ideas.repec.org/s/fip/fednls.html",
+    "handle": "repec:fip:fednls"
+  },
+  "status": "valid",
+  "handle": "repec:fip:fednls:103279",
+  "author": "Simone Lenzu",
+  "doi": "10.59576/lse.20260520",
+  "link": "https://ideas.repec.org/p/fip/fednls/103279.html",
+  "abstract": "In the third quarter of 2025, America’s largest tech firms for the first time spent more on capital investment than they earned from operations. The implication is that AI, a technology with the potential to make the economy more productive, is, for now, absorbing resources faster than it is generating returns. This post discusses how the tension between AI’s long-run promise and its short-run costs affects the outlooks for inflation, real activity, and financial stability.",
+  "keywords": "artificial intelligence (AI); central banking",
+  "jel": "O33 E52",
+  "bibliographic": {
+    "handle": "fip:fednls:103279",
+    "title": "AI’s Macroeconomic Challenges and Promises",
+    "creationdate": "20 May 2026",
+    "revisiondate": "",
+    "number": "20260520",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "AI’s Macroeconomic Challenges and Promises"
+}

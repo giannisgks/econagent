@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Economics",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jfinec.html",
+    "handle": "repec:eee:jfinec"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000620",
+  "author": "Andersen, Steffen & Dimmock, Stephen G. & Nielsen, Kasper Meisner & Peijnenburg, Kim",
+  "doi": "10.1016/j.jfineco.2026.104291",
+  "link": "https://ideas.repec.org/a/eee/jfinec/v181y2026ics0304405x26000620.html",
+  "abstract": "We test whether forecast bias affects individual investors’ stock trading by combining bias measures from laboratory experiments with administrative trade data. Forecast bias is positively associated with past excess returns of purchased stocks: Compared to contrarians, extrapolators purchase stocks with higher past returns. Forecast bias is negatively associated with capital gains of sold stocks. Forecast bias also explains investor heterogeneity in the relation between market returns and net flows. Taken together, forecast bias provides a unifying mechanism through which different salient performance measures — past stock returns, capital gains, and past market returns — shape corresponding purchase, sale, and net flow decisions.",
+  "keywords": "Extrapolation; Contrarian bias; Forecast bias; Expectations; Household finance; Experimental finance",
+  "jel": "G5 G11 G41 D84 D81",
+  "bibliographic": {
+    "handle": "eee:jfinec:v:181:y:2026:i:c:s0304405x26000620",
+    "title": "Extrapolators and contrarians: Forecast bias and individual investor stock trading",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 181,
+    "download": "3"
+  },
+  "extracted_title": "Extrapolators and contrarians: Forecast bias and individual investor stock trading"
+}

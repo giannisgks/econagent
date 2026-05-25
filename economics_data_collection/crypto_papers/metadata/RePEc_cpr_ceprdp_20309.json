@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20309",
+  "author": "Monnet, Cyril & Niepelt, Dirk & Taudien, Remo",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20309.html",
+  "abstract": "The proposed revision of the Swiss Banking Act introduces a public liquidity backstop (PLB) for distressed systemically important banks (SIBs), in part to facilitate resolution. We examine the impact of the PLB on fiscal balances, welfare, and the incentives of bank shareholders and management. A PLB, like too-big-to-fail (TBTF) status, acts as a subsidy for non-convertible bonds, which can create negative externalities. Corrective measures should be implemented before the PLB is activated to align incentives with societal interests. We conservatively estimate that UBS Group's TBTF status results in funding cost reductions of at least USD 2.9 billion in 2022. The risk for Switzerland of hosting SIBs warrants additional precautionary savings.",
+  "keywords": "Central bank; Public liquidity backstop; Too-big-to-fail; Subsidy; Banks",
+  "jel": "E42 E58 G28 G38 H81",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20309",
+    "title": "Pricing Liquidity Support: A PLB for Switzerland",
+    "creationdate": "May 2025",
+    "revisiondate": "",
+    "number": "20309",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "May"
+  },
+  "extracted_title": "Pricing Liquidity Support: A PLB for Switzerland"
+}

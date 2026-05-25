@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Accounting, Economics, and Law: A Convivium",
+    "publisher": "De Gruyter",
+    "link": "https://ideas.repec.org/s/bpj/aelcon.html",
+    "handle": "repec:bpj:aelcon"
+  },
+  "status": "valid",
+  "handle": "repec:bpj:aelcon:v:16:y:2026:i:2:p:211-243:n:1004",
+  "author": "Cornut St-Pierre Pascale & Gareau-Lindsay Jasmine",
+  "doi": "10.1515/ael-2024-0003",
+  "link": "https://ideas.repec.org/a/bpj/aelcon/v16y2026i2p211-243n1004.html",
+  "abstract": "Ever since the 2007–2008 financial crisis, the European banking sector and its regulating authorities have been seeking to revive securitization markets in Europe. The most recent attempt in this direction is the inscription of green securitization in the European sustainable finance agenda. Building on Katharina Pistor’s work on the legal coding of capital as well as Eve Chiapello’s work on financialization as a socio-technical process, our proposed contribution focuses on the legal structuring of green securitization. Based on the legal documentation and sustainability frameworks of four recent green securitization deals tied to energy-efficiency home improvements, it critically examines the new kind of financial circuits that is being constructed to channel funds towards projects deemed to create positive impacts on the environment. Our analysis shows that green securitization’s current legal structure fails to properly incorporate sustainability considerations, whether in its contractual terms, financial metrics, or parties involved.",
+  "keywords": "sustainable finance; green securitization; legal structuring",
+  "jel": "G23 G24 G39 K22",
+  "bibliographic": {
+    "handle": "bpj:aelcon:v:16:y:2026:i:2:p:211-243:n:1004",
+    "title": "Green Securitization, A Legal Structure Currently Unfit for Ecological Transition",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "211-243",
+    "journal": null,
+    "volume": 16,
+    "download": "3"
+  },
+  "extracted_title": "Green Securitization, A Legal Structure Currently Unfit for Ecological Transition"
+}

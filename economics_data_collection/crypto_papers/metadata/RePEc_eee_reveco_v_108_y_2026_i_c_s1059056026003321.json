@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003321",
+  "author": "Al khatib, Abdullah Mohammad Ghazi & Alshaib, Bayan Mohamad",
+  "doi": "10.1016/j.iref.2026.105219",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026003321.html",
+  "abstract": "Artificial Intelligence (AI) is reconfiguring labor markets with profound, heterogeneous effects on skills and wages. While existing models offer qualitative insights, they often lack the quantitative rigor for testable predictions. This paper develops a novel simulation model extending the standard task-based framework from a one-dimensional continuum to a two-dimensional space (cognitive complexity and codifiability) with a dynamic AI capability frontier. Calibrated to match empirical stylized facts, such as the high-skill wage premium, our model generates three key findings. First, AI's advance consistently widens the wage gap between high- and low-skill workers. Second, the rate of inequality growth slows when AI becomes a stronger substitute for human labor, as broad displacement compresses wage growth across the skill spectrum. Third, counterfactual policy simulations reveal a strict efficiency-equity trade-off: interventions managing AI's adoption pace (e.g., an &quot;AI tax&quot;) effectively mitigate inequality but dampen aggregate output, while training subsidies and labor supply expansions prove less effective against structural automation. Our work provides a methodologically transparent tool for analyzing the future of work.",
+  "keywords": "Artificial intelligence; Labor markets; Wage inequality; Computational simulation; Elasticity of sub",
+  "jel": "J24 J31 O33 C63",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026003321",
+    "title": "The heterogeneous effects of artificial intelligence on labor markets: A calibrated simulation of skills, tasks, and wages",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "The heterogeneous effects of artificial intelligence on labor markets: A calibrated simulation of skills, tasks, and wages"
+}

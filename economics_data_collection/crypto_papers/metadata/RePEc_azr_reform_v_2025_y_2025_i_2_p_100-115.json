@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "The Scientific-Analytical Journal \"Economic Reforms\"",
+    "publisher": "Center for Analysis of Economic Reforms and Communication of the Republic of Azerbaijan",
+    "link": "https://ideas.repec.org/s/azr/reform.html",
+    "handle": "repec:azr:reform"
+  },
+  "status": "valid",
+  "handle": "repec:azr:reform:v:2025:y:2025:i:2:p:100-115",
+  "author": "Ulkar Mammadov",
+  "doi": "10.30546/2790-2196.02.13.2025.3029",
+  "link": "https://ideas.repec.org/a/azr/reform/v2025y2025i2p100-115.html",
+  "abstract": "The aim of this study is to evaluate the relationship between the development of digital infrastructure and the competitiveness of the tourism sector in Azerbaijan from both theoretical and empirical perspectives. Within the framework of the study, the concept of digital infrastructure, the mechanisms of competitiveness formation in the tourism sector, and the institutional characteristics of digital transformation policies in Azerbaijan are examined....",
+  "keywords": "digital infrastructure; tourism sector; competitiveness; OLS; internet penetration; Azerbaijan",
+  "jel": "L83 L86 O33 O38 Z32",
+  "bibliographic": {
+    "handle": "azr:reform:v:2025:y:2025:i:2:p:100-115",
+    "title": "The impact of digital infrastructure development on the competitiveness of the tourism sector in Azerbaijan",
+    "year": 2025,
+    "month": "February",
+    "issue": "2",
+    "pages": "100-115",
+    "journal": null,
+    "volume": 2025,
+    "download": "2"
+  },
+  "extracted_title": "The impact of digital infrastructure development on the competitiveness of the tourism sector in Azerbaijan"
+}

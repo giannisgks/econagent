@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Finance Research Letters",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/finlet.html",
+    "handle": "repec:eee:finlet"
+  },
+  "status": "valid",
+  "handle": "repec:eee:finlet:v:101:y:2026:i:c:s1544612326003764",
+  "author": "Canofari, Paolo & Tedeschi, Marco",
+  "doi": "10.1016/j.frl.2026.109846",
+  "link": "https://ideas.repec.org/a/eee/finlet/v101y2026ics1544612326003764.html",
+  "abstract": "This paper examines the dynamic interaction among stock markets, renewable energy assets, and digital assets in the period following the Russian invasion of Ukraine. This study addresses a gap in the literature by jointly linking factor decomposition, time–frequency dependence, and out-of-sample portfolio performance of renewable assets. Our results show that renewable energy assets display weak and mostly non-significant exposure to financial market uncertainty, supporting their role as a defensive investment during periods of turmoil, as suggested by the additional portfolio analysis. These findings highlight the diversification benefits of clean energy investments and provide new evidence on structural changes in investor preferences under heightened uncertainty.",
+  "keywords": "Cryptocurrencies; Renewable energy; Wavelet coherence; Stock market; Uncertainty",
+  "jel": "G11 Q40",
+  "bibliographic": {
+    "handle": "eee:finlet:v:101:y:2026:i:c:s1544612326003764",
+    "title": "Are renewable energy assets defensive under financial market uncertainty? Evidence from a combined PCA–wavelet–portfolio analysis",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 101,
+    "download": "3"
+  },
+  "extracted_title": "Are renewable energy assets defensive under financial market uncertainty? Evidence from a combined PCA–wavelet–portfolio analysis"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20463",
+  "author": "Kretschmer, Tobias & Loh, Johannes & Wetzler, Sophia",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20463.html",
+  "abstract": "This review article synthesizes the current literature on online community platforms, emphasizing their unique governance challenges and the implications for platform management and research. Unlike conventional multi-sided platforms, online communities rely heavily on voluntary contributions, decentralized coordination, and socioemotional incentives. Governance in these communities is often based on self-regulation, peer moderation, and informal norms, although formal roles and rules increasingly emerge as communities grow. The article explores mechanisms such as information seeding, signaling, contests, and reputation-based incentives to guide contributor behavior without compromising autonomy. Despite a rich body of research, several promising avenues remain underexplored. These include understanding the evolution of production and governance functions in decentralized settings, the interplay between cross-community participation, the impact of communication channel multiplicity, and the threat of community fragmentation due to platform dissatisfaction. As such, online communities not only represent distinct organizational forms but also serve as valuable testbeds for studying broader platform dynamics in environments with limited managerial control.",
+  "keywords": "Non-monetary rewards",
+  "jel": "L17 L82 L86",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20463",
+    "title": "Governing Online Community Platforms",
+    "creationdate": "Jul 2025",
+    "revisiondate": "",
+    "number": "20463",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Jul"
+  },
+  "extracted_title": "Governing Online Community Platforms"
+}

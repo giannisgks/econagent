@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Ekonomski pregled",
+    "publisher": "Hrvatsko društvo ekonomista (Croatian Society of Economists)",
+    "link": "https://ideas.repec.org/s/hde/epregl.html",
+    "handle": "repec:hde:epregl"
+  },
+  "status": "valid",
+  "handle": "repec:hde:epregl:v:77:y:2026:i:2:p:108-121",
+  "author": "Shqipdona Hashani Siqani & Arbana Sahiti Ramushi",
+  "doi": "10.32910/ep.77.2.3",
+  "link": "https://ideas.repec.org/a/hde/epregl/v77y2026i2p108-121.html",
+  "abstract": "This study examines how digital transformation influences accountability in non-governmental organizations (NGOs) in the Western Balkans, focusing on the key dimensions of accountability: transparency, legitimacy, and effectiveness. Digital transformation is conceptualized in three stages: digitisation, digitalisation, and digital transformation, each representing a distinct level of technological integration and organizational change. To evaluate the effects of digitisation, digitalisation, and digital transformation on transparency, legitimacy, and effectiveness, we collected primary data from a representative sample of NGOs and applied a range of statistical techniques, including Pearson’s correlation, linear regression, ANOVA, and cluster analysis. The findings indicate that digitalisation and digital transformation significantly enhance accountability mechanisms, whereas more basic forms of digitisation tend to have a limited or inconsistent effect. The significance of intentional and well-managed digital transformation is highlighted as a pathway for NGOs to build trust, demonstrate responsible stewardship, and strengthen their contribution to social and economic development in transitional contexts such as the Western Balkans. This study contributes to the literature on organizational accountability by providing insights into how different levels of digital transformation, digitisation, digitalisation, and digital transformation, affect transparency, legitimacy, and effectiveness in NGOs in the Western Balkans, thereby enhancing understanding of how digital initiatives can reinforce organizational capacity and performance.",
+  "keywords": "Digital transformation; NGOs; Accountability; Transparency; Legitimacy; Effectiveness.",
+  "jel": "L31 M41 M42 H83 O33",
+  "bibliographic": {
+    "handle": "hde:epregl:v:77:y:2026:i:2:p:108-121",
+    "title": "Reframing Accountability through Digital Transformation in Non-Governmental Organizations",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "108-121",
+    "journal": null,
+    "volume": 77,
+    "download": "2"
+  },
+  "extracted_title": "Reframing Accountability through Digital Transformation in Non-Governmental Organizations"
+}

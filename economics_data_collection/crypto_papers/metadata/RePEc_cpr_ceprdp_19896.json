@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19896",
+  "author": "Zhang, Lehan & Gratton, Gabriele & Grosjean, Pauline & Yousaf, Hasin",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19896.html",
+  "abstract": "We show how politicians polarize policy-relevant public debates. Analyzing 4.75 million tweets about 57 mass shootings events (2016-2022) with two-way fixed effects and event studies methodologies, we show that the partisan and tribal content of tweets---our measure of online polarization---systematically increases after a politician first tweets about an event. Our detailed analysis of the timing of political interventions suggests that politicians do not intervene in response to specific characteristics of the debate or the event, nor to immediate changes in the debate. Interventions by other (not politicians) focal influencers do not polarize the public debate. We show how the rhetorical supply of politicians explains the unique polarizing effect of political interventions.",
+  "keywords": "Twitter; Partisanship; Polarization",
+  "jel": "D83 L86 Z13",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19896",
+    "title": "Adding Fuel to the (Gun)Fire: How Politicians Polarize the Public Debate",
+    "creationdate": "Jan 2025",
+    "revisiondate": "",
+    "number": "19896",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Jan"
+  },
+  "extracted_title": "Adding Fuel to the (Gun)Fire: How Politicians Polarize the Public Debate"
+}

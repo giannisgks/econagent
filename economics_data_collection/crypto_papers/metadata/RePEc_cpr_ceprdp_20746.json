@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20746",
+  "author": "D'Andrea, Angelo & Hitayezu, Patrick & Kpodar, Kangni & Limodio, Nicola & Presbitero, Andrea",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20746.html",
+  "abstract": "Combining administrative data on credit, mortgages, and construction in Rwanda, this paper shows that technology helps overcome imperfections in property rights and foster the development of the mortgage market. Exploiting quasi-experimental variation in 3G internet coverage and a land title reform, we find that mobile connectivity shifts borrowers from microfinance to banks. 3G internet facilitates the distribution of land titles, which borrowers use as collateral for bank loans and mortgages, thus promoting household investment in real estate. A mediation analysis and structural estimation reveal that the property rights channel accounts for 30â€“37% of the effect of mobile internet on bank lending and 75â€“80% of the effect on collateralized loans.",
+  "keywords": "Mortgage; Banks; Credit",
+  "jel": "G21 G23 O33",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20746",
+    "title": "Developing the Mortgage Market: Technology, Property Rights, and Banking",
+    "creationdate": "Oct 2025",
+    "revisiondate": "",
+    "number": "20746",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Oct"
+  },
+  "extracted_title": "Developing the Mortgage Market: Technology, Property Rights, and Banking"
+}

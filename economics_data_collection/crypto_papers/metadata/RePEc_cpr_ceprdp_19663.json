@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19663",
+  "author": "Crosignani, Matteo & Prazad, Saketh",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19663.html",
+  "abstract": "We show that banks â€œextended-and-pretendedâ€ their impaired CRE mortgages in the post-pandemic period to avoid writing off their capital, leading to credit misallocation and a buildup of financial fragility. We detect this behavior using loan-level supervisory data on maturity extensions, bank assessment of credit risk, and realized defaults for loans to property owners and REITs. Extend-and-pretend crowds out new credit provision, leading to a 4.8â€“5.3% drop in CRE mortgage origination since 2022:Q1 and fuels the amount of CRE mortgages maturing in the near term. As of 2023:Q4, this â€œmaturity wallâ€ represents 27% of bank capital.",
+  "keywords": "",
+  "jel": "G21 E51 R33",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19663",
+    "title": "Extend-and-Pretend in the U.S. CRE Market",
+    "creationdate": "Nov 2024",
+    "revisiondate": "",
+    "number": "19663",
+    "length": null,
+    "download": "2",
+    "year": "2024",
+    "month": "Nov"
+  },
+  "extracted_title": "Extend-and-Pretend in the U.S. CRE Market"
+}

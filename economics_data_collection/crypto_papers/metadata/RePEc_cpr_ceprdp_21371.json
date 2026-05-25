@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21371",
+  "author": "Drechsel, Thomas & Miura, Ko",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21371.html",
+  "abstract": "Bank regulation supports financial stability, but might constrain economic activity. This paper estimates the macroeconomic effects of bank regulation using a high-frequency identification approach. We measure market surprises in a bank stock price index during a narrow time window around Federal Reserve speeches that discuss the US banking system and its regulation. We then develop a sign restriction procedure to elicit the variation in these market surprises that can be interpreted as news about bank regulation. News that bank regulation will be tighter than expected mitigates risk in the banking sector, but reduces economic activity by increasing banks' funding costs and tightening loan supply. A 10 basis point regulation-induced peak reduction in bank risk premiums is accompanied by a 15 basis point peak increase in the unemployment rate. Compared to previous studies, these magnitudes suggest a relatively high macroeconomic cost of tightening bank regulation, at least in the short run.",
+  "keywords": "Federal Reserve; Bank regulation; Macroprudential policy; High-frequency identification; Sign restri",
+  "jel": "E44 E51 E52 E58 G28",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21371",
+    "title": "The Macroeconomic Effects of Bank Regulation: New Evidence from a High-Frequency Approach",
+    "creationdate": "Apr 2026",
+    "revisiondate": "",
+    "number": "21371",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Apr"
+  },
+  "extracted_title": "The Macroeconomic Effects of Bank Regulation: New Evidence from a High-Frequency Approach"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Český finanční a účetní časopis",
+    "publisher": "Prague University of Economics and Business",
+    "link": "https://ideas.repec.org/s/prg/jnlcfu.html",
+    "handle": "repec:prg:jnlcfu"
+  },
+  "status": "valid",
+  "handle": "repec:prg:jnlcfu:v:2026:y:2026:i:1:id:626:p:4-20",
+  "author": "Bohumil Stádník",
+  "doi": "10.18267/j.cfuc.626",
+  "link": "https://ideas.repec.org/a/prg/jnlcfu/v2026y2026i1id626p4-20.html",
+  "abstract": "The view of ordinary investors, based on a basic knowledge of the sensitivity of the bond price to changes in interest rates, assumes that bonds with longer maturities generally exhibit higher price volatility than short-term bonds, and therefore volatility decreases over the life of the bond - as the time approaches maturity. However, this research, which expands, refines and illustrates the author's previous studies, shows that this view represents only one of several possible variants.",
+  "keywords": "Bond volatility; volatility envelope; bond volatility patterns; Volatilita dluhopisů; obálka vývoje ",
+  "jel": "G10 G23",
+  "bibliographic": {
+    "handle": "prg:jnlcfu:v:2026:y:2026:i:1:id:626:p:4-20",
+    "title": "Introduction to Bond Volatility Envelopes<BR>[Úvod do obálek volatility dluhopisů]",
+    "year": 2026,
+    "month": null,
+    "issue": "1",
+    "pages": "4-20",
+    "journal": null,
+    "volume": 2026,
+    "download": "3"
+  },
+  "extracted_title": "Introduction to Bond Volatility Envelopes<BR>[Úvod do obálek volatility dluhopisů]"
+}

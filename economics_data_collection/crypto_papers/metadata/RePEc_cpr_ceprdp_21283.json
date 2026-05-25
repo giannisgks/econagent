@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21283",
+  "author": "Crosignani, Matteo & Le, Hanh",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21283.html",
+  "abstract": "We document large and persistent cross-sectional differences in banksâ€™ propensity to lend to minorities based on bank stakeholdersâ€™ aversion to inequality. Using mortgage application data from the Home Mortgage Disclosure Act, we show that banks with more inequality-averse stakeholders are more likely to approve applications in high-minority relative to low-minority areas and, within census tracts, from non-white borrowers relative to white borrowers. These differences (i) are not driven by applicant selection or loan officer assignment, (ii) coincide with stakeholder alignment, reflected in depositor retention and disclosure of initiatives for underserved communities, and (iii) do not predict worse ex-post loan performance.",
+  "keywords": "",
+  "jel": "G21 J15 E51",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21283",
+    "title": "Stakeholdersâ€™ Aversion to Inequality and Bank Lending to Minorities",
+    "creationdate": "Mar 2026",
+    "revisiondate": "",
+    "number": "21283",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Mar"
+  },
+  "extracted_title": "Stakeholdersâ€™ Aversion to Inequality and Bank Lending to Minorities"
+}

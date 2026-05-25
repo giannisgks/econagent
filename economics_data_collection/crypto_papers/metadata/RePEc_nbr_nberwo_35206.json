@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "NBER Working Papers",
+    "publisher": "National Bureau of Economic Research, Inc",
+    "link": "https://ideas.repec.org/s/nbr/nberwo.html",
+    "handle": "repec:nbr:nberwo"
+  },
+  "status": "valid",
+  "handle": "repec:nbr:nberwo:35206",
+  "author": "Winston Wei Dou & Wei Wang & Wenyu Wang",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/nbr/nberwo/35206.html",
+  "abstract": "Distressed firms need urgent financing to preserve operations and avoid inefficient liquidation, but they borrow in concentrated markets shaped by existing-creditor blocking power and a small group of specialized lenders. We show that these borrowers pay exceptionally high loan spreads even after removing compensation for credit risk, liquidity risk, and non-risk loan-making costs. To quantify and decompose lender market power, we develop and estimate a dynamic game-theoretic model of distressed lending with latent demand heterogeneity, endogenous lender participation, creditor blocking power, and tacit collusion sustained by repeated syndication. Using granular facility-level data on debtor-in-possession (DIP) loans and highly speculative loans, we find that lender market power explains 533 bps of risk-adjusted spreads in the DIP loan market and 300 bps in the highly speculative loan market, including about 140 bps from tacit collusion in each market. Lender market power is therefore a major source of financial distress costs, reducing survival-critical liquidity by 16–20% and thereby worsening asset-value destruction.",
+  "keywords": "",
+  "jel": "C11 D43 G12 G18 G2 G21 G23 G28 K21 L13 L",
+  "bibliographic": {
+    "handle": "nbr:nberwo:35206",
+    "title": "The Cost of Intermediary Market Power for Distressed Borrowers",
+    "creationdate": "May 2026",
+    "revisiondate": "",
+    "number": "35206",
+    "length": null,
+    "download": "3",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "The Cost of Intermediary Market Power for Distressed Borrowers"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20887",
+  "author": "Hueller, Francesca & Novelli, Elena & Aversa, Paolo & Kretschmer, Tobias",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20887.html",
+  "abstract": "We examine how a platformâ€™s governance shock reshapes the strategic value of app connectivity. We distinguish between connectivityâ€™s functional value and commercial value. We theorize that governance interventions restricting access to directly monetizable user-level data reduce the commercial returns to connectivity while leaving functional incentives unchanged. Leveraging Appleâ€™s App Tracking Transparency (ATT) policyâ€”a shock that curtailed cross-app trackingâ€”we analyze nearly 1,000 Health & Fitness apps on iOS and Android from 2018 to 2021. We find that applications with greater pre-ATT exposure to connected data along the 3Vs (Volume, Variety, Velocity) significantly reduce connectivity after the shock relative to Android counterparts, especially tracking-intensive and single-homing applications. Connectivityâ€™s performance benefits weaken after ATT. Our findings clarify how platform governance reshapes complementorsâ€™ incentives.",
+  "keywords": "Privacy",
+  "jel": "L82 L86",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20887",
+    "title": "A Dollar for Your Data: Connectivity in the Wake of Apple's Tracking Transparency Policy",
+    "creationdate": "Dec 2025",
+    "revisiondate": "",
+    "number": "20887",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Dec"
+  },
+  "extracted_title": "A Dollar for Your Data: Connectivity in the Wake of Apple's Tracking Transparency Policy"
+}

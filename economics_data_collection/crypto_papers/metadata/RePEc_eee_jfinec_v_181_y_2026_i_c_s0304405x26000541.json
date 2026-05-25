@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Economics",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jfinec.html",
+    "handle": "repec:eee:jfinec"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000541",
+  "author": "Huang, Teng & Sacchetto, Stefano",
+  "doi": "10.1016/j.jfineco.2026.104283",
+  "link": "https://ideas.repec.org/a/eee/jfinec/v181y2026ics0304405x26000541.html",
+  "abstract": "We study the rationale behind firms’ investment in risky financial assets by formulating and estimating a dynamic model in which firms allocate their precautionary savings to both safe and risky securities. In equilibrium, risky financial asset holdings are positively related to the sensitivity of a firm’s financing deficit to the risky asset returns—the “financing deficit beta”. Using a comprehensive sample of US corporate financial asset holdings, we find evidence of a positive correlation between risky financial asset holdings and financing deficit betas that capture firms’ incentives to hedge interest-rate risk. Precautionary motives are stronger in small, high-volatility, and R&D-intensive firms.",
+  "keywords": "Cash holdings; Bond securities; State-contingent liquidity; Interest risk; Corporate investment",
+  "jel": "G11 G31 G32",
+  "bibliographic": {
+    "handle": "eee:jfinec:v:181:y:2026:i:c:s0304405x26000541",
+    "title": "Bonding with risk: Corporate investment and savings in risky financial assets",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 181,
+    "download": "3"
+  },
+  "extracted_title": "Bonding with risk: Corporate investment and savings in risky financial assets"
+}

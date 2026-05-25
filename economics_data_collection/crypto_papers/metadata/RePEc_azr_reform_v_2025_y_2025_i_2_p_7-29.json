@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "The Scientific-Analytical Journal \"Economic Reforms\"",
+    "publisher": "Center for Analysis of Economic Reforms and Communication of the Republic of Azerbaijan",
+    "link": "https://ideas.repec.org/s/azr/reform.html",
+    "handle": "repec:azr:reform"
+  },
+  "status": "valid",
+  "handle": "repec:azr:reform:v:2025:y:2025:i:2:p:7-29",
+  "author": "Mazahir Afandiyev & Aygun Ahmadova",
+  "doi": "10.30546/2790-2196.02.13.2025.3015",
+  "link": "https://ideas.repec.org/a/azr/reform/v2025y2025i2p7-29.html",
+  "abstract": "This article analyzes the contribution of artificial intelligence to the Sustainable Development Goals (SDGs) within the framework of global and national policy agendas. Drawing on international reports and policy documents, the study evaluates the opportunities created by artificial intelligence in areas such as healthcare, education, agriculture, energy, water resource management, public administration, and innovation, as well as the associated ethical, legal, institutional, and environmental risks.The article also provides a comparative analysis...",
+  "keywords": "artificial intelligence; sustainable development goals; digital transformation; digital economy; inn",
+  "jel": "O31 O33 O38 Q01",
+  "bibliographic": {
+    "handle": "azr:reform:v:2025:y:2025:i:2:p:7-29",
+    "title": "Artificial intelligence and the sustainable development goals: A global perspective and the Azerbaijan context",
+    "year": 2025,
+    "month": "February",
+    "issue": "2",
+    "pages": "7-29",
+    "journal": null,
+    "volume": 2025,
+    "download": "2"
+  },
+  "extracted_title": "Artificial intelligence and the sustainable development goals: A global perspective and the Azerbaijan context"
+}

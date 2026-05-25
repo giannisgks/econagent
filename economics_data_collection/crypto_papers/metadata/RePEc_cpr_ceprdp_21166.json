@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21166",
+  "author": "Amiti, Mary & Kashyap, Anil K & Kovner, Anna & Weinstein, David",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21166.html",
+  "abstract": "We document significant variation in interest rates among similar commercial and industrial loans using confidential supervisory data on the largest US banks. This dispersion does not appear to be due to risk. We rationalize the data using a search cost model and find that search costs are highest for smaller and riskier borrowers and lower for public firms, consistent with predictable differences in the costs of screening and monitoring. We find that search costs are substantial. Over a third of firms behave as if they do not comparison shop; half of all firms appear to only obtain two quotes before picking a lender; while the remaining firms behave as if they search widely.",
+  "keywords": "",
+  "jel": "E51 G21 G32",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21166",
+    "title": "Why Do Firms Pay Different Interest Rates on Their Bank Loans?",
+    "creationdate": "Feb 2026",
+    "revisiondate": "",
+    "number": "21166",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Feb"
+  },
+  "extracted_title": "Why Do Firms Pay Different Interest Rates on Their Bank Loans?"
+}

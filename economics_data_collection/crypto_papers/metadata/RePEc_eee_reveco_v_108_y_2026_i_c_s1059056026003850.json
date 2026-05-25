@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003850",
+  "author": "Guettoufi, Yacine",
+  "doi": "10.1016/j.iref.2026.105272",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026003850.html",
+  "abstract": "This study investigated AI adoption's impact on financial performance among 115 Algerian firms from 2016 to 2023, a period witnessing AI adoption rise from 0% to 73.91%. Preliminary analysis indicated AI adopters exhibited superior gross profit margins and return on assets, with reduced fixed asset turnover. However, rigorous regression analysis accounting for firm-specific characteristics demonstrated these performance differences were predominantly statistically insignificant, revealing selection bias rather than authentic AI-driven effects. The single significant finding identified a marginally negative correlation between AI adoption and cash-to-assets ratios, suggesting enhanced liquidity management. This research emphasizes the difficulty of quantifying AI's financial impact in emerging markets, where apparent performance advantages may reflect inherent organizational characteristics rather than technology implementation. The study contributes essential empirical evidence to the sparse literature on AI adoption in developing economies.",
+  "keywords": "Artificial intelligence; Financial performance; Emerging markets",
+  "jel": "G30 G32 O33 M15",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026003850",
+    "title": "Assessing the impact of artificial intelligence adoption on corporate financial performance: Evidence from emerging markets",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Assessing the impact of artificial intelligence adoption on corporate financial performance: Evidence from emerging markets"
+}

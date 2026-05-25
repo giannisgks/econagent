@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20722",
+  "author": "Reuter, Marco & Agur, Itai & Copestake, Alexander & MartÃ­nez PerÃ­a, Maria Soledad & Teoh, Ken",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20722.html",
+  "abstract": "Cross-border payments are changing: existing intermediaries are upgrading their networks and new platforms based on novel digital forms of money are being explored, even as geoeconomic fragmentation is introducing new frictions. We develop a stylized model to assess the potential implications for the level and volatility of capital flows and exchange rates. On levels, we find that lower frictions in cross-border payments reduce UIP deviations and increase capital flows. On volatility, we find that the impact of lower frictions depends on the type of shock and the degree to which frictions decline. For real shocks, lower frictions increase capital flow volatility and reduce exchange rate volatility. For financial shocks, lower frictions increase exchange rate volatility while the impact on capital flow volatility is ambiguous. Specifically, when frictions decline by a small amount, capital flow volatility increases, while the opposite holds when the reduction in frictions is large. An increase in frictions reverses these results.",
+  "keywords": "",
+  "jel": "E42 F31 F32 G15",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20722",
+    "title": "Payment Frictions, Capital Flows, and Exchange Rates",
+    "creationdate": "Oct 2025",
+    "revisiondate": "",
+    "number": "20722",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Oct"
+  },
+  "extracted_title": "Payment Frictions, Capital Flows, and Exchange Rates"
+}

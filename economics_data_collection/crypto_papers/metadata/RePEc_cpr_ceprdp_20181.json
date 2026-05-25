@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20181",
+  "author": "Behn, Markus & Claessens, Stijn & Gambacorta, Leonardo & Reghezza, Alessio",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20181.html",
+  "abstract": "We investigate the interaction between monetary and macroprudential policy in affecting banksâ€™ lending and risk-taking behaviour using rich euro area credit registry data and exploiting a unique setting that combined a sharp and unexpected monetary tightening with a wave of macroprudential tightening initiated before. While, for the average bank, required capital buffer increases did not significantly reduce lending additionally during the monetary tightening, for those banks that became capital-constrained lending fell by about 1.3-1.8 percentage points more for existing credit relationships and new bank-firm relationships were 2.5-4.4 percentage points less likely to be established, both relative to better-capitalized banks. In addition, such banks were more reluctant to pass higher policy interest rates on to their borrowers and took fewer risks, with a greater reduction in the LTV ratio for newly originated loans, and less reliance on risky assets, such as commercial real estate, as collateral. Our analysis shows that when calibrating monetary and macroprudential policies, it is crucial to account for the effects of policy interactions and the role of bank heterogeneity.",
+  "keywords": "Bank lending; Risk-taking; Macroprudential policy; Monetary policy",
+  "jel": "E5 E51 G18 G21",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20181",
+    "title": "Macroprudential and Monetary Policy Tightening: More than a Double Whammy?",
+    "creationdate": "Apr 2025",
+    "revisiondate": "",
+    "number": "20181",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Apr"
+  },
+  "extracted_title": "Macroprudential and Monetary Policy Tightening: More than a Double Whammy?"
+}

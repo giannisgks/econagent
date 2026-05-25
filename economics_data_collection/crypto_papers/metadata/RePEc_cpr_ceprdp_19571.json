@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19571",
+  "author": "Ederer, Florian & Goldsmith-Pinkham, Paul & Jensen, Kyle",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19571.html",
+  "abstract": "Economics Job Market Rumors (EJMR) is an online forum and clearinghouse for information on the academic job market for economists. It also includes content that is abusive, defamatory, racist, misogynistic, or otherwise â€œtoxic.â€ Almost all of this content is created anonymously by contributors who receive a four-character username when posting on EJMR. Using only publicly available data we show that the statistical properties of the scheme by which these usernames were generated allows the IP addresses from which most posts were made to be determined with high probability.1 We recover 47,630 distinct IP addresses of EJMR posters and attribute them to 66.1% of the roughly 7 million posts made over the past 12 years. We geolocate posts and describe aggregated cross-sectional variationâ€”particularly regarding toxic, misogynistic, and hate speechâ€”across sub-forums, geographies, institutions, and IP addresses. Our analysis suggests that content on EJMR comes from all echelons of the economics profession, including, but not limited to, its elite institutions.",
+  "keywords": "",
+  "jel": "C55 D83 D91 L86 Z13",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19571",
+    "title": "Anonymity and Identity Online",
+    "creationdate": "Oct 2024",
+    "revisiondate": "",
+    "number": "19571",
+    "length": null,
+    "download": "2",
+    "year": "2024",
+    "month": "Oct"
+  },
+  "extracted_title": "Anonymity and Identity Online"
+}

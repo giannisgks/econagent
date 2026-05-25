@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Economics",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/inecon.html",
+    "handle": "repec:eee:inecon"
+  },
+  "status": "valid",
+  "handle": "repec:eee:inecon:v:161:y:2026:i:c:s002219962500131x",
+  "author": "Pyun, Sungjune & Sulaeman, Johan",
+  "doi": "10.1016/j.jinteco.2025.104174",
+  "link": "https://ideas.repec.org/a/eee/inecon/v161y2026ics002219962500131x.html",
+  "abstract": "Stock markets of countries that actively engage in international trade may move together more or less depending on their international trade linkages. This paper demonstrates that the stock markets of two countries are less likely to move together if these countries compete intensely in their export product markets. This is in contrast to the higher stock co-movement of countries that share similar exposures to common demand shocks. The empirical patterns imply that stronger cross-border trade linkages may not result in higher cross-market return correlations.",
+  "keywords": "Trade competition; Trade linkages; Comovement; International stock returns",
+  "jel": "G11 G12 G15 F14",
+  "bibliographic": {
+    "handle": "eee:inecon:v:161:y:2026:i:c:s002219962500131x",
+    "title": "Cross-border trade competition and international stock return comovement",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 161,
+    "download": "3"
+  },
+  "extracted_title": "Cross-border trade competition and international stock return comovement"
+}

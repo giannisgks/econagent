@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20049",
+  "author": "Claessens, Stijn & Glaessner, Thomas & Klingebiel, Daniela",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20049.html",
+  "abstract": "Central banks have successfully used their policy tools in recent decades to meet key mandates in monetary policy, financial stability and payments. They have largely succeeded in controlling inflation and stabilizing economies and financial systems. This paper argues, however, that diminishing central bank financial strength increasingly threatens their operational capacity, credibility, and independence. Past policy responses to shocks have bloated many central banksâ€™ balance sheets and have already resulted in large losses. Key trendsâ€”notably high public debt levels, large fiscal deficits, rising populism, technological advances and growing geostrategic fragmentationâ€”further strain central bank financial strength. To safeguard independence and avoid political interference, central banks must proactively strengthen their financial position. Recommended measures include improving financial reporting, building larger capital buffers, implementing automatic fiscal recapitalization mechanisms with clearly defined triggers, and conducting stress tests. For many central banks, declining seigniorage incomeâ€”due to the rising use of innovative payment technologiesâ€”necessitates developing new revenue sources to cover operational costs. Potential sources include new or increased fees for key financial oversight functions and liquidity facilities, which can also improve private sector risk management incentives. Somewhat reducing the remuneration on commercial bank reserves and introducing additional fees can also raise revenues. Central banks should maintain a long-term perspective on their core mandates and, where changes are justified on their own merits, adjust policies and tools to uphold their financial strength. Possible adjustments include reducing reliance on unconventional monetary policies, transitioning to a scarce central bank reserves regime, and increasing risk- and cost-sharing with the private sector to limit excessive central banksâ€™ balance sheet",
+  "keywords": "Seigniorage; Monetary policy; Financial stability; Central bank independence; Fiscal dominance",
+  "jel": "E02 E42 E58 E62 F36 F42 F53 F65 G18 G28 ",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20049",
+    "title": "Future Proofing Central Banksâ€™ Financial Strength",
+    "creationdate": "Mar 2025",
+    "revisiondate": "",
+    "number": "20049",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Mar"
+  },
+  "extracted_title": "Future Proofing Central Banksâ€™ Financial Strength"
+}

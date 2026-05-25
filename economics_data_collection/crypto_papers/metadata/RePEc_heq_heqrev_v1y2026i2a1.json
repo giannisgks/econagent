@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Hequation Review",
+    "publisher": "Hequation",
+    "link": "https://ideas.repec.org/s/heq/heqrev.html",
+    "handle": "repec:heq:heqrev"
+  },
+  "status": "valid",
+  "handle": "repec:heq:heqrev:v1y2026i2a1",
+  "author": "Olaniyi Evans",
+  "doi": "10.6084/m9.figshare.32338764",
+  "link": "https://ideas.repec.org/a/heq/heqrev/v1y2026i2a1.html",
+  "abstract": "Regional digital trade pacts are emerging as the binding instruments through which middle-income economies attempt to coordinate data, payment, and platform rules amid stalled multilateral negotiations. This article examines three templates in 2025â€“2026: ASEAN's Digital Economy Framework Agreement (DEFA), the African Continental Free Trade Area (AfCFTA) Digital Trade Protocol operationalized through the African Union Digital Transformation Strategy, and Latin America's converging open-finance regulations. Using comparative document analysis and policy benchmarking, the article maps governance variables and identifies investment implications. The findings suggest that implementation maturity, not text ambition, will determine capital allocation outcomes through 2030.",
+  "keywords": "digital trade governance; regional integration; cross-border data flows; open finance; AfCFTA",
+  "jel": "F13 F15 F55 G38 L86",
+  "bibliographic": {
+    "handle": "heq:heqrev:v1y2026i2a1",
+    "title": "Coordinating the Digital Commons: ASEAN's DEFA, the AfCFTA Digital Trade Protocol, and Latin American Open Finance as Three Templates for Regional Digital Governance",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "1-6",
+    "journal": null,
+    "volume": 1,
+    "download": "2"
+  },
+  "extracted_title": "Coordinating the Digital Commons: ASEAN's DEFA, the AfCFTA Digital Trade Protocol, and Latin American Open Finance as Three Templates for Regional Digital Governance"
+}

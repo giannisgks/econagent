@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Financial Markets, Institutions and Money",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/intfin.html",
+    "handle": "repec:eee:intfin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000405",
+  "author": "Božič, Renato & Lončarski, Igor",
+  "doi": "10.1016/j.intfin.2026.102324",
+  "link": "https://ideas.repec.org/a/eee/intfin/v109y2026ics1042443126000405.html",
+  "abstract": "A persistent puzzle in empirical finance is that households hold far fewer stocks than standard portfolio theory predicts. We examine whether homeownership helps explain this discrepancy. Identifying the effect of tenure status is challenging because homeownership, home equity, and mortgage debt are all endogenous. We address this by instrumenting tenure status with quasi-random housing inheritances and net worth with variation in national house prices across housing markets, using data from the Eurosystem Household Finance and Consumption Survey (HFCS) and Eurostat. In contrast to much of the existing literature, which often reports positive wealth effects of homeownership on stockholding, we find that instrumented homeownership is robustly associated with lower stock demand, once balance sheet positions are properly accounted for. These effects are strongest among younger and financially constrained households and are consistent with theories emphasising housing illiquidity and liquidity constraints. We also document substantial cross-country heterogeneity, reflecting cultural and institutional differences. Our results have several implications for financial regulation and indicate that homeownership contributes to the stockholding puzzle.",
+  "keywords": "Homeownership; Portfolio choice; Stock demand; European households; Instrumental variables",
+  "jel": "D14 D91 G11 G51",
+  "bibliographic": {
+    "handle": "eee:intfin:v:109:y:2026:i:c:s1042443126000405",
+    "title": "The effects of homeownership on stock demand: A housing assignments quasi-experiment",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 109,
+    "download": "3"
+  },
+  "extracted_title": "The effects of homeownership on stock demand: A housing assignments quasi-experiment"
+}

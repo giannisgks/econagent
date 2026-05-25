@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "FEEM Working Papers",
+    "publisher": "Fondazione Eni Enrico Mattei (FEEM)",
+    "link": "https://ideas.repec.org/s/ags/feemwp.html",
+    "handle": "repec:ags:feemwp"
+  },
+  "status": "valid",
+  "handle": "repec:ags:feemwp:391378",
+  "author": "Bastianin, Andrea & Castelnovo, Paolo & Frattini, Federico Fabio & Vona, Francesco",
+  "doi": "10.22004/ag.econ.391378",
+  "link": "https://ideas.repec.org/p/ags/feemwp/391378.html",
+  "abstract": " This paper develops a novel text-based approach to identify CRM-saving innovation using patent data and studies how mineral price signals shape the direction of technological change. Using patent data from 1978–2020, we distinguish technologies that rely on CRMs from those that explicitly aim to reduce their use through efficiency improvements, substitution, or recycling. We provide evidence consistent with the induced-innovation hypothesis: higher mineral prices reallocate inventive effort toward CRM-saving technologies, while having little effect on CRM-reliant innovation. The response strengthens over time and is especially pronounced for battery minerals and rare earth elements. These findings are robust to alternative specifications and are reinforced by complementary identification strategies, including a falsification test and the use of plausibly exogenous supply-side price variation.",
+  "keywords": "Climate Change; Environmental Economics and Policy; Resource/Energy Economics and Policy; Sustainabi",
+  "jel": "C55 O31 O33 Q55 L72",
+  "bibliographic": {
+    "handle": "ags:feemwp:391378",
+    "title": "Induced Innovation in Critical Mineral Saving Technologies",
+    "creationdate": "30 Jan 2026",
+    "revisiondate": "",
+    "number": "391378",
+    "length": "28",
+    "download": "2",
+    "year": "2026",
+    "month": "Jan"
+  },
+  "extracted_title": "Induced Innovation in Critical Mineral Saving Technologies"
+}

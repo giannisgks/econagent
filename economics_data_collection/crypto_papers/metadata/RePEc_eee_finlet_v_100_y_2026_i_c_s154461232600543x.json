@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Finance Research Letters",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/finlet.html",
+    "handle": "repec:eee:finlet"
+  },
+  "status": "valid",
+  "handle": "repec:eee:finlet:v:100:y:2026:i:c:s154461232600543x",
+  "author": "Tchakoute Tchuigoua, Hubert & Gueyie, Jean Pierre",
+  "doi": "10.1016/j.frl.2026.110014",
+  "link": "https://ideas.repec.org/a/eee/finlet/v100y2026ics154461232600543x.html",
+  "abstract": "This study examines how gender diversity on boards influences the cash holdings of microfinance institutions. Specifically, it investigates whether regulatory status or international affiliation moderates or amplifies the relationship between gender diversity on the board and cash holdings. Using an international sample of 3416 microfinance institution-year observations from 2010 to 2018, we find that institutions with greater gender diversity on their boards exhibit lower cash holdings. This is particularly true among regulated and non-affiliated microfinance institutions. The policy implication is that board gender diversity moderates the agency costs resulting from holding high levels of free cash flows.",
+  "keywords": "Liquidity; Board gender diversity; Internationalization; Regulation; Microfinance",
+  "jel": "G21 G23",
+  "bibliographic": {
+    "handle": "eee:finlet:v:100:y:2026:i:c:s154461232600543x",
+    "title": "Board gender diversity and liquidity in microfinance institutions",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 100,
+    "download": "3"
+  },
+  "extracted_title": "Board gender diversity and liquidity in microfinance institutions"
+}

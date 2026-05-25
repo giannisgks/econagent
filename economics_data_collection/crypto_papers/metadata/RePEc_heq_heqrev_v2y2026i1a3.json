@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Hequation Review",
+    "publisher": "Hequation",
+    "link": "https://ideas.repec.org/s/heq/heqrev.html",
+    "handle": "repec:heq:heqrev"
+  },
+  "status": "valid",
+  "handle": "repec:heq:heqrev:v2y2026i1a3",
+  "author": "Olaniyi Evans",
+  "doi": "10.6084/m9.figshare.32383881",
+  "link": "https://ideas.repec.org/a/heq/heqrev/v2y2026i1a3.html",
+  "abstract": "A global race for sovereign artificial intelligence compute capacity is reshaping capital flows, industrial policy, and geopolitical leverage. This article examines four major initiatives announced in 2025-2026: India's $240 billion AI Impact Summit commitments, South Korea's 30-trillion-won Public Growth Fund allocation, Microsoft's $2.2 billion Malaysia deployment, and Africa's proposed $60 billion AI Fund. Using a dual policy-investment analytical lens, it finds that sovereign compute initiatives in the Global South remain structurally contingent on foreign hardware and hyperscaler platforms. The binding constraint is not capital pledges but execution capacity, institutional governance, and energy availability.",
+  "keywords": "sovereign AI; compute infrastructure; digital industrialisation; AI investment; Global South technol",
+  "jel": "F52 H24 L86 O25 O38",
+  "bibliographic": {
+    "handle": "heq:heqrev:v2y2026i1a3",
+    "title": "Infrastructure Investment, National AI Strategy, and the Geopolitics of Digital Capacity",
+    "year": 2026,
+    "month": null,
+    "issue": "1",
+    "pages": "13-18",
+    "journal": null,
+    "volume": 2,
+    "download": "2"
+  },
+  "extracted_title": "Infrastructure Investment, National AI Strategy, and the Geopolitics of Digital Capacity"
+}

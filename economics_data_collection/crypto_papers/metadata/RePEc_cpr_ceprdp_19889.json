@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:19889",
+  "author": "Ricci, Luca Antonio & Ahokpossi, Calixte & Belianska, Anna & khandelwal, khushboo & Lee, Sunwoo & Li, Bin Grace & Mu, Yibin & Quayyum, Saad & Nunez, Silvia Guadalupe & Ree, Jack Joo & Souto, Marcos Ri",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/19889.html",
+  "abstract": "This paper reports key findings from the Sub-Saharan Africa Central Bank Digital Currency (CBDC) and Digital Payments Survey, shedding light on the motivations, benefits, and challenges of CBDC adoption, as well as the developments of digital private money and crypto assets in sub-Saharan Africa. It emphasizes the pivotal role of collaboration and shared knowledge in navigating the intricate landscape of digital currencies and assets in sub-Saharan Africa. As this evolving digital frontier is explored, the experiences and aspirations of the regionâ€™s central banks, as expressed in the survey, will help harness the potential for digital currencies, assets, and payments, and foster cooperation among countries in sub-Saharan Africa. A forthcoming IMF Departmental Paper will focus on key issues for countries in sub-Saharan Africa pertaining to CBDCs, private digital payments, and crypto assets. It will provide a deeper discussion of the benefits, costs, and risks of these digital payment systems and present policy options to enhance financial digital development and inclusion, while safeguarding macroeconomic and financial stability.",
+  "keywords": "",
+  "jel": "E41 E42 E44 E58 G20 G21 G23",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:19889",
+    "title": "Central Bank Digital Currency and Other Digital Payments in Sub-Saharan Africa: A Regional Survey",
+    "creationdate": "Jan 2025",
+    "revisiondate": "",
+    "number": "19889",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Jan"
+  },
+  "extracted_title": "Central Bank Digital Currency and Other Digital Payments in Sub-Saharan Africa: A Regional Survey"
+}

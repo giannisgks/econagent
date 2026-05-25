@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20766",
+  "author": "DeBonis, Riccardo & Liberati, Danilo & Muellbauer, John & Rondinelli, Concetta",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20766.html",
+  "abstract": "Most econometric policy models at central banks use a â€˜representative agentâ€™ aggregate consumption function in which net worth (summing all household assets less debt) proxies for balance sheet effects and borrowing and liquidity constraints are absent. This conventional formulation is inconsistent with heterogeneous agent behaviour under uncertainty in incomplete markets. Using aggregate quarterly Italian data from 1980-2019, our more general model rejects the above formulation. We instead find different marginal propensities to consume out of liquid and less liquid wealth components. Moreover, rising housing prices have a dual effect on consumption, increasing housing wealth for owners, and worsening housing affordability.",
+  "keywords": "",
+  "jel": "E32 E44 E51",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20766",
+    "title": "Why Net Worth is the Wrong Concept for Explaining Consumption: Evidence from Italy",
+    "creationdate": "Oct 2025",
+    "revisiondate": "",
+    "number": "20766",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Oct"
+  },
+  "extracted_title": "Why Net Worth is the Wrong Concept for Explaining Consumption: Evidence from Italy"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Economic Theory",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jetheo.html",
+    "handle": "repec:eee:jetheo"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jetheo:v:234:y:2026:i:c:s002205312600030x",
+  "author": "Bianchi, Javier & Bigio, Saki",
+  "doi": "10.1016/j.jet.2026.106166",
+  "link": "https://ideas.repec.org/a/eee/jetheo/v234y2026ics002205312600030x.html",
+  "abstract": "We study settlement frictions that arise from the need to finance negative balances through an over-the-counter (OTC) market. We derive a closed-form expression for the endogenous convenience yield and show how it can be incorporated into a canonical portfolio problem. Using this framework, we examine how shifts in settlement frictions affect liquidity premia, the volume of overnight funding, the dispersion of market rates, and optimal portfolio allocations. From a normative perspective, we show that in the competitive equilibrium, investors may either over- or under-invest in liquid assets; moreover, both higher risk aversion and tighter aggregate liquidity increase the likelihood of under-accumulation. Finally, we apply our framework to monetary policy implementation, showing that the transition from an abundant to a merely ample reserve regime can produce sharp movements in interbank rates.",
+  "keywords": "Asset pricing; Portfolio theory; OTC markets; Convenience yields",
+  "jel": "E51 E52 E58 G12 G21",
+  "bibliographic": {
+    "handle": "eee:jetheo:v:234:y:2026:i:c:s002205312600030x",
+    "title": "Portfolio choice and settlement frictions: A theory of endogenous convenience yields",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 234,
+    "download": "3"
+  },
+  "extracted_title": "Portfolio choice and settlement frictions: A theory of endogenous convenience yields"
+}

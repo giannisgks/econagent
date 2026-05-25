@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "MUNI ECON Working Papers",
+    "publisher": "Masaryk University",
+    "link": "https://ideas.repec.org/s/mub/wpaper.html",
+    "handle": "repec:mub:wpaper"
+  },
+  "status": "valid",
+  "handle": "repec:mub:wpaper:2026-03",
+  "author": "Marián Suchánek & Ján Krchňavý",
+  "doi": "10.5817/WP_MUNI_ECON_2026-03",
+  "link": "https://ideas.repec.org/p/mub/wpaper/2026-03.html",
+  "abstract": "The nature of money is within the discipline of economics typically analysed merely by way of listing its functions grounded in properties of money things. But the discourse has recently more explicitly turned to addressing this foundational question of “What is money?” from the perspective of social ontology that sees money as a social phenomenon. We argue that any such venture should be able to account for the hierarchical structure of money. This argument integrates three distinct aspects of money i.) that in any community there is usually not one but multiple kinds of money; ii.) that these monies are of different qualities and therefore are structured within a hierarchy, and iii.) that these qualitative differences that distinguish individual kinds of money ultimately pertain to the rights and obligations that define each form of money. Building on recent debates about the hierarchy of money in economics—particularly The Money View and Modern Money Theory—this paper seeks to extend these discussions into the domain of social ontology, using the framework of social positioning developed by the Cambridge Social Ontology Group.",
+  "keywords": "money; institutions; hierarchy of money; social ontology; money view; social positioning theory",
+  "jel": "E42 B41 Z13 E51",
+  "bibliographic": {
+    "handle": "mub:wpaper:2026-03",
+    "title": "Social positioning theory as social ontology of a hierarchy of money",
+    "creationdate": "May 2026",
+    "revisiondate": "",
+    "number": "2026-03",
+    "length": "21 pages",
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "Social positioning theory as social ontology of a hierarchy of money"
+}

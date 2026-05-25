@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Economics Letters",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/ecolet.html",
+    "handle": "repec:eee:ecolet"
+  },
+  "status": "valid",
+  "handle": "repec:eee:ecolet:v:265:y:2026:i:c:s0165176526002041",
+  "author": "Paltrinieri, Andrea & Perdichizzi, Salvatore & Piserà, Stefano",
+  "doi": "10.1016/j.econlet.2026.113010",
+  "link": "https://ideas.repec.org/a/eee/ecolet/v265y2026ics0165176526002041.html",
+  "abstract": "We examine whether the late-February 2026 escalation of the Iran conflict revived the safe-haven role of traditional and alternative assets. Using daily Refinitiv data, an event-study design, and interaction regressions with global equity returns, we analyze gold, Bitcoin, oil, and European natural gas (TTF) around the conflict escalation. Gold provides, at best, weak safe-haven properties, with no significant abnormal returns and higher volatility during the event window. Bitcoin offers no robust protection. Oil displays the clearest short-run hedge, but because its payoff is directly exposed to war-related supply risk. The evidence points to war hedges rather than a broad re-emergence of genuinely safe assets.",
+  "keywords": "Safe haven; War hedge; Geopolitical risk; Gold; Bitcoin; Energy commodities",
+  "jel": "F51 G01 G11 G12 G14 G15",
+  "bibliographic": {
+    "handle": "eee:ecolet:v:265:y:2026:i:c:s0165176526002041",
+    "title": "Safe havens or war hedges? Asset behavior during the 2026 escalation of the Iran conflict",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 265,
+    "download": "3"
+  },
+  "extracted_title": "Safe havens or war hedges? Asset behavior during the 2026 escalation of the Iran conflict"
+}

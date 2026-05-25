@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Working Papers",
+    "publisher": "African Economic and Social Research Institute (AESRI)",
+    "link": "https://ideas.repec.org/s/afa/wpaper.html",
+    "handle": "repec:afa:wpaper"
+  },
+  "status": "valid",
+  "handle": "repec:afa:wpaper:2218",
+  "author": "R.I. Thamae & N.M. Odhiambo",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/afa/wpaper/2218.html",
+  "abstract": "This paper investigates the nonlinear effects of bank regulation stringency on bank lending in 23 sub-Saharan African (SSA) countries over the period 1997-2017. It employs the dynamic panel threshold regression (PTR) model, which addresses endogeneity and heterogeneity problems within a nonlinear framework. It also uses indices of entry barriers, mixing of banking and commerce restrictions, activity restrictions, and capital regulatory requirements from the updated databases of the World Bankâ€™s Bank Regulation and Supervision Surveys as measures of bank regulation. The linearity test results support the existence of nonlinear effects in the relationship between bank lending and entry barriers or capital regulations in the selected SSA economies. The dynamic PTR estimation results reveal that bank lending responds positively when the stringency of entry barriers is below the threshold of 62.8%. However, once the stringency of entry barriers exceeds that threshold level, bank credit reacts negatively and significantly. By contrast, changes in capital regulation stringency do not affect bank lending, either below or above the obtained threshold value of 76.5%. These results can help policymakers design bank regulatory measures that will promote the resilience and safety of the banking system but at the same time not bring unintended effects to bank lending.",
+  "keywords": "Bank regulation; bank lending; nonlinear effects; dynamic panel threshold regression; sub-Saharan Af",
+  "jel": "C23  E51  E58",
+  "bibliographic": {
+    "handle": "afa:wpaper:2218",
+    "title": "Nonlinear Effects of Bank Regulation Stringency on Bank Lending in Selected Sub-Saharan African Countries",
+    "creationdate": "30 Dec 2022",
+    "revisiondate": "",
+    "number": "2218",
+    "length": "29",
+    "download": "2",
+    "year": "2022",
+    "month": "Dec"
+  },
+  "extracted_title": "Nonlinear Effects of Bank Regulation Stringency on Bank Lending in Selected Sub-Saharan African Countries"
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EconAgent - AI Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #1e293b; }
+        .chat-container { max-width: 768px; margin: 0 auto; }
+        .user-message-container { background-color: #f8fafc; width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; padding: 2rem 0; }
+        .ai-message-container { padding: 2rem 0; }
+        .input-container { background: #f0f4f9; border-radius: 1.5rem; }
+        .input-container:focus-within { background: #e2e8f0; }
+        .typing-dot { width: 4px; height: 4px; background: #4285f4; border-radius: 50%; display: inline-block; animation: bounce 1.4s infinite ease-in-out both; }
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1); } }
+        .gemini-sparkle { background: linear-gradient(45deg, #4285f4, #9b72cb, #d96570); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 500; }
+        .source-tag { font-size: 0.7rem; background: #f1f5f9; border: 1px solid #e2e8f0; padding: 2px 8px; border-radius: 12px; color: #3b82f6; cursor: pointer; transition: all 0.2s; }
+        .source-tag:hover { background: #dbeafe; }
+        .markdown-content p { margin-bottom: 1.25rem; }
+        .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); backdrop-filter: blur(4px); z-index: 50; align-items: center; justify-content: center; padding: 2rem; }
+        .modal-content { background: white; border-radius: 24px; max-width: 600px; width: 100%; padding: 2rem; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="flex flex-col h-screen">
+
+    <header class="p-6 flex items-center justify-between sticky top-0 bg-white/80 backdrop-blur-md z-20">
+        <div class="flex items-center gap-2 cursor-pointer" onclick="location.reload()">
+            <i class="fa-solid fa-wand-magic-sparkles text-blue-600"></i>
+            <span class="font-medium text-slate-700">EconAgent</span>
+        </div>
+        <button onclick="location.reload()" class="text-xs text-slate-500 hover:text-slate-800 transition-colors">
+            <i class="fa-solid fa-rotate-left mr-1"></i> New Chat
+        </button>
+    </header>
+
+    <div id="chat-history" class="flex-grow overflow-y-auto w-full scroll-smooth">
+        <div class="flex flex-col gap-4 text-center mt-32 px-4" id="welcome-screen">
+            <h2 class="text-5xl font-medium tracking-tight text-slate-800 mb-2">How can I <span class="gemini-sparkle">help you</span> today?</h2>
+            <div class="chat-container grid grid-cols-1 md:grid-cols-2 gap-3 mt-12 text-left w-full">
+                <div class="p-5 bg-slate-50 rounded-2xl hover:bg-slate-100 cursor-pointer border border-slate-100 transition-all" onclick="setQuery('How do central bank digital currencies affect bank profitability?')">
+                    <p class="text-sm font-medium text-slate-700">Impact of CBDCs</p>
+                    <p class="text-xs text-slate-400 mt-1">Research on profitability and margins</p>
+                </div>
+                <div class="p-5 bg-slate-50 rounded-2xl hover:bg-slate-100 cursor-pointer border border-slate-100 transition-all" onclick="setQuery('What is the role of blockchain security in Bitcoin value?')">
+                    <p class="text-sm font-medium text-slate-700">Blockchain Security</p>
+                    <p class="text-xs text-slate-400 mt-1">Technical drivers of asset value</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="p-6 bg-white">
+        <div class="chat-container relative">
+            <div class="input-container flex items-end p-2 pr-4">
+                <textarea id="question" rows="1" class="flex-grow p-4 bg-transparent resize-none focus:outline-none text-slate-700 text-lg" placeholder="Enter a prompt here"></textarea>
+                <button id="submit" class="mb-2 w-10 h-10 flex items-center justify-center text-slate-400 hover:text-blue-600 transition-all">
+                    <i class="fa-solid fa-paper-plane text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Citation Modal -->
+    <div id="citation-modal" class="modal" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <h3 id="modal-title" class="text-xl font-semibold text-slate-800 mb-4"></h3>
+            <p id="modal-text" class="text-slate-600 leading-relaxed text-sm max-h-96 overflow-y-auto"></p>
+            <button onclick="closeModal()" class="mt-6 w-full py-2 bg-slate-100 rounded-xl font-medium hover:bg-slate-200 transition-all">Close</button>
+        </div>
+    </div>
+
+    <script>
+        const chatHistory = document.getElementById('chat-history');
+        const welcomeScreen = document.getElementById('welcome-screen');
+        const questionInput = document.getElementById('question');
+        const submitBtn = document.getElementById('submit');
+        const sessionId = "session_" + Math.random().toString(36).substr(2, 9);
+        let globalDocs = {};
+
+        function setQuery(q) { questionInput.value = q; submitBtn.click(); }
+        questionInput.addEventListener('input', function() { this.style.height = 'auto'; this.style.height = (this.scrollHeight) + 'px'; });
+
+        function showCitation(id) {
+            const doc = globalDocs[id];
+            if (doc) {
+                document.getElementById('modal-title').innerText = doc.title;
+                document.getElementById('modal-text').innerText = doc.text;
+                document.getElementById('citation-modal').style.display = 'flex';
+            }
+        }
+        function closeModal() { document.getElementById('citation-modal').style.display = 'none'; }
+
+        submitBtn.onclick = async () => {
+            const q = questionInput.value.trim();
+            if (!q) return;
+            welcomeScreen.classList.add('hidden');
+
+            const userContainer = document.createElement('div');
+            userContainer.className = 'user-message-container';
+            userContainer.innerHTML = `<div class="chat-container px-4 flex gap-4"><div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-slate-500 shrink-0"><i class="fa-solid fa-user text-xs"></i></div><div class="text-slate-800 pt-1">${q}</div></div>`;
+            chatHistory.appendChild(userContainer);
+
+            const typingContainer = document.createElement('div');
+            typingContainer.id = 'typing-indicator';
+            typingContainer.className = 'ai-message-container';
+            typingContainer.innerHTML = `<div class="chat-container px-4 flex gap-4"><div class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white shrink-0"><i class="fa-solid fa-sparkles text-[10px]"></i></div><div class="pt-2"><div class="flex gap-1"><div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div></div></div></div>`;
+            chatHistory.appendChild(typingContainer);
+
+            questionInput.value = ''; questionInput.style.height = 'auto';
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+
+            try {
+                const response = await fetch('/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question: q, session_id: sessionId })
+                });
+                const data = await response.json();
+                document.getElementById('typing-indicator').remove();
+                
+                Object.assign(globalDocs, data.docs);
+
+                const aiContainer = document.createElement('div');
+                aiContainer.className = 'ai-message-container';
+                
+                // Make citations clickable
+                const formattedAnswer = data.answer.replace(/\[ID: ([^\]]+)\]/g, '<span class="source-tag" onclick="showCitation(\'$1\')">$1</span>');
+                
+                const suggestions = data.is_out_of_scope ? [] : ["How does this impact financial stability?", "What are the implications for monetary policy?"];
+                const suggestionHtml = suggestions.map(s => `<button onclick="setQuery('${s}')" class="text-xs px-3 py-1.5 bg-white hover:bg-slate-50 border border-slate-200 rounded-full text-slate-500 transition-all">${s}</button>`).join('');
+
+                aiContainer.innerHTML = `
+                    <div class="chat-container px-4 flex gap-4">
+                        <div class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center text-white shrink-0 mt-1"><i class="fa-solid fa-sparkles text-[10px]"></i></div>
+                        <div class="text-slate-800 leading-relaxed pt-1 markdown-content flex-grow">
+                            ${formattedAnswer.split('\n').map(p => p.trim() ? `<p>${p}</p>` : '').join('')}
+                            <div class="flex flex-wrap gap-2 mt-6">${suggestionHtml}</div>
+                        </div>
+                    </div>`;
+                chatHistory.appendChild(aiContainer);
+            } catch (e) {
+                if(document.getElementById('typing-indicator')) document.getElementById('typing-indicator').remove();
+                const errDiv = document.createElement('div');
+                errDiv.className = 'text-center text-red-500 text-xs py-4';
+                errDiv.innerText = "Error: Connection lost.";
+                chatHistory.appendChild(errDiv);
+            } finally { chatHistory.scrollTop = chatHistory.scrollHeight; }
+        };
+        questionInput.onkeydown = (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); submitBtn.click(); } };
+    </script>
+</body>
+</html>

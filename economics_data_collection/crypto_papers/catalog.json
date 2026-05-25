@@ -1,0 +1,1234 @@
+[
+  {
+    "repec_handle": "repec:afa:wpaper:2218",
+    "title": "Nonlinear Effects of Bank Regulation Stringency on Bank Lending in Selected Sub-Saharan African Countries",
+    "authors": "R.I. Thamae & N.M. Odhiambo",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_afa_wpaper_2218.txt",
+    "meta_path": "crypto_papers/metadata/repec_afa_wpaper_2218.json"
+  },
+  {
+    "repec_handle": "repec:ags:feemwp:391378",
+    "title": "Induced Innovation in Critical Mineral Saving Technologies",
+    "authors": "Bastianin, Andrea & Castelnovo, Paolo & Frattini, Federico Fabio & Vona, Francesco",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_ags_feemwp_391378.txt",
+    "meta_path": "crypto_papers/metadata/repec_ags_feemwp_391378.json"
+  },
+  {
+    "repec_handle": "repec:azr:reform:v:2025:y:2025:i:2:p:100-115",
+    "title": "The impact of digital infrastructure development on the competitiveness of the tourism sector in Azerbaijan",
+    "authors": "Ulkar Mammadov",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_azr_reform_v_2025_y_2025_i_2_p_100-115.txt",
+    "meta_path": "crypto_papers/metadata/repec_azr_reform_v_2025_y_2025_i_2_p_100-115.json"
+  },
+  {
+    "repec_handle": "repec:azr:reform:v:2025:y:2025:i:2:p:7-29",
+    "title": "Artificial intelligence and the sustainable development goals: A global perspective and the Azerbaijan context",
+    "authors": "Mazahir Afandiyev & Aygun Ahmadova",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_azr_reform_v_2025_y_2025_i_2_p_7-29.txt",
+    "meta_path": "crypto_papers/metadata/repec_azr_reform_v_2025_y_2025_i_2_p_7-29.json"
+  },
+  {
+    "repec_handle": "repec:bis:biswps:1350",
+    "title": "Elasticity of money in production networks, working capital, credit lines and financial conditions",
+    "authors": "Ryan Niladri Banerjee & Hyun Song Shin & Jose María Vidal Pastor",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_bis_biswps_1350.txt",
+    "meta_path": "crypto_papers/metadata/repec_bis_biswps_1350.json"
+  },
+  {
+    "repec_handle": "repec:boj:bojwps:wp26e08",
+    "title": "How Do Floods Affect Banks' Financial Conditions? Evidence from Japan",
+    "authors": "Kakuho Furukawa & Komei Suzuki",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_boj_bojwps_wp26e08.txt",
+    "meta_path": "crypto_papers/metadata/repec_boj_bojwps_wp26e08.json"
+  },
+  {
+    "repec_handle": "repec:bpj:aelcon:v:16:y:2026:i:2:p:211-243:n:1004",
+    "title": "Green Securitization, A Legal Structure Currently Unfit for Ecological Transition",
+    "authors": "Cornut St-Pierre Pascale & Gareau-Lindsay Jasmine",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_bpj_aelcon_v_16_y_2026_i_2_p_211-243_n_1004.txt",
+    "meta_path": "crypto_papers/metadata/repec_bpj_aelcon_v_16_y_2026_i_2_p_211-243_n_1004.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19521",
+    "title": "Policy Rules and the Inflation Surge: The Case of the ECB",
+    "authors": "Wieland, Volker & Tatar, Balint",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19521.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19521.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19571",
+    "title": "Anonymity and Identity Online",
+    "authors": "Ederer, Florian & Goldsmith-Pinkham, Paul & Jensen, Kyle",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19571.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19571.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19579",
+    "title": "Digital Distractions with Peer Influence: The Impact of Mobile App Usage on Academic and Labor Market Outcomes",
+    "authors": "Barwick, Panle & Chen, Siyu & Fu, Chao & Li, Teng",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19579.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19579.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19663",
+    "title": "Extend-and-Pretend in the U.S. CRE Market",
+    "authors": "Crosignani, Matteo & Prazad, Saketh",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19663.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19663.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19666",
+    "title": "Parallel Execution Fee Mechanisms",
+    "authors": "Ndiaye, Abdoulaye",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19666.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19666.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19687",
+    "title": "First-Party Complements in Platform Markets: The Role of Competition",
+    "authors": "Rusakov, Alexey & Kretschmer, Tobias",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19687.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19687.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19807",
+    "title": "Article-level Slant and Polarization of News Consumption on Social Media",
+    "authors": "Braghieri, Luca & Eichmeyer, Sarah & Levy, Ro'ee & Mobius, Markus & Steinhardt, Jacob & Zhong, Ruiqi",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19807.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19807.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19810",
+    "title": "The Crypto Cycle and Institutional Investors",
+    "authors": "Copestake, Alexander & Furceri, Davide & Terracciano, Tammaro",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19810.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19810.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19874",
+    "title": "The Rise of Generative AI: Modelling Exposure, Substitution, and Inequality Effects on the US Labour Market",
+    "authors": "Auer, Raphael & Koepfer, David & Sveda, Josef",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19874.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19874.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19889",
+    "title": "Central Bank Digital Currency and Other Digital Payments in Sub-Saharan Africa: A Regional Survey",
+    "authors": "Ricci, Luca Antonio & Ahokpossi, Calixte & Belianska, Anna & khandelwal, khushboo & Lee, Sunwoo & Li, Bin Grace & Mu, Yibin & Quayyum, Saad & Nunez, Silvia Guadalupe & Ree, Jack Joo & Souto, Marcos Ri",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19889.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19889.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:19896",
+    "title": "Adding Fuel to the (Gun)Fire: How Politicians Polarize the Public Debate",
+    "authors": "Zhang, Lehan & Gratton, Gabriele & Grosjean, Pauline & Yousaf, Hasin",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_19896.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_19896.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20049",
+    "title": "Future Proofing Central Banksâ€™ Financial Strength",
+    "authors": "Claessens, Stijn & Glaessner, Thomas & Klingebiel, Daniela",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20049.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20049.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20085",
+    "title": "A Model of the Data Economy",
+    "authors": "Farboodi, Maryam & Veldkamp, Laura",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20085.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20085.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20105",
+    "title": "Geopolitics and Global Interlinking of Fast Payment Systems",
+    "authors": "Ferrari Minesso, Massimo & Mehl, Arnaud & Triay Bagur, Olga & Vansteenkiste, Isabel",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20105.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20105.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20116",
+    "title": "Connecting the Unconnected: Facebook Access and Female Political Representation in Sub-Saharan Africa",
+    "authors": "Hatte, Sophie & Loper, Jordan & Taylor, Thomas",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20116.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20116.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20141",
+    "title": "Mining Shocks, Blockchain Security, and the Value of Bitcoin",
+    "authors": "Karau, SÃ¶ren & Moench, Emanuel",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20141.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20141.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20178",
+    "title": "Cryptocurrencies and decentralised finance: functions and financial stability implications",
+    "authors": "Aquilina, Matteo & Cornelli, Giulio & Frost, Jon & Gambacorta, Leonardo",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20178.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20178.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20181",
+    "title": "Macroprudential and Monetary Policy Tightening: More than a Double Whammy?",
+    "authors": "Behn, Markus & Claessens, Stijn & Gambacorta, Leonardo & Reghezza, Alessio",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20181.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20181.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20182",
+    "title": "Modern Monetary Analysis",
+    "authors": "Adalid, Ramon & Ferrari, Alessandro & Hannon, Andrew & Lane, Philip & Velasco, Sofia",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20182.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20182.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20309",
+    "title": "Pricing Liquidity Support: A PLB for Switzerland",
+    "authors": "Monnet, Cyril & Niepelt, Dirk & Taudien, Remo",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20309.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20309.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20312",
+    "title": "Local Monetary Policy",
+    "authors": "Fos, Vyacheslav & Tamburelli, Tommaso & Xu, Nancy",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20312.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20312.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20415",
+    "title": "Measuring the Dynamic Effects of Building Digital Infrastructure",
+    "authors": "Maican, Florin & Orth, Matilda",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20415.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20415.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20463",
+    "title": "Governing Online Community Platforms",
+    "authors": "Kretschmer, Tobias & Loh, Johannes & Wetzler, Sophia",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20463.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20463.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20471",
+    "title": "Exorbitant Privilege and Economic Sanctions",
+    "authors": "Chupilkin, Maxim & Javorcik, Beata & Peeva, Aleksandra & Plekhanov, Alexander",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20471.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20471.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20526",
+    "title": "GenAI Misinformation, Trust, and News Consumption: Evidence from a Field Experiment",
+    "authors": "Campante, Filipe & Durante, Ruben & Hagemeister, Felix & Sen, Ananya",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20526.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20526.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20583",
+    "title": "Stablecoins and the Future of Money: Economic Principles and Policy Implications",
+    "authors": "Bofinger, Peter",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20583.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20583.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20722",
+    "title": "Payment Frictions, Capital Flows, and Exchange Rates",
+    "authors": "Reuter, Marco & Agur, Itai & Copestake, Alexander & MartÃ­nez PerÃ­a, Maria Soledad & Teoh, Ken",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20722.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20722.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20737",
+    "title": "Private Credit: Risks and Benefits of a Maturity Wall",
+    "authors": "Albuquerque, Rui & Zawadowski, Adam",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20737.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20737.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20746",
+    "title": "Developing the Mortgage Market: Technology, Property Rights, and Banking",
+    "authors": "D'Andrea, Angelo & Hitayezu, Patrick & Kpodar, Kangni & Limodio, Nicola & Presbitero, Andrea",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20746.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20746.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20766",
+    "title": "Why Net Worth is the Wrong Concept for Explaining Consumption: Evidence from Italy",
+    "authors": "DeBonis, Riccardo & Liberati, Danilo & Muellbauer, John & Rondinelli, Concetta",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20766.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20766.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20812",
+    "title": "Reaching for Beta",
+    "authors": "Genc, Egemen & Moench, Emanuel & Pazarbasi, Altan",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20812.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20812.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20833",
+    "title": "Stablecoins: A Revolutionary Payment Technology with Financial Risks",
+    "authors": "Ahmed, Rashad & Rebucci, Alessandro & Clouse, James & Natalucci, Fabio & Sun, Geyue",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20833.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20833.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20861",
+    "title": "Impact Through Catalytic Finance",
+    "authors": "Hoffmann, Florian & Vladimirov, Vladimir",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20861.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20861.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20887",
+    "title": "A Dollar for Your Data: Connectivity in the Wake of Apple's Tracking Transparency Policy",
+    "authors": "Hueller, Francesca & Novelli, Elena & Aversa, Paolo & Kretschmer, Tobias",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20887.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20887.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20895",
+    "title": "Fact-Checking and Misinformation: Evidence from the Market Leader",
+    "authors": "Cage, Julia & Gallo, Nathan & Hengel, Moritz & Henry, Emeric & Huang, Yuchen",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20895.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20895.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:20932",
+    "title": "Risk-On Risk-Off: A Multifaceted Approach to Measuring Global Investor Risk Aversion",
+    "authors": "Chari, Anusha & Dilts Stedman, Karlye & Lundblad, Christian",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_20932.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_20932.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21039",
+    "title": "Mortgage Liquidity Shocks and Corporate Lending: Evidence from Household-Initiated Bank Balance Sheet Adjustment",
+    "authors": "Agarwal, Sumit & Mayordomo, Sergio & Rodriguez Moreno, Maria & Tarantino, Emanuele",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21039.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21039.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21141",
+    "title": "Central Bank Digital Currency and Monetary Architecture",
+    "authors": "Niepelt, Dirk",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21141.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21141.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21166",
+    "title": "Why Do Firms Pay Different Interest Rates on Their Bank Loans?",
+    "authors": "Amiti, Mary & Kashyap, Anil K & Kovner, Anna & Weinstein, David",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21166.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21166.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21280",
+    "title": "Cross-Border Payment Technologies: Innovations and Challenges",
+    "authors": "Claessens, Stijn & Rice, Tara",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21280.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21280.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21283",
+    "title": "Stakeholdersâ€™ Aversion to Inequality and Bank Lending to Minorities",
+    "authors": "Crosignani, Matteo & Le, Hanh",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21283.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21283.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21335",
+    "title": "Tracing the Impact of Bank Shocks under Bank-Specific Credit Demand",
+    "authors": "Bruche, Max & Farinha, LuÃ­sa & Kokas, Sotirios & Sette, Enrico & Tsoukas, Serafeim",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21335.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21335.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21371",
+    "title": "The Macroeconomic Effects of Bank Regulation: New Evidence from a High-Frequency Approach",
+    "authors": "Drechsel, Thomas & Miura, Ko",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21371.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21371.json"
+  },
+  {
+    "repec_handle": "repec:cpr:ceprdp:21448",
+    "title": "Money Uniformity and Retail CBDC",
+    "authors": "Milne, Alistair & Niepelt, Dirk & Skeie, David",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cpr_ceprdp_21448.txt",
+    "meta_path": "crypto_papers/metadata/repec_cpr_ceprdp_21448.json"
+  },
+  {
+    "repec_handle": "repec:cub:journl:v:28:y:2025:i:2:p:139-155",
+    "title": "The Future Competencies and Skills Development Cycle: A New Workforce Model in the Context of Digital Transformation and Artificial Intelligence",
+    "authors": "Ciro Alexander Gonçalves da SILVA",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_cub_journl_v_28_y_2025_i_2_p_139-155.txt",
+    "meta_path": "crypto_papers/metadata/repec_cub_journl_v_28_y_2025_i_2_p_139-155.json"
+  },
+  {
+    "repec_handle": "repec:eca:wpaper:2013/406859",
+    "title": "Consumer Fairness Concerns and Price Discrimination of Two-Sided Platforms",
+    "authors": "Sirui Li & Jing Su",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eca_wpaper_2013_406859.txt",
+    "meta_path": "crypto_papers/metadata/repec_eca_wpaper_2013_406859.json"
+  },
+  {
+    "repec_handle": "repec:ecb:ecbrbu:2026:0143:",
+    "title": "Financial stability in the age of artificial intelligence: the role of algorithmic architecture",
+    "authors": "Anand, Kartik & Kazinnik, Sophia & Leonello, Agnese & Panetti, Ettore",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_ecb_ecbrbu_2026_0143_.txt",
+    "meta_path": "crypto_papers/metadata/repec_ecb_ecbrbu_2026_0143_.json"
+  },
+  {
+    "repec_handle": "repec:ecb:ecbwps:20263235",
+    "title": "External finance premium: market finance versus bank finance",
+    "authors": "Chiţu, Livia & Gori, Sofia & Gürkaynak, Refet S.",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_ecb_ecbwps_20263235.txt",
+    "meta_path": "crypto_papers/metadata/repec_ecb_ecbwps_20263235.json"
+  },
+  {
+    "repec_handle": "repec:eee:ecolet:v:265:y:2026:i:c:s016517652600203x",
+    "title": "Has the maturity premium attenuated over time?",
+    "authors": "He, Yi-Ting & Huang, Po-Chao & Ko, Kuan-Cheng & Lo, Wen-Chi",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_ecolet_v_265_y_2026_i_c_s016517652600203x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_ecolet_v_265_y_2026_i_c_s016517652600203x.json"
+  },
+  {
+    "repec_handle": "repec:eee:ecolet:v:265:y:2026:i:c:s0165176526002041",
+    "title": "Safe havens or war hedges? Asset behavior during the 2026 escalation of the Iran conflict",
+    "authors": "Paltrinieri, Andrea & Perdichizzi, Salvatore & Piserà, Stefano",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_ecolet_v_265_y_2026_i_c_s0165176526002041.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_ecolet_v_265_y_2026_i_c_s0165176526002041.json"
+  },
+  {
+    "repec_handle": "repec:eee:finlet:v:100:y:2026:i:c:s154461232600543x",
+    "title": "Board gender diversity and liquidity in microfinance institutions",
+    "authors": "Tchakoute Tchuigoua, Hubert & Gueyie, Jean Pierre",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_finlet_v_100_y_2026_i_c_s154461232600543x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_finlet_v_100_y_2026_i_c_s154461232600543x.json"
+  },
+  {
+    "repec_handle": "repec:eee:finlet:v:101:y:2026:i:c:s1544612326003764",
+    "title": "Are renewable energy assets defensive under financial market uncertainty? Evidence from a combined PCA–wavelet–portfolio analysis",
+    "authors": "Canofari, Paolo & Tedeschi, Marco",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_finlet_v_101_y_2026_i_c_s1544612326003764.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_finlet_v_101_y_2026_i_c_s1544612326003764.json"
+  },
+  {
+    "repec_handle": "repec:eee:finlet:v:101:y:2026:i:c:s1544612326005854",
+    "title": "Relaxing migration barriers and household financial participation: evidence from China",
+    "authors": "Wang, Gefei & Liang, Yinhe",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_finlet_v_101_y_2026_i_c_s1544612326005854.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_finlet_v_101_y_2026_i_c_s1544612326005854.json"
+  },
+  {
+    "repec_handle": "repec:eee:inecon:v:161:y:2026:i:c:s002219962500131x",
+    "title": "Cross-border trade competition and international stock return comovement",
+    "authors": "Pyun, Sungjune & Sulaeman, Johan",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_inecon_v_161_y_2026_i_c_s002219962500131x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_inecon_v_161_y_2026_i_c_s002219962500131x.json"
+  },
+  {
+    "repec_handle": "repec:eee:inecon:v:161:y:2026:i:c:s0022199626000231",
+    "title": "Preferred habitats and timing in the world’s safe asset",
+    "authors": "Tabova, Alexandra & Warnock, Francis E.",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_inecon_v_161_y_2026_i_c_s0022199626000231.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_inecon_v_161_y_2026_i_c_s0022199626000231.json"
+  },
+  {
+    "repec_handle": "repec:eee:insuma:v:128:y:2026:i:c:s0167668726000235",
+    "title": "Rethinking the annuity puzzle: The role of loss aversion and money-back guarantees",
+    "authors": "Hallstein, Sebastian & Liebler, Daniel & Maurer, Raimond",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_insuma_v_128_y_2026_i_c_s0167668726000235.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_insuma_v_128_y_2026_i_c_s0167668726000235.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000089",
+    "title": "Collateral pledgeability and asset manager portfolio choices during redemption waves",
+    "authors": "Fauvrelle, Thiago & Riedel, Max & Skrutkowski, Mathias",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000089.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000089.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000181",
+    "title": "Is decentralized always better? How market structure affects trading costs for tokenized assets",
+    "authors": "Aspris, Angelo & Dyhrberg, Anne Haubo & Foley, Sean & Krekel, William & Putnins, Talis J.",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000181.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000181.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000259",
+    "title": "Infrequent rebalancing, risk deferral, and equity returns at the turn of the month",
+    "authors": "Kayacetin, Nuri Volkan",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000259.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000259.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000284",
+    "title": "Do active Chinese equity fund managers produce positive alpha? A comprehensive performance evaluation",
+    "authors": "Cheng, Tingting & Xing, Shuo & Yan, Cheng & Pilbeam, Keith",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000284.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000284.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000314",
+    "title": "Reducing the volatility of the exchange market pressure in emerging economies: The role of capital controls",
+    "authors": "Uz Akdogan, Idil & Halicioglu, Ferda",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000314.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000314.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000405",
+    "title": "The effects of homeownership on stock demand: A housing assignments quasi-experiment",
+    "authors": "Božič, Renato & Lončarski, Igor",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000405.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000405.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000429",
+    "title": "Two financial worlds and the bridge between them: profiling crypto, traditional, and dual investors",
+    "authors": "Lara-Bueno, Paula & Tercero-Lucas, David",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000429.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000429.json"
+  },
+  {
+    "repec_handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000466",
+    "title": "Monetary policy, cyclicality, and bank stability: Evidence from emerging economies",
+    "authors": "Chen, Minghua & Qin, Xueming & Wu, Ji & Yan, Yuanyun",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000466.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_intfin_v_109_y_2026_i_c_s1042443126000466.json"
+  },
+  {
+    "repec_handle": "repec:eee:jeborg:v:246:y:2026:i:c:s0167268126001782",
+    "title": "The overconfident portfolio manager: Bold, brash, and beneficial",
+    "authors": "Lee, Jung Hoon & Venkatesan, Shyam",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jeborg_v_246_y_2026_i_c_s0167268126001782.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jeborg_v_246_y_2026_i_c_s0167268126001782.json"
+  },
+  {
+    "repec_handle": "repec:eee:jebusi:v:139:y:2026:i:c:s014861952600010x",
+    "title": "CentralBank-BERT: Machine learning evidence on central bank digital currency discourse",
+    "authors": "Zafar, Muhammad Bilal",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jebusi_v_139_y_2026_i_c_s014861952600010x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jebusi_v_139_y_2026_i_c_s014861952600010x.json"
+  },
+  {
+    "repec_handle": "repec:eee:jetheo:v:234:y:2026:i:c:s0022053126000268",
+    "title": "Blockchain congestion facilitates currency competition",
+    "authors": "Guennewig, Maxi",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jetheo_v_234_y_2026_i_c_s0022053126000268.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jetheo_v_234_y_2026_i_c_s0022053126000268.json"
+  },
+  {
+    "repec_handle": "repec:eee:jetheo:v:234:y:2026:i:c:s002205312600030x",
+    "title": "Portfolio choice and settlement frictions: A theory of endogenous convenience yields",
+    "authors": "Bianchi, Javier & Bigio, Saki",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jetheo_v_234_y_2026_i_c_s002205312600030x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jetheo_v_234_y_2026_i_c_s002205312600030x.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000449",
+    "title": "Sustainable investing and market governance",
+    "authors": "Chen, Alvin & Gupta, Deeksha & Starmans, Jan",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000449.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000449.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000541",
+    "title": "Bonding with risk: Corporate investment and savings in risky financial assets",
+    "authors": "Huang, Teng & Sacchetto, Stefano",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000541.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000541.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000619",
+    "title": "Risk-averse dealers in a risk-free market—The role of trading desk risk limits",
+    "authors": "Li, Dan & Petrasek, Lubomir & Tian, Mary",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000619.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000619.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000620",
+    "title": "Extrapolators and contrarians: Forecast bias and individual investor stock trading",
+    "authors": "Andersen, Steffen & Dimmock, Stephen G. & Nielsen, Kasper Meisner & Peijnenburg, Kim",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000620.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000620.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000656",
+    "title": "Glass box machine learning and corporate bond returns",
+    "authors": "Bell, Sebastian & Kakhbod, Ali & Lettau, Martin & Nazemi, Abdolreza",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000656.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinec_v_181_y_2026_i_c_s0304405x26000656.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinin:v:66:y:2026:i:c:s1042957326000021",
+    "title": "Bank lending, liquidity regulation and unconventional monetary policies in the Eurozone",
+    "authors": "Casu, Barbara & Chiaramonte, Laura & Cucinelli, Doriana",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinin_v_66_y_2026_i_c_s1042957326000021.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinin_v_66_y_2026_i_c_s1042957326000021.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinin:v:66:y:2026:i:c:s1042957326000057",
+    "title": "Bank monopsony power and stock market spillovers on deposit markets",
+    "authors": "Huang, Teng",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinin_v_66_y_2026_i_c_s1042957326000057.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinin_v_66_y_2026_i_c_s1042957326000057.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinin:v:66:y:2026:i:c:s104295732600015x",
+    "title": "Global bank lending during political conflicts",
+    "authors": "Danisewicz, Piotr & Park, Min & Schaeck, Klaus & Zheng, Yitao",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinin_v_66_y_2026_i_c_s104295732600015x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinin_v_66_y_2026_i_c_s104295732600015x.json"
+  },
+  {
+    "repec_handle": "repec:eee:jfinin:v:66:y:2026:i:c:s1042957326000161",
+    "title": "Mutual-to-stock conversions and depositor welfare: Evidence from U.S. savings banks",
+    "authors": "Girotti, Mattia & Meade, Richard",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jfinin_v_66_y_2026_i_c_s1042957326000161.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jfinin_v_66_y_2026_i_c_s1042957326000161.json"
+  },
+  {
+    "repec_handle": "repec:eee:jimfin:v:165:y:2026:i:c:s0261560626000550",
+    "title": "Bitcoin market segmentation and regulatory effect",
+    "authors": "Dufouleur, Mathilde",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jimfin_v_165_y_2026_i_c_s0261560626000550.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jimfin_v_165_y_2026_i_c_s0261560626000550.json"
+  },
+  {
+    "repec_handle": "repec:eee:jimfin:v:165:y:2026:i:c:s0261560626000574",
+    "title": "Bitcoin volatility and the Public’s attention towards financial bubbles",
+    "authors": "Blau, Benjamin M. & Griffith, Todd G. & Reese, Sarah G. & Whitby, Ryan J.",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_jimfin_v_165_y_2026_i_c_s0261560626000574.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_jimfin_v_165_y_2026_i_c_s0261560626000574.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026002832",
+    "title": "Digital finance, entrepreneurial choice, and the risk resistance of rural households",
+    "authors": "Zhang, Li & Song, Xinwei",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026002832.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026002832.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026002947",
+    "title": "Central bank digital currencies and bank net interest margin",
+    "authors": "Li, Xinming & Wang, Yixuan & Jiang, Zixin & Zhang, Xiaolin",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026002947.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026002947.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s105905602600300x",
+    "title": "Why the rule of law matters for financial stability: Insights from international comparison",
+    "authors": "Tomita, Yosuke",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s105905602600300x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s105905602600300x.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003023",
+    "title": "Digital transformation and cross-regional investment: Evidence from China",
+    "authors": "Jiang, Yahan & Yu, Wenlei",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003023.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003023.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003175",
+    "title": "Predicting takeover rumor accuracy with machine learning",
+    "authors": "Khadivar, Hamed & Davis, Frederick & Khadivar, Ameneh & Stetsyuk, Ivan",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003175.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003175.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003229",
+    "title": "Can artificial intelligence reduce corporate audit risk? Evidence from Chinese listed companies",
+    "authors": "Li, Yan",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003229.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003229.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003321",
+    "title": "The heterogeneous effects of artificial intelligence on labor markets: A calibrated simulation of skills, tasks, and wages",
+    "authors": "Al khatib, Abdullah Mohammad Ghazi & Alshaib, Bayan Mohamad",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003321.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003321.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003540",
+    "title": "Reassessing non-financial firms’ shadow banking in the Chinese stock market: From Re-lending to cash-liquidity allocation",
+    "authors": "Wang, Chen & Zhang, Wei & Meng, Yongqiang",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003540.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003540.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003576",
+    "title": "Robust investment portfolio management for dynamic financial markets using Bayesian neural networks",
+    "authors": "Jiang, Yifu & Liu, Jine",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003576.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003576.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003734",
+    "title": "The impact of artificial intelligence on corporate ESG performance: The moderating role of coercive and normative pressures",
+    "authors": "Liu, Chunli & Kuang, Fangying & Li, Yang",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003734.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003734.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003850",
+    "title": "Assessing the impact of artificial intelligence adoption on corporate financial performance: Evidence from emerging markets",
+    "authors": "Guettoufi, Yacine",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003850.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003850.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003886",
+    "title": "Endogenous trading and price overreaction",
+    "authors": "Wu, Liang & Tong, Zhijie & Liu, Yujia & Liu, Chang",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003886.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026003886.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026004090",
+    "title": "Does informatization improve labor investment efficiency? Evidence from China’s IT and industrial integration pilot zones",
+    "authors": "Feng, Luya & Xie, Yiqun & Wang, Yangyang & Li, Donghui",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026004090.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026004090.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026004119",
+    "title": "Can FinTech empower companies to develop corporate new quality productive forces? Evidence from Chinese listed companies",
+    "authors": "Tang, Qiang & Xu, Kui & Zou, Mengqi & Huo, Lihua",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s1059056026004119.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s1059056026004119.json"
+  },
+  {
+    "repec_handle": "repec:eee:reveco:v:108:y:2026:i:c:s105905602600448x",
+    "title": "Anchors of global currencies: The evolution of currency anchors in the post-Bretton Woods era",
+    "authors": "Zhang, Chong & Guo, Fengjuan & Yang, Jie & Zhang, Ming",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_reveco_v_108_y_2026_i_c_s105905602600448x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_reveco_v_108_y_2026_i_c_s105905602600448x.json"
+  },
+  {
+    "repec_handle": "repec:eee:soceco:v:122:y:2026:i:c:s221480432600056x",
+    "title": "Risk preference elicitation in finance: Survey vs. experiment",
+    "authors": "Chen, Fadong & Han, Jiatong & Bao, Leo",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_soceco_v_122_y_2026_i_c_s221480432600056x.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_soceco_v_122_y_2026_i_c_s221480432600056x.json"
+  },
+  {
+    "repec_handle": "repec:eee:wdevel:v:204:y:2026:i:c:s0305750x26000665",
+    "title": "Digital financial inclusion and transitory consumption: Household-level evidence from India",
+    "authors": "Kumar, Abhishek & Mallick, Sushanta & Sinha, Apra",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_wdevel_v_204_y_2026_i_c_s0305750x26000665.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_wdevel_v_204_y_2026_i_c_s0305750x26000665.json"
+  },
+  {
+    "repec_handle": "repec:eee:wdevel:v:204:y:2026:i:c:s0305750x26000914",
+    "title": "Can dollarization mitigate the macroeconomic cost of populism? Lessons from Latin America",
+    "authors": "Cachanosky, Nicolás & Gibson, John D. & Ocampo, Emilio",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_eee_wdevel_v_204_y_2026_i_c_s0305750x26000914.txt",
+    "meta_path": "crypto_papers/metadata/repec_eee_wdevel_v_204_y_2026_i_c_s0305750x26000914.json"
+  },
+  {
+    "repec_handle": "repec:fau:wpaper:wp2026_09",
+    "title": "Bank Capital and the Minimum Corporate Tax",
+    "authors": "Alessandro Chiari",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_fau_wpaper_wp2026_09.txt",
+    "meta_path": "crypto_papers/metadata/repec_fau_wpaper_wp2026_09.json"
+  },
+  {
+    "repec_handle": "repec:fip:fedlrv:103291",
+    "title": "The Determinants of Mortgage Denial",
+    "authors": "Manu García & Carlos Garriga",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_fip_fedlrv_103291.txt",
+    "meta_path": "crypto_papers/metadata/repec_fip_fedlrv_103291.json"
+  },
+  {
+    "repec_handle": "repec:fip:fedmoi:103290",
+    "title": "Credit Supply, Firms, and Earnings Inequality",
+    "authors": "Christian Moser & Farzad Saidi & Benjamin Wirth & Stefanie Wolter",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_fip_fedmoi_103290.txt",
+    "meta_path": "crypto_papers/metadata/repec_fip_fedmoi_103290.json"
+  },
+  {
+    "repec_handle": "repec:fip:fednls:103279",
+    "title": "AI’s Macroeconomic Challenges and Promises",
+    "authors": "Simone Lenzu",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_fip_fednls_103279.txt",
+    "meta_path": "crypto_papers/metadata/repec_fip_fednls_103279.json"
+  },
+  {
+    "repec_handle": "repec:fip:fednsr:103294",
+    "title": "Regulatory Arbitrage Within the Firm",
+    "authors": "Nicola Cetorelli & Shohini Kundu",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_fip_fednsr_103294.txt",
+    "meta_path": "crypto_papers/metadata/repec_fip_fednsr_103294.json"
+  },
+  {
+    "repec_handle": "repec:fip:fedpwp:103286",
+    "title": "The Evolution of the Corporate Bond Market: A Theoretical Analysis",
+    "authors": "Mahyar Kargar & Benjamin Lester & Semih Üslü & Pierre-Olivier Weill",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_fip_fedpwp_103286.txt",
+    "meta_path": "crypto_papers/metadata/repec_fip_fedpwp_103286.json"
+  },
+  {
+    "repec_handle": "repec:gai:rpaper:rpaper-2000-23p-1531",
+    "title": "The Functioning of Russia's banking system amid macroeconomic instability",
+    "authors": "Mikhail Matovnikov",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_gai_rpaper_rpaper-2000-23p-1531.txt",
+    "meta_path": "crypto_papers/metadata/repec_gai_rpaper_rpaper-2000-23p-1531.json"
+  },
+  {
+    "repec_handle": "repec:gai:rpaper:rpaper-2001-28p-1536",
+    "title": "Some issues of monetary policy in transition economy",
+    "authors": "Sergey Drobyshevsky & Georgy Trofimov & Pavel Kadochnikov",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_gai_rpaper_rpaper-2001-28p-1536.txt",
+    "meta_path": "crypto_papers/metadata/repec_gai_rpaper_rpaper-2001-28p-1536.json"
+  },
+  {
+    "repec_handle": "repec:gai:rpaper:rpaper-2002-45p-1553",
+    "title": "Internal aspects of Russia's monetary policy",
+    "authors": "Sergey Drobyshevsky & Anna Kozlovskaya",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_gai_rpaper_rpaper-2002-45p-1553.txt",
+    "meta_path": "crypto_papers/metadata/repec_gai_rpaper_rpaper-2002-45p-1553.json"
+  },
+  {
+    "repec_handle": "repec:gai:rpaper:rpaper-2003-49p-1557",
+    "title": "External factors of monetary policy of the Russian Federation",
+    "authors": "Pavel Kadochnikov",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_gai_rpaper_rpaper-2003-49p-1557.txt",
+    "meta_path": "crypto_papers/metadata/repec_gai_rpaper_rpaper-2003-49p-1557.json"
+  },
+  {
+    "repec_handle": "repec:gai:rpaper:rpaper-2003-58p-1566",
+    "title": "A comparative analysis of monetary policy in transition economies",
+    "authors": "Sergey Drobyshevsky & Anna Kozlovskaya & D. Levchenko & S. Ponomarenko & Pavel Trunin & Sergey Chetverikov",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_gai_rpaper_rpaper-2003-58p-1566.txt",
+    "meta_path": "crypto_papers/metadata/repec_gai_rpaper_rpaper-2003-58p-1566.json"
+  },
+  {
+    "repec_handle": "repec:gai:rpaper:rpaper-2003-69p-1577",
+    "title": "Financial markets in transition economies: Some issues of development",
+    "authors": "Revold Entov & Oleg Lugovoy & S. Paschenko & Dmitry Polevoy & D. Skripkin",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_gai_rpaper_rpaper-2003-69p-1577.txt",
+    "meta_path": "crypto_papers/metadata/repec_gai_rpaper_rpaper-2003-69p-1577.json"
+  },
+  {
+    "repec_handle": "repec:hde:epregl:v:77:y:2026:i:2:p:108-121",
+    "title": "Reframing Accountability through Digital Transformation in Non-Governmental Organizations",
+    "authors": "Shqipdona Hashani Siqani & Arbana Sahiti Ramushi",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_hde_epregl_v_77_y_2026_i_2_p_108-121.txt",
+    "meta_path": "crypto_papers/metadata/repec_hde_epregl_v_77_y_2026_i_2_p_108-121.json"
+  },
+  {
+    "repec_handle": "repec:hde:epregl:v:77:y:2026:i:2:p:122-135",
+    "title": "Is Debt Structure Relevant for Financial Performance? Evidence from an Emerging Economy",
+    "authors": "Maksudur Momin Khan & Kanta Chowdhury & Mohammed Ashiqur Rahaman & Mofijul Hoq Masum",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_hde_epregl_v_77_y_2026_i_2_p_122-135.txt",
+    "meta_path": "crypto_papers/metadata/repec_hde_epregl_v_77_y_2026_i_2_p_122-135.json"
+  },
+  {
+    "repec_handle": "repec:hde:epregl:v:77:y:2026:i:2:p:81-92",
+    "title": "Design of Modified Express Certificates on One Underlying Asset",
+    "authors": "Monika Timková",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_hde_epregl_v_77_y_2026_i_2_p_81-92.txt",
+    "meta_path": "crypto_papers/metadata/repec_hde_epregl_v_77_y_2026_i_2_p_81-92.json"
+  },
+  {
+    "repec_handle": "repec:hde:epregl:v:77:y:2026:i:2:p:93-107",
+    "title": "The Importance of Service Providers’ Perceived Benevolence in the Segment of Mobile Banking",
+    "authors": "Maja Vujičić",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_hde_epregl_v_77_y_2026_i_2_p_93-107.txt",
+    "meta_path": "crypto_papers/metadata/repec_hde_epregl_v_77_y_2026_i_2_p_93-107.json"
+  },
+  {
+    "repec_handle": "repec:heq:heqrev:v1y2026i2a1",
+    "title": "Coordinating the Digital Commons: ASEAN's DEFA, the AfCFTA Digital Trade Protocol, and Latin American Open Finance as Three Templates for Regional Digital Governance",
+    "authors": "Olaniyi Evans",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_heq_heqrev_v1y2026i2a1.txt",
+    "meta_path": "crypto_papers/metadata/repec_heq_heqrev_v1y2026i2a1.json"
+  },
+  {
+    "repec_handle": "repec:heq:heqrev:v1y2026i2a2",
+    "title": "When the Platform Becomes the Bank: Embedded Finance, Artificial Intelligence, and the Politics of Inclusion in the Global South",
+    "authors": "Olaniyi Evans",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_heq_heqrev_v1y2026i2a2.txt",
+    "meta_path": "crypto_papers/metadata/repec_heq_heqrev_v1y2026i2a2.json"
+  },
+  {
+    "repec_handle": "repec:heq:heqrev:v1y2026i2a3",
+    "title": "Risk Classification, Regulatory Sovereignty, and Africa's Decisive Window in Global AI Governance",
+    "authors": "Olaniyi Evans",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_heq_heqrev_v1y2026i2a3.txt",
+    "meta_path": "crypto_papers/metadata/repec_heq_heqrev_v1y2026i2a3.json"
+  },
+  {
+    "repec_handle": "repec:heq:heqrev:v2y2026i1a1",
+    "title": "Digital Identity, Open-Source Platforms, and African Economic Integration",
+    "authors": "Olaniyi Evans",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_heq_heqrev_v2y2026i1a1.txt",
+    "meta_path": "crypto_papers/metadata/repec_heq_heqrev_v2y2026i1a1.json"
+  },
+  {
+    "repec_handle": "repec:heq:heqrev:v2y2026i1a3",
+    "title": "Infrastructure Investment, National AI Strategy, and the Geopolitics of Digital Capacity",
+    "authors": "Olaniyi Evans",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_heq_heqrev_v2y2026i1a3.txt",
+    "meta_path": "crypto_papers/metadata/repec_heq_heqrev_v2y2026i1a3.json"
+  },
+  {
+    "repec_handle": "repec:heq:heqrev:v2y2026i2a1",
+    "title": "Sovereign AI, National Strategy Divergence, and the Investment Outlook",
+    "authors": "Olaniyi Evans",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_heq_heqrev_v2y2026i2a1.txt",
+    "meta_path": "crypto_papers/metadata/repec_heq_heqrev_v2y2026i2a1.json"
+  },
+  {
+    "repec_handle": "repec:iie:wpaper:wp26-9",
+    "title": "Measuring the AI economy",
+    "authors": "Anton Korinek & Patrick McKelvey",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_iie_wpaper_wp26-9.txt",
+    "meta_path": "crypto_papers/metadata/repec_iie_wpaper_wp26-9.json"
+  },
+  {
+    "repec_handle": "repec:iza:izadps:dp18653",
+    "title": "Son Preference, Intergenerational Household Dynamics, and Womenâ€™s Mental Health in India",
+    "authors": "Anukriti, S & Herrera-Almanza, Catalina & Hossain, Shahadat & Karra, Mahesh",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_iza_izadps_dp18653.txt",
+    "meta_path": "crypto_papers/metadata/repec_iza_izadps_dp18653.json"
+  },
+  {
+    "repec_handle": "repec:iza:izadps:dp18675",
+    "title": "The Gender Gap in Digital Skills at Work",
+    "authors": "Whelan, Adele & Brosnan, Luke & McGuinness, Seamus",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_iza_izadps_dp18675.txt",
+    "meta_path": "crypto_papers/metadata/repec_iza_izadps_dp18675.json"
+  },
+  {
+    "repec_handle": "repec:kap:empiri:v:53:y:2026:i:2:d:10.1007_s10663-026-09683-5",
+    "title": "Path-dependent energy innovation under carbon pricing and subsidy policies: challenges for Europe’s net-zero transition",
+    "authors": "Bilal Çayır & Onur Yeni",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_kap_empiri_v_53_y_2026_i_2_d_10.1007_s10663-026-09683-5.txt",
+    "meta_path": "crypto_papers/metadata/repec_kap_empiri_v_53_y_2026_i_2_d_10.1007_s10663-026-09683-5.json"
+  },
+  {
+    "repec_handle": "repec:kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00456-y",
+    "title": "The Effect of “Plus” Services in Microfinance: A Doubly Robust Machine Learning Approach",
+    "authors": "Valentina Hartarska & Kerda Varaku & Robin Sickles",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_kap_jfsres_v_69_y_2026_i_1_d_10.1007_s10693-025-00456-y.txt",
+    "meta_path": "crypto_papers/metadata/repec_kap_jfsres_v_69_y_2026_i_1_d_10.1007_s10693-025-00456-y.json"
+  },
+  {
+    "repec_handle": "repec:kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00457-x",
+    "title": "Opportunity Zones and the Importance of Banks in the Community",
+    "authors": "Valentina Hartarska & Jitka Hilliard & Yeosong Yoon",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_kap_jfsres_v_69_y_2026_i_1_d_10.1007_s10693-025-00457-x.txt",
+    "meta_path": "crypto_papers/metadata/repec_kap_jfsres_v_69_y_2026_i_1_d_10.1007_s10693-025-00457-x.json"
+  },
+  {
+    "repec_handle": "repec:kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00461-1",
+    "title": "Social and Environmental Financial Services: Where Do We Stand?",
+    "authors": "Anastasia Cozarenco & Steven Ongena",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_kap_jfsres_v_69_y_2026_i_1_d_10.1007_s10693-025-00461-1.txt",
+    "meta_path": "crypto_papers/metadata/repec_kap_jfsres_v_69_y_2026_i_1_d_10.1007_s10693-025-00461-1.json"
+  },
+  {
+    "repec_handle": "repec:mub:wpaper:2026-03",
+    "title": "Social positioning theory as social ontology of a hierarchy of money",
+    "authors": "Marián Suchánek & Ján Krchňavý",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_mub_wpaper_2026-03.txt",
+    "meta_path": "crypto_papers/metadata/repec_mub_wpaper_2026-03.json"
+  },
+  {
+    "repec_handle": "repec:nbr:nberch:15313",
+    "title": "How Adaptable Are American Workers to AI-Induced Job Displacement?",
+    "authors": "Sam Manning & Tomás Aguirre",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_nbr_nberch_15313.txt",
+    "meta_path": "crypto_papers/metadata/repec_nbr_nberch_15313.json"
+  },
+  {
+    "repec_handle": "repec:nbr:nberwo:35206",
+    "title": "The Cost of Intermediary Market Power for Distressed Borrowers",
+    "authors": "Winston Wei Dou & Wei Wang & Wenyu Wang",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_nbr_nberwo_35206.txt",
+    "meta_path": "crypto_papers/metadata/repec_nbr_nberwo_35206.json"
+  },
+  {
+    "repec_handle": "repec:pal:ijodag:v:23:y:2026:i:2:d:10.1057_s41310-025-00306-2",
+    "title": "Does statutory ESG disclosure stimulate managerial opportunism? Moderating role of board structures and audit committee in an emerging economy",
+    "authors": "Rajesh Desai",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_pal_ijodag_v_23_y_2026_i_2_d_10.1057_s41310-025-00306-2.txt",
+    "meta_path": "crypto_papers/metadata/repec_pal_ijodag_v_23_y_2026_i_2_d_10.1057_s41310-025-00306-2.json"
+  },
+  {
+    "repec_handle": "repec:pal:jbkreg:v:27:y:2026:i:2:d:10.1057_s41261-026-00326-0",
+    "title": "Transfer pricing, tariff-induced risk, and artificial intelligence supervision: a networked compliance model for banks and regulators",
+    "authors": "Roberto Moro-Visconti",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_pal_jbkreg_v_27_y_2026_i_2_d_10.1057_s41261-026-00326-0.txt",
+    "meta_path": "crypto_papers/metadata/repec_pal_jbkreg_v_27_y_2026_i_2_d_10.1057_s41261-026-00326-0.json"
+  },
+  {
+    "repec_handle": "repec:pal:risman:v:28:y:2026:i:2:d:10.1057_s41283-026-00221-y",
+    "title": "Innovations in financial decision-making: unveiling insights through a novel approach to almost stochastic dominance",
+    "authors": "Ünsal Kıran & Oktay Taş & Umut Uğurlu",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_pal_risman_v_28_y_2026_i_2_d_10.1057_s41283-026-00221-y.txt",
+    "meta_path": "crypto_papers/metadata/repec_pal_risman_v_28_y_2026_i_2_d_10.1057_s41283-026-00221-y.json"
+  },
+  {
+    "repec_handle": "repec:pra:mprapa:129086",
+    "title": "The Depreciation‒Demurrage Equivalence: A User Cost and Self- Financing Theory of Health Capital and Money",
+    "authors": "Fujii, Yuki",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_pra_mprapa_129086.txt",
+    "meta_path": "crypto_papers/metadata/repec_pra_mprapa_129086.json"
+  },
+  {
+    "repec_handle": "repec:prg:jnlcfu:v:2026:y:2026:i:1:id:626:p:4-20",
+    "title": "Introduction to Bond Volatility Envelopes<BR>[Úvod do obálek volatility dluhopisů]",
+    "authors": "Bohumil Stádník",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_prg_jnlcfu_v_2026_y_2026_i_1_id_626_p_4-20.txt",
+    "meta_path": "crypto_papers/metadata/repec_prg_jnlcfu_v_2026_y_2026_i_1_id_626_p_4-20.json"
+  },
+  {
+    "repec_handle": "repec:prg:jnlcfu:v:2026:y:2026:i:1:id:627:p:21-44",
+    "title": "The Correlation between World Stock Markets over the Past Three Decades and its Impact on Portfolio Risk<BR>[Vzájemná korelace mezi světovými akciovými trhy v uplynulých třech dekádách a její dopad na diverzifikaci rizika v portfoliu]",
+    "authors": "Jitka Veselá & Alžběta Zíková",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_prg_jnlcfu_v_2026_y_2026_i_1_id_627_p_21-44.txt",
+    "meta_path": "crypto_papers/metadata/repec_prg_jnlcfu_v_2026_y_2026_i_1_id_627_p_21-44.json"
+  },
+  {
+    "repec_handle": "repec:ris:kiepwp:022488",
+    "title": "Online Leisure Activity and Digital Platforms in an Open Economy",
+    "authors": "Jiheum Yeon & Xiaohan Zhang",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_ris_kiepwp_022488.txt",
+    "meta_path": "crypto_papers/metadata/repec_ris_kiepwp_022488.json"
+  },
+  {
+    "repec_handle": "repec:ris:kieter:022561",
+    "title": "Korea’s Corporate R&D and Digital Transformation: Present Landscape and Strategic Directions",
+    "authors": "Minsung Kang",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_ris_kieter_022561.txt",
+    "meta_path": "crypto_papers/metadata/repec_ris_kieter_022561.json"
+  },
+  {
+    "repec_handle": "repec:rza:ersawp:261",
+    "title": "South Africa's inflation: Monetary or fiscal",
+    "authors": "Guangling Liu & Christopher Solomon",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_rza_ersawp_261.txt",
+    "meta_path": "crypto_papers/metadata/repec_rza_ersawp_261.json"
+  },
+  {
+    "repec_handle": "repec:sef:csefwp:783",
+    "title": "Europe’s Savings and Investments Union: Another Slogan, or a Strategy That Can Work?",
+    "authors": "Ignazio Angeloni & Marco Pagano",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_sef_csefwp_783.txt",
+    "meta_path": "crypto_papers/metadata/repec_sef_csefwp_783.json"
+  },
+  {
+    "repec_handle": "repec:spr:jecfin:v:50:y:2026:i:1:d:10.1007_s12197-026-09765-x",
+    "title": "Bank loan interest rate decision in the digital age: rise or fall?",
+    "authors": "Wenyang Wu & Shenfeng Tang & Jianxing Chen",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_spr_jecfin_v_50_y_2026_i_1_d_10.1007_s12197-026-09765-x.txt",
+    "meta_path": "crypto_papers/metadata/repec_spr_jecfin_v_50_y_2026_i_1_d_10.1007_s12197-026-09765-x.json"
+  },
+  {
+    "repec_handle": "repec:spr:weltar:v:162:y:2026:i:2:d:10.1007_s10290-026-00645-4",
+    "title": "The changing structure of global value chains and technological change: evidence from the firm-level patent data",
+    "authors": "Chiara Criscuolo & Keiko Ito & Jonathan Timmis",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_spr_weltar_v_162_y_2026_i_2_d_10.1007_s10290-026-00645-4.txt",
+    "meta_path": "crypto_papers/metadata/repec_spr_weltar_v_162_y_2026_i_2_d_10.1007_s10290-026-00645-4.json"
+  },
+  {
+    "repec_handle": "repec:tcb:wpaper:2610",
+    "title": "Monetary Tightening and Corporate Default Risk: Evidence from Floating-Rate Debt Exposure",
+    "authors": "Aykut Sengul & Levent Cinko",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_tcb_wpaper_2610.txt",
+    "meta_path": "crypto_papers/metadata/repec_tcb_wpaper_2610.json"
+  },
+  {
+    "repec_handle": "repec:tiu:tiucen:235b8664-29b4-448a-b240-e9ebfb3adf72",
+    "title": "Reviving Joint Liability Contracts: Asymmetric Joint Liability Loans and Moral Hazard",
+    "authors": "Carli, Francesco & Cecchi, Francesco & Fritz, Manuela & Lensink, Robert & Uras, Burak",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_tiu_tiucen_235b8664-29b4-448a-b240-e9ebfb3adf72.txt",
+    "meta_path": "crypto_papers/metadata/repec_tiu_tiucen_235b8664-29b4-448a-b240-e9ebfb3adf72.json"
+  },
+  {
+    "repec_handle": "repec:wly:iecrev:v:67:y:2026:i:2:p:633-655",
+    "title": "Ambiguity Aversion, Portfolio Choice, and Life Expectancy",
+    "authors": "Alistair Macaulay & Chenchuan Shi",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_wly_iecrev_v_67_y_2026_i_2_p_633-655.txt",
+    "meta_path": "crypto_papers/metadata/repec_wly_iecrev_v_67_y_2026_i_2_p_633-655.json"
+  },
+  {
+    "repec_handle": "repec:zbw:espost:341040",
+    "title": "New Keynesian Economics/Post Keynesian Alternatives, edited by Roy J. Rotheim, London: Routledge, 1998, ISBN 0 415 12388 7",
+    "authors": "Jackson, William A.",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_zbw_espost_341040.txt",
+    "meta_path": "crypto_papers/metadata/repec_zbw_espost_341040.json"
+  },
+  {
+    "repec_handle": "repec:zbw:esprep:341117",
+    "title": "The Doubly-Nested Prisoner's Dilemma: Platform Enablement and Strategic Delegation on Industrial Internet Platforms",
+    "authors": "Pan, Xiaojun",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_zbw_esprep_341117.txt",
+    "meta_path": "crypto_papers/metadata/repec_zbw_esprep_341117.json"
+  },
+  {
+    "repec_handle": "repec:zbw:esprep:341118",
+    "title": "Strategic Delegation in Two-Sided Platforms: Tool or Trap, Conditional on Network-Effect Symmetry",
+    "authors": "Pan, Xiaojun",
+    "published": "",
+    "txt_path": "crypto_papers/texts/repec_zbw_esprep_341118.txt",
+    "meta_path": "crypto_papers/metadata/repec_zbw_esprep_341118.json"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Paper Series",
+    "publisher": "Gaidar Institute for Economic Policy",
+    "link": "https://ideas.repec.org/s/gai/rpaper.html",
+    "handle": "repec:gai:rpaper"
+  },
+  "status": "valid",
+  "handle": "repec:gai:rpaper:rpaper-2003-49p-1557",
+  "author": "Pavel Kadochnikov",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/gai/rpaper/rpaper-2003-49p-1557.html",
+  "abstract": "The following factors currently impose certain constraints on the conduct of foreign exchange and monetary policy in Russia.",
+  "keywords": "monetary policy",
+  "jel": "E51 E52 E58",
+  "bibliographic": {
+    "handle": "gai:rpaper:rpaper-2003-49p-1557",
+    "title": "External factors of monetary policy of the Russian Federation",
+    "year": 2003,
+    "month": null,
+    "issue": "49P",
+    "pages": "1-76",
+    "journal": null,
+    "volume": null,
+    "download": "2"
+  },
+  "extracted_title": "External factors of monetary policy of the Russian Federation"
+}

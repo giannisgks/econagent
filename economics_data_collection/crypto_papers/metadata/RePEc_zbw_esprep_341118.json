@@ -1,0 +1,28 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "EconStor Preprints",
+    "publisher": "ZBW - Leibniz Information Centre for Economics",
+    "link": "https://ideas.repec.org/s/zbw/esprep.html",
+    "handle": "repec:zbw:esprep"
+  },
+  "status": "valid",
+  "handle": "repec:zbw:esprep:341118",
+  "author": "Pan, Xiaojun",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/zbw/esprep/341118.html",
+  "abstract": "Can observable managerial incentive contracts substitute for price transparency as a commitment device in two-sided platforms? Extending the framework of Hagiu and Halaburda (2014), we show that under monopoly, two-dimensional public delegation precisely reproduces the transparent-equilibrium allocation. Under Hotelling competition, a network-effect symmetry threshold partitions the parameter space: in the tool region (approximately symmetric network effects), delegation Pareto-dominates no delegation; in the trap region (highly asymmetric), the classical Fershtman-Judd dilemma re-emerges. Total social welfare under delegation equals that under transparency in both regions. Policy implication: in asymmetric markets, restricting asymmetric incentive contracts can resolve the dilemma among platform owners, although the restriction lowers consumer and total welfare relative to the unrestricted equilibrium.",
+  "keywords": "Two-sided platforms; strategic delegation; managerial incentive contracts; information transparency;",
+  "jel": "D43 D82 D86 L13 L86",
+  "bibliographic": {
+    "handle": "zbw:esprep:341118",
+    "title": "Strategic Delegation in Two-Sided Platforms: Tool or Trap, Conditional on Network-Effect Symmetry",
+    "creationdate": "2026",
+    "revisiondate": "",
+    "number": "341118",
+    "length": null,
+    "download": "2",
+    "year": "2026"
+  },
+  "extracted_title": "Strategic Delegation in Two-Sided Platforms: Tool or Trap, Conditional on Network-Effect Symmetry"
+}

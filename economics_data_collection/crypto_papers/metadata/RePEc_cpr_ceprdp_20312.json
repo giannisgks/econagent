@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20312",
+  "author": "Fos, Vyacheslav & Tamburelli, Tommaso & Xu, Nancy",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20312.html",
+  "abstract": "When Federal Reserve districts experience high inflation or low unemployment but lack voting rights to influence FOMC decisions, credit extended to commercial banks through the Discount Window (DW) declines. Our identification strategy is based on the exogenous rotation of voting rights among Reserve Banks and on within borrower-time and district-time variation in DW loans and Federal Home Loan Bank (FHLB) loans, implying that factors related to changes in macroeconomic conditions, local credit demand, or borrower characteristics do not drive the results. The effect on bank funding sources translates into changes in the composition of loans extended by commercial banks.",
+  "keywords": "",
+  "jel": "E5 E51 E58 D7",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20312",
+    "title": "Local Monetary Policy",
+    "creationdate": "May 2025",
+    "revisiondate": "",
+    "number": "20312",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "May"
+  },
+  "extracted_title": "Local Monetary Policy"
+}

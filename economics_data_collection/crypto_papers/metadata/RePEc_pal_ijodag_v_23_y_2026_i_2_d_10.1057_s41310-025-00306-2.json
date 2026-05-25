@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Journal of Disclosure and Governance",
+    "publisher": "Palgrave Macmillan",
+    "link": "https://ideas.repec.org/s/pal/ijodag.html",
+    "handle": "repec:pal:ijodag"
+  },
+  "status": "valid",
+  "handle": "repec:pal:ijodag:v:23:y:2026:i:2:d:10.1057_s41310-025-00306-2",
+  "author": "Rajesh Desai",
+  "doi": "10.1057/s41310-025-00306-2",
+  "link": "https://ideas.repec.org/a/pal/ijodag/v23y2026i2d10.1057_s41310-025-00306-2.html",
+  "abstract": " The present study investigates the effect of mandatory environmental, social, and governance (ESG) reporting directives on corporate earnings management (EM). The study also uncovers the moderating effect of board diversity and audit committee characteristics on the ESG-EM nexus. Using sample data from 1173 listed firms from 2011 to 2020, the study operationalizes a staggered difference-in-differences research design. The results reveal that the ESG reporting firms exercise greater EM practices through discretionary and real activities manipulation. The findings support the claim that compulsory ESG reporting encourages managers to engage in opportunistic behaviour. Furthermore, the study also corroborates the negative moderating effect of board structures and audit committee. The results advocate that a greater proportion of independent and women directors together with large, independent, and expert audit committees can control the EM conduct of ESG-disclosing firms. The current findings assist stakeholders and investors in understanding the mandatory ESG reporting and EM nexus and better comprehending the managerial behaviour of using ESG reporting to facilitate their unethical conduct.",
+  "keywords": "ESG; Sustainability; Earnings management; Mandatory; Corporate governance",
+  "jel": "G38 G11 G3 M48",
+  "bibliographic": {
+    "handle": "pal:ijodag:v:23:y:2026:i:2:d:10.1057_s41310-025-00306-2",
+    "title": "Does statutory ESG disclosure stimulate managerial opportunism? Moderating role of board structures and audit committee in an emerging economy",
+    "year": 2026,
+    "month": "June",
+    "issue": "2",
+    "pages": "477-501",
+    "journal": null,
+    "volume": 23,
+    "download": "3"
+  },
+  "extracted_title": "Does statutory ESG disclosure stimulate managerial opportunism? Moderating role of board structures and audit committee in an emerging economy"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026002832",
+  "author": "Zhang, Li & Song, Xinwei",
+  "doi": "10.1016/j.iref.2026.105170",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026002832.html",
+  "abstract": "The rise of digital finance provides a new pathway for enhancing the ability of rural households to withstand economic shocks. Based on empirical research using three waves of data from the China Household Finance Survey (CHFS), this paper demonstrates that the development of digital finance can significantly strengthen the risk resistance of rural households. This effect is primarily achieved through two mechanisms: stimulating entrepreneurial activities and promoting fixed asset investment. Furthermore, a higher level of education among household members can amplify these positive effects of digital finance. The study also finds that the risk-mitigating function of digital finance is more pronounced in regions with higher levels of data capitalization and more developed traditional financial infrastructure.",
+  "keywords": "Digital finance; Entrepreneurial choice; Rural households; Risk resistance; Educational attainment",
+  "jel": "P25 G21 G28 P33 O16",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026002832",
+    "title": "Digital finance, entrepreneurial choice, and the risk resistance of rural households",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Digital finance, entrepreneurial choice, and the risk resistance of rural households"
+}

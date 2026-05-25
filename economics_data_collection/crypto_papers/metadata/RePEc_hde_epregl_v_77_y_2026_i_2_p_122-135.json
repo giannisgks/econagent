@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Ekonomski pregled",
+    "publisher": "Hrvatsko društvo ekonomista (Croatian Society of Economists)",
+    "link": "https://ideas.repec.org/s/hde/epregl.html",
+    "handle": "repec:hde:epregl"
+  },
+  "status": "valid",
+  "handle": "repec:hde:epregl:v:77:y:2026:i:2:p:122-135",
+  "author": "Maksudur Momin Khan & Kanta Chowdhury & Mohammed Ashiqur Rahaman & Mofijul Hoq Masum",
+  "doi": "10.32910/ep.77.2.4",
+  "link": "https://ideas.repec.org/a/hde/epregl/v77y2026i2p122-135.html",
+  "abstract": "Debt financing is a crucial source of funding for modern businesses, yet its relevance varies for companies depending on economic conditions and government policies, influencing the pros and cons associated with it. This empirical study aims to investigate the impact of debt structures on the financial performance of the listed pharmaceuticals and chemicals industry at the Dhaka Stock Exchange, Bangladesh. This study considers the annual reports of twenty listed companies during the period 2013–2022. To explore the relationship between the types of debt structure and corporate performance, a fixed-effect model has been used. The results demonstrate that short-term financing (F_ST), long-term financing (F_LT), and foreign financing (F_FR) positively affect corporate performance—return on equity—whereas private financing (F_PR) and government financing (F_GV) have negative relationships with ROE. The study provides practical insights for businesses, lenders, and policymakers on debt structures. The findings suggest that both short- and long-term financing are important in emerging economies. Specifically, foreign financing positively affects corporate performance by creating synergies, whereas private and government financing fail to produce positive outcomes due to bureaucratic complexity, poor governance, and corruption.",
+  "keywords": "Debt Financing; Financial Performance; Dhaka Stock Exchange; Bangladesh.",
+  "jel": "G32 G21 F34 H81 L65 C23",
+  "bibliographic": {
+    "handle": "hde:epregl:v:77:y:2026:i:2:p:122-135",
+    "title": "Is Debt Structure Relevant for Financial Performance? Evidence from an Emerging Economy",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "122-135",
+    "journal": null,
+    "volume": 77,
+    "download": "2"
+  },
+  "extracted_title": "Is Debt Structure Relevant for Financial Performance? Evidence from an Emerging Economy"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Paper Series",
+    "publisher": "Gaidar Institute for Economic Policy",
+    "link": "https://ideas.repec.org/s/gai/rpaper.html",
+    "handle": "repec:gai:rpaper"
+  },
+  "status": "valid",
+  "handle": "repec:gai:rpaper:rpaper-2002-45p-1553",
+  "author": "Sergey Drobyshevsky & Anna Kozlovskaya",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/gai/rpaper/rpaper-2002-45p-1553.html",
+  "abstract": "The analysis of internal aspects of monetary policy in the Russian Federation undertaken in this study comprises",
+  "keywords": "Russian economy; monetary policy; money demand; money supply",
+  "jel": "E5 E51 E52",
+  "bibliographic": {
+    "handle": "gai:rpaper:rpaper-2002-45p-1553",
+    "title": "Internal aspects of Russia's monetary policy",
+    "year": 2002,
+    "month": null,
+    "issue": "45P",
+    "pages": "157-157",
+    "journal": null,
+    "volume": null,
+    "download": "2"
+  },
+  "extracted_title": "Internal aspects of Russia's monetary policy"
+}

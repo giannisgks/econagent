@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20932",
+  "author": "Chari, Anusha & Dilts Stedman, Karlye & Lundblad, Christian",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20932.html",
+  "abstract": "This paper defines risk-on risk-off (RORO), an elusive terminology in pervasive use, as the variation in global investor risk aversion. Our high-frequency RORO index captures time-varying investor risk appetite across multiple dimensions: advanced economy credit risk, equity market volatility, funding conditions, and currency dynamics. The index exhibits risk-off skewness and pronounced fat tails, suggesting its amplifying potential for extreme, destabilizing events. Compared with the conventional VIX measure, the RORO index reflects the multifaceted nature of risk, underscoring the diverse provenance of investor risk sentiment. Practical applications of the RORO index highlight its significance for international portfolio reallocation and return predictability.",
+  "keywords": "Risk-on Risk-off; Global investor risk aversion; Extreme events; Tail risk; Return predictability",
+  "jel": "F21 F36 F65 G11 G12 G15 G23",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20932",
+    "title": "Risk-On Risk-Off: A Multifaceted Approach to Measuring Global Investor Risk Aversion",
+    "creationdate": "Dec 2025",
+    "revisiondate": "",
+    "number": "20932",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Dec"
+  },
+  "extracted_title": "Risk-On Risk-Off: A Multifaceted Approach to Measuring Global Investor Risk Aversion"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Financial Markets, Institutions and Money",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/intfin.html",
+    "handle": "repec:eee:intfin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:intfin:v:109:y:2026:i:c:s1042443126000181",
+  "author": "Aspris, Angelo & Dyhrberg, Anne Haubo & Foley, Sean & Krekel, William & Putnins, Talis J.",
+  "doi": "10.1016/j.intfin.2026.102302",
+  "link": "https://ideas.repec.org/a/eee/intfin/v109y2026ics1042443126000181.html",
+  "abstract": "Decentralization in financial markets operates at multiple layers, encompassing both the asset level, through tokenization, and the infrastructure level, via novel trading protocols such as Automated Market Makers (AMMs). This paper critically examines these twin dimensions of decentralization, focusing on the introduction of tokenized equities and the adoption of AMM mechanisms in securities market design. We find that the first tokenized equities struggle to gain adoption, resulting in poor liquidity (high price impact) and substantial price dislocations from the underlying shares. In contrast, we show that AMMs can significantly reduce transaction costs, particularly for large size trades in actively traded assets, using both matching and simulation mechanisms between centralized exchanges and AMMs. Our results suggest that while not all decentralized innovations face an easy path to adoption, some have significant potential for application to traditional asset classes.",
+  "keywords": "Market microstructure; Decentralized finance (DeFi); Automated Market Makers (AMMs); Tokenization; R",
+  "jel": "G10 G12 G14 G15 G23",
+  "bibliographic": {
+    "handle": "eee:intfin:v:109:y:2026:i:c:s1042443126000181",
+    "title": "Is decentralized always better? How market structure affects trading costs for tokenized assets",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 109,
+    "download": "3"
+  },
+  "extracted_title": "Is decentralized always better? How market structure affects trading costs for tokenized assets"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21335",
+  "author": "Bruche, Max & Farinha, LuÃ­sa & Kokas, Sotirios & Sette, Enrico & Tsoukas, Serafeim",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21335.html",
+  "abstract": "We propose a method for estimating the effect of bank shocks on credit supply when firms have heterogeneous preferences over banks. We model firmsâ€™ bank choices in a discrete-choice setting and show that firms prefer banks that are geographically closer, specialized in their industry, and better capitalized. The model yields a predicted probability that a firm borrows from a given bank, capturing firm-specific preferences that can be controlled for in standard credit supply regressions `a la Khwaja and Mian (2008). Accounting for these preferences changes the estimated transmission of shocks through banks, revealing a potential bias in the conventional identification strategy.",
+  "keywords": "Relationship lending",
+  "jel": "G21 G30 E22 E51",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21335",
+    "title": "Tracing the Impact of Bank Shocks under Bank-Specific Credit Demand",
+    "creationdate": "Mar 2026",
+    "revisiondate": "",
+    "number": "21335",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Mar"
+  },
+  "extracted_title": "Tracing the Impact of Bank Shocks under Bank-Specific Credit Demand"
+}

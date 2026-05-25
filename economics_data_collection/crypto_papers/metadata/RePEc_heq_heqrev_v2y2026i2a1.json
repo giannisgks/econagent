@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Hequation Review",
+    "publisher": "Hequation",
+    "link": "https://ideas.repec.org/s/heq/heqrev.html",
+    "handle": "repec:heq:heqrev"
+  },
+  "status": "valid",
+  "handle": "repec:heq:heqrev:v2y2026i2a1",
+  "author": "Olaniyi Evans",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/heq/heqrev/v2y2026i2a1.html",
+  "abstract": "The emergence of sovereign AI as a formal state priority marks a structural turn in how nations position themselves within global technology competition. This paper examines four contemporary policy developments: South Korea's AI Basic Act (effective January 2026), Japan's Generative AI Principle Code (public consultation, January 2026), Rwanda's National AI Policy, and the ECLAC-CENIA Latin American AI Index (ILIA 2025). Applying a comparative governance lens, the analysis identifies three regulatory models: statutory risk-based regulation, soft-law compliance frameworks, and developmental AI strategy. Investment implications specific to each model are drawn out, with attention to regulatory divergence, compliance costs, and capital allocation signals.",
+  "keywords": "Sovereign AI; national AI strategy; regulatory divergence; AI governance; investment readiness",
+  "jel": "O55 K23 L86 O33 O38",
+  "bibliographic": {
+    "handle": "heq:heqrev:v2y2026i2a1",
+    "title": "Sovereign AI, National Strategy Divergence, and the Investment Outlook",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "1-6",
+    "journal": null,
+    "volume": 2,
+    "download": "2"
+  },
+  "extracted_title": "Sovereign AI, National Strategy Divergence, and the Investment Outlook"
+}

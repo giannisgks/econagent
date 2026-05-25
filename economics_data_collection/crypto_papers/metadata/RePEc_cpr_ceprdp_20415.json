@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20415",
+  "author": "Maican, Florin & Orth, Matilda",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20415.html",
+  "abstract": "The paper measures the impact of public investment in fiber broadband infrastructure on private investment incentives, hiring and firing, and local market structure using a structural dynamic framework together with machine learning methods for causal inference. We model intensive and extensive margins of public investment and its distributional effects and simulate the impact of alternative investment policies. Using detailed Swedish data from 2009-2020, we quantify local authoritiesâ€™ and firmsâ€™ tradeoffs to invest by modeling their decisions, cost structure, and long-run benefits from technology improvements. Investment and hiring setup costs in telecom and tech services are higher in high-access markets than in low-access markets. Counterfactual simulations show that eliminating public investment in broadband infrastructure reduces fiber access by 25 percentage points in sparse areas and 14 percentage points in dense areas in 2020. Removing public investment reduces firmsâ€™ incentives to enter, lowers long-run profits, depresses employment, and weakens private investment in telecom and tech services. A network capacity fee on tech services to fund infrastructure and decrease public investment accelerates fiber deployment but redistributes costs and reduces private investment, potentially weakening long-term innovation incentives.",
+  "keywords": "Digital infrastructure; investment; Broadband; Firm dynamics; Competition; Market structure; Product",
+  "jel": "L86 C14 C57 C63",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20415",
+    "title": "Measuring the Dynamic Effects of Building Digital Infrastructure",
+    "creationdate": "Jul 2025",
+    "revisiondate": "",
+    "number": "20415",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Jul"
+  },
+  "extracted_title": "Measuring the Dynamic Effects of Building Digital Infrastructure"
+}

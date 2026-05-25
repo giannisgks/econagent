@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026003175",
+  "author": "Khadivar, Hamed & Davis, Frederick & Khadivar, Ameneh & Stetsyuk, Ivan",
+  "doi": "10.1016/j.iref.2026.105204",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026003175.html",
+  "abstract": "This study applies machine learning models such as TabNet, XGBoost, CatBoost, Support Vector Machines, a Multilayer Perceptron, and Logistic Regression to predict takeover-rumor accuracy using a proprietary dataset of 2074 rumor articles with identifiable target firms, screened from over 30,000 news articles from January 2002 to December 2011. In the raw feature (no-PCA) specification, Logistic Regression and TabNet perform similarly. After addressing class imbalance and applying dimensionality reduction (PCA), TabNet materially outperforms Logistic Regression and delivers economically meaningful gains: A TabNet-based long-short strategy earns higher average monthly abnormal returns than a Logistic Regression strategy at both horizons, 1.148% versus 0.773% with a six-month holding period and 1.074% versus 0.841% with a one-year holding period. SHAP analyses show that abnormal returns around the rumor date and the informativeness of rumor content are the most influential predictors, consistent with market reactions reflecting real-time credibility assessments and informative narratives providing more verifiable signals of deal realization. Partial dependence patterns reveal non-linear relationships for key features, highlighting limits of purely linear specifications. Overall, the results show how interpretable machine learning can convert noisy information events into transparent credibility scores that improve prediction and decision-making in financial markets.",
+  "keywords": "Takeover rumors; Market speculation; Investment strategies; Mergers and acquisitions; Machine learni",
+  "jel": "G11 G14 G32 G34 C53",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026003175",
+    "title": "Predicting takeover rumor accuracy with machine learning",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Predicting takeover rumor accuracy with machine learning"
+}

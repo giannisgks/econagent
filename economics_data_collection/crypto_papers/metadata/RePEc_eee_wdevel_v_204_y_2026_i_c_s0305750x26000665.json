@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "World Development",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/wdevel.html",
+    "handle": "repec:eee:wdevel"
+  },
+  "status": "valid",
+  "handle": "repec:eee:wdevel:v:204:y:2026:i:c:s0305750x26000665",
+  "author": "Kumar, Abhishek & Mallick, Sushanta & Sinha, Apra",
+  "doi": "10.1016/j.worlddev.2026.107377",
+  "link": "https://ideas.repec.org/a/eee/wdevel/v204y2026ics0305750x26000665.html",
+  "abstract": "Recent developments in FinTech have made financial inclusion a policy priority across the globe. Ex-ante, it is not clear whether the effect of digital financial inclusion on households would be similar to traditional inclusion. Using data from household surveys from India, we explore the relationship between financial inclusion and transitory consumption. Our results suggest that, unlike traditional inclusion, digital financial inclusion is associated with higher transitory consumption. However, when considering the distribution of wealth, we find that the association between transitory consumption and digital financial inclusion is stronger at lower levels of wealth. Finally, we explain this heterogeneous effect of digital and traditional financial inclusion by showing that households with traditional financial inclusion experience a greater reduction in borrowing costs compared to those with digital financial inclusion. The oversensitivity of consumption due to digital inclusion highlights the need for digital literacy and policies aimed at curbing predatory and unfair lending practices.",
+  "keywords": "Traditional financial inclusion; Digital financial inclusion; Transitory consumption; Borrowing cost",
+  "jel": "G18 G21 G28",
+  "bibliographic": {
+    "handle": "eee:wdevel:v:204:y:2026:i:c:s0305750x26000665",
+    "title": "Digital financial inclusion and transitory consumption: Household-level evidence from India",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 204,
+    "download": "3"
+  },
+  "extracted_title": "Digital financial inclusion and transitory consumption: Household-level evidence from India"
+}

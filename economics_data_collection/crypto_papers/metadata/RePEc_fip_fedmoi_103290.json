@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Opportunity and Inclusive Growth Institute Working Papers",
+    "publisher": "Federal Reserve Bank of Minneapolis",
+    "link": "https://ideas.repec.org/s/fip/fedmoi.html",
+    "handle": "repec:fip:fedmoi"
+  },
+  "status": "valid",
+  "handle": "repec:fip:fedmoi:103290",
+  "author": "Christian Moser & Farzad Saidi & Benjamin Wirth & Stefanie Wolter",
+  "doi": "10.21034/iwp.128",
+  "link": "https://ideas.repec.org/p/fip/fedmoi/103290.html",
+  "abstract": "We study the distributional consequences of monetary policy-induced credit supply in the German labor market. Firms in relationships with banks that are more exposed to the introduction of negative interest rates in 2014 experience a relative contraction in credit supply, associated with lower average wages. Within firms, initially lower-paid workers are more likely to leave employment, while initially higher-paid workers see a relative decline in wages. Between firms, wages fall by more at initially higher-paying employers. Our results suggest that credit affects the distribution of wages and employment both within and between firms.",
+  "keywords": "Wages; Employment; Distribution; Credit supply; Monetary policy; Downward wage rigidity",
+  "jel": "J31 E24 J23 E51",
+  "bibliographic": {
+    "handle": "fip:fedmoi:103290",
+    "title": "Credit Supply, Firms, and Earnings Inequality",
+    "creationdate": "22 May 2026",
+    "revisiondate": "",
+    "number": "128",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "Credit Supply, Firms, and Earnings Inequality"
+}

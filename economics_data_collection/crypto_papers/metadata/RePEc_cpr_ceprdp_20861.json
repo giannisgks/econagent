@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20861",
+  "author": "Hoffmann, Florian & Vladimirov, Vladimir",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20861.html",
+  "abstract": "Impact investments that require industry-wide change often stall because firms wait for peers to move first, creating a coordination trap. We develop a theory showing a built-in conflict that aggravates this trap: insuring firms against cash-flow risk unlocks investment but exacerbates agency problems. To mitigate this tension, impact investors can target a critical mass of firms with tailored financing contracts, catalyzing competitive financing for others. Unlike uniform taxes or subsidies, optimal impact financing is firm-specific, and its cost critically depends on which firms investors target. Subsidized impact financing is best directed to smaller, less efficient, high-opportunity-cost firms, while the most promising firms are best left to conventional investors.",
+  "keywords": "Impact financing; catalytic capital",
+  "jel": "D21 D86 G23 G32 D62 Q56",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20861",
+    "title": "Impact Through Catalytic Finance",
+    "creationdate": "Nov 2025",
+    "revisiondate": "",
+    "number": "20861",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Nov"
+  },
+  "extracted_title": "Impact Through Catalytic Finance"
+}

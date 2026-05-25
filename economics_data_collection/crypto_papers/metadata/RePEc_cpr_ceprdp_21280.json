@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:21280",
+  "author": "Claessens, Stijn & Rice, Tara",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/21280.html",
+  "abstract": "Cross-border payments (XBP), particularly remittances and retail transactions, remain more costly, slower, less accessible, and less transparent than domestic payments. The continued inefficient XBP arrangements, in contrast to progress made in domestic payments using new technologies and innovative models, reflect that private actors alone cannot overcome the many market failures that hinder XBP. The most binding constraint concerns the limited interoperability which relates to the multi-sided market frictions in XBP and the institutional differences between countries. These, ultimately, only proactive and collaborative public sector efforts can overcome. Key priorities are therefore greater harmonization of standards, especially for message transmission, more effective compliance regimes, and promotion of competition.",
+  "keywords": "",
+  "jel": "E41 E42 E51 E52 E58 G21 G28",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:21280",
+    "title": "Cross-Border Payment Technologies: Innovations and Challenges",
+    "creationdate": "Mar 2026",
+    "revisiondate": "",
+    "number": "21280",
+    "length": null,
+    "download": "2",
+    "year": "2026",
+    "month": "Mar"
+  },
+  "extracted_title": "Cross-Border Payment Technologies: Innovations and Challenges"
+}

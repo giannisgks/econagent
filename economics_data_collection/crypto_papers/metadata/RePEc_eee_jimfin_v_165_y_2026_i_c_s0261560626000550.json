@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of International Money and Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jimfin.html",
+    "handle": "repec:eee:jimfin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jimfin:v:165:y:2026:i:c:s0261560626000550",
+  "author": "Dufouleur, Mathilde",
+  "doi": "10.1016/j.jimonfin.2026.103570",
+  "link": "https://ideas.repec.org/a/eee/jimfin/v165y2026ics0261560626000550.html",
+  "abstract": " This paper examines how national cryptocurrency regulations affect cross-country Bitcoin price segmentation, local prices, and traded volumes. Using daily data for 22 countries since 2013, we apply a dynamic fixed effects framework to deviations from the law of one price (LOP), controlling for country-specific barriers and global shocks. We distinguish between regulatory frameworks that enhance market functioning (e.g., securities laws, payment system integration, regulatory sandboxes), pro-innovation policies, restrictive measures (e.g., banking bans), and anti-money laundering/countering the financing of terrorism (AML/CFT) rules. Our results show that comprehensive and pro-innovation frameworks reduce price deviations from the USD benchmark, lower local prices, and increase traded volumes, while banking bans fragment markets, depress prices, and reduce volumes. AML/CFT laws exert a consistent downward effect on prices regardless of global conditions. Threshold Auto-Regressive (TAR) models further reveal that highly regulated countries—whether supportive or restrictive—are more sensitive to macro-financial factors such as capital account openness, inflation, relative traded volumes, and remittances, indicating tighter links to the broader financial system. These findings suggest that regulation not only shapes domestic market conditions but also alters the transmission of global and macro-financial shocks into cryptocurrency markets.",
+  "keywords": "Bitcoin; Cryptocurrency regulation; Price convergence; Law of one price; Financial institutions; Ant",
+  "jel": "G15 G18 E42 K22",
+  "bibliographic": {
+    "handle": "eee:jimfin:v:165:y:2026:i:c:s0261560626000550",
+    "title": "Bitcoin market segmentation and regulatory effect",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 165,
+    "download": "3"
+  },
+  "extracted_title": "Bitcoin market segmentation and regulatory effect"
+}

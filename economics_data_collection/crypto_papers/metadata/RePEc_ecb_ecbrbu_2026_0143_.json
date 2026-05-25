@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Bulletin",
+    "publisher": "European Central Bank",
+    "link": "https://ideas.repec.org/s/ecb/ecbrbu.html",
+    "handle": "repec:ecb:ecbrbu"
+  },
+  "status": "valid",
+  "handle": "repec:ecb:ecbrbu:2026:0143:",
+  "author": "Anand, Kartik & Kazinnik, Sophia & Leonello, Agnese & Panetti, Ettore",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/ecb/ecbrbu/20260143.html",
+  "abstract": "Artificial intelligence (AI) is rapidly transforming financial decision-making. To explore the implications for financial stability we ran simulation-based experiments on two different AI architectures. We found that Q-learning algorithms, a form of reinforcement learning, achieved a high degree of coordination, but were prone to bank run-like dynamics. In contrast, large language models , which rely on contextual reasoning, were less prone to such runs but generated heterogeneous and unpredictable behaviour. This suggests that AI architecture is itself a source of financial instability: algorithms operating in the same environment, pursuing the same goals, yield fundamentally different outcomes for financial stability JEL Classification: G01, G23, C63",
+  "keywords": "AI agents; coordination games; financial stability; large language models; Q-learning; strategic unc",
+  "jel": "G01  G23  C63",
+  "bibliographic": {
+    "handle": "ecb:ecbrbu:2026:0143:",
+    "title": "Financial stability in the age of artificial intelligence: the role of algorithmic architecture",
+    "year": 2026,
+    "month": null,
+    "issue": null,
+    "pages": null,
+    "journal": null,
+    "volume": 143,
+    "download": "2"
+  },
+  "extracted_title": "Financial stability in the age of artificial intelligence: the role of algorithmic architecture"
+}

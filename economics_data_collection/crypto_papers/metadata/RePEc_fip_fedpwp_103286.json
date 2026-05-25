@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Working Papers",
+    "publisher": "Federal Reserve Bank of Philadelphia",
+    "link": "https://ideas.repec.org/s/fip/fedpwp.html",
+    "handle": "repec:fip:fedpwp"
+  },
+  "status": "valid",
+  "handle": "repec:fip:fedpwp:103286",
+  "author": "Mahyar Kargar & Benjamin Lester & Semih Üslü & Pierre-Olivier Weill",
+  "doi": "10.21799/frbp.wp.2026.27",
+  "link": "https://ideas.repec.org/p/fip/fedpwp/103286.html",
+  "abstract": "We develop a model of a dealer-intermediated over-the-counter market designed to study three major changes in the structure of the U.S. corporate bond market: the increase in dealers’ balance sheet costs, the emergence of electronic trading platforms, and the growing presence of bond mutual funds and ETFs. Our model provides a unified analysis of these changes, clarifies the economic channels at play, and allows us to quantify their effects on a variety of market outcomes. Our quantitative analysis suggests that, while electronic trading significantly reduced the cost of raising capital in the corporate bond market, these gains were almost completely offset by the combined effects of balance sheet costs and changes in the demand for liquidity. We find that electronic trading also caused a meaningful decline in the bid-ask spread, whereas other changes in the market structure had little effect on transaction costs.",
+  "keywords": "Over-the-counter markets; corporate bond market liquidity; dealer intermediation; balance sheet cost",
+  "jel": "G11 G12 G14 G24 D83",
+  "bibliographic": {
+    "handle": "fip:fedpwp:103286",
+    "title": "The Evolution of the Corporate Bond Market: A Theoretical Analysis",
+    "creationdate": "21 May 2026",
+    "revisiondate": "",
+    "number": "26-27",
+    "length": "39",
+    "download": "2",
+    "year": "2026",
+    "month": "May"
+  },
+  "extracted_title": "The Evolution of the Corporate Bond Market: A Theoretical Analysis"
+}

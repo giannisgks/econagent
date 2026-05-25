@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Research Paper Series",
+    "publisher": "Gaidar Institute for Economic Policy",
+    "link": "https://ideas.repec.org/s/gai/rpaper.html",
+    "handle": "repec:gai:rpaper"
+  },
+  "status": "valid",
+  "handle": "repec:gai:rpaper:rpaper-2000-23p-1531",
+  "author": "Mikhail Matovnikov",
+  "doi": null,
+  "link": "https://ideas.repec.org/a/gai/rpaper/rpaper-2000-23p-1531.html",
+  "abstract": "This study examines the channels through which macroeconomic policy and the banking sector interact, identifying likely scenarios",
+  "keywords": "Russian economy; banking system; Bank of Russia; monetary policy",
+  "jel": "G21",
+  "bibliographic": {
+    "handle": "gai:rpaper:rpaper-2000-23p-1531",
+    "title": "The Functioning of Russia's banking system amid macroeconomic instability",
+    "year": 2000,
+    "month": null,
+    "issue": "23P",
+    "pages": "220-220",
+    "journal": null,
+    "volume": null,
+    "download": "2"
+  },
+  "extracted_title": "The Functioning of Russia's banking system amid macroeconomic instability"
+}

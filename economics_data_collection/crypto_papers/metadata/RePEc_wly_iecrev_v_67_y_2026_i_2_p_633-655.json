@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Economic Review",
+    "publisher": "Department of Economics, University of Pennsylvania and Osaka University Institute of Social and Economic Research Association",
+    "link": "https://ideas.repec.org/s/wly/iecrev.html",
+    "handle": "repec:wly:iecrev"
+  },
+  "status": "valid",
+  "handle": "repec:wly:iecrev:v:67:y:2026:i:2:p:633-655",
+  "author": "Alistair Macaulay & Chenchuan Shi",
+  "doi": "10.1111/iere.70039",
+  "link": "https://ideas.repec.org/a/wly/iecrev/v67y2026i2p633-655.html",
+  "abstract": "This paper studies how wealth and aging affect portfolio choices in a life‐cycle model with ambiguity aversion. Ambiguity aversion implies wealthier and older agents are endogenously more optimistic about risky asset returns, relative to poorer/younger agents. As life expectancy grows, old agents become even more optimistic, while young agents become more pessimistic, amplifying age gaps in portfolio composition. We find evidence for the mechanism in survey data on portfolios and subjective life expectancy. In a quantitative extension of the model, plausible life expectancy projections imply a 26% increase in the age gradient of conditional risky asset shares between 2019 and 2100.",
+  "keywords": "",
+  "jel": "D84 E21 G11 J11",
+  "bibliographic": {
+    "handle": "wly:iecrev:v:67:y:2026:i:2:p:633-655",
+    "title": "Ambiguity Aversion, Portfolio Choice, and Life Expectancy",
+    "year": 2026,
+    "month": "May",
+    "issue": "2",
+    "pages": "633-655",
+    "journal": null,
+    "volume": 67,
+    "download": "2"
+  },
+  "extracted_title": "Ambiguity Aversion, Portfolio Choice, and Life Expectancy"
+}

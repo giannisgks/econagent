@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Economics",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jfinec.html",
+    "handle": "repec:eee:jfinec"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jfinec:v:181:y:2026:i:c:s0304405x26000656",
+  "author": "Bell, Sebastian & Kakhbod, Ali & Lettau, Martin & Nazemi, Abdolreza",
+  "doi": "10.1016/j.jfineco.2026.104294",
+  "link": "https://ideas.repec.org/a/eee/jfinec/v181y2026ics0304405x26000656.html",
+  "abstract": "Machine learning methods in asset pricing are often criticized for their black box nature. We study this issue by predicting corporate bond returns using interpretable machine learning on a high-dimensional bond characteristics data set. We achieve state-of-the-art performance while maintaining an interpretable model structure, overcoming the accuracy–interpretability trade-off. The estimation uncovers nonlinear relationships and economically meaningful interactions in bond pricing, notably related to term structure and macroeconomic uncertainty. Subsample analysis reveals stronger sensitivities to these effects for small firms and long-maturity bonds. Finally, we demonstrate how interpretable models enhance transparency in portfolio construction by providing ex ante insights into portfolio composition.",
+  "keywords": "Corporate bonds; Uncertainty; Glass box machine learning; Generalized additive model; Explainable bo",
+  "jel": "G11 G12 G14 C24 C55",
+  "bibliographic": {
+    "handle": "eee:jfinec:v:181:y:2026:i:c:s0304405x26000656",
+    "title": "Glass box machine learning and corporate bond returns",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 181,
+    "download": "3"
+  },
+  "extracted_title": "Glass box machine learning and corporate bond returns"
+}

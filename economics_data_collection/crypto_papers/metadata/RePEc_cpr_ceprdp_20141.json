@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20141",
+  "author": "Karau, SÃ¶ren & Moench, Emanuel",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20141.html",
+  "abstract": "We study the implications of Bitcoin's security model for its market valuation. We identify mining shocks by exploiting exogenous variation in mining intensity using a narrative approach in a structural Vector Autoregression. While their impact on transaction speed is short-lived, mining shocks persistently affect trading volumes and market valuations, explaining up to 15 percent of Bitcoin's substantial price variation. Our findings can be rationalized in a theoretical framework where mining shocks affect the likelihood to withstand potential attacks and as such impact investor beliefs about the future state of the network and thus Bitcoinâ€™s usefulness as a means of payment.",
+  "keywords": "Bitcoin; Blockchain; Mining; Proxy var",
+  "jel": "E42 G32 L14 O16",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20141",
+    "title": "Mining Shocks, Blockchain Security, and the Value of Bitcoin",
+    "creationdate": "Apr 2025",
+    "revisiondate": "",
+    "number": "20141",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Apr"
+  },
+  "extracted_title": "Mining Shocks, Blockchain Security, and the Value of Bitcoin"
+}

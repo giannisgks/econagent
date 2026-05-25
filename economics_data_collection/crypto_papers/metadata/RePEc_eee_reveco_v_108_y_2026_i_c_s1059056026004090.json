@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026004090",
+  "author": "Feng, Luya & Xie, Yiqun & Wang, Yangyang & Li, Donghui",
+  "doi": "10.1016/j.iref.2026.105296",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026004090.html",
+  "abstract": "This study investigates the effect of government-led informatization on labor investment efficiency. We leverage the staggered rollout of national Pilot Zones for the Integration of Informatization and Industrialization (PZII) between 2009 and 2011 as an exogenous shock to industrial digitalization. Our results show that policy-driven informatization significantly improves firms’ labor investment efficiency, with the effect being particularly strong among firms that overinvest in labor. Mechanism analyses suggest that the PZII initiative shapes a conducive urban environment for business development, thereby fostering better information governance, greater technological innovation, and complementary capital investment at the firm level. The effects are stronger for firms located in cities with a more skilled labor force or operating in industries with fierce competition. We further find that this initiative upgrades firms’ human capital structure and that the resulting efficiency gains translate into superior resource allocation, increased competitiveness, and higher firm valuation. Collectively, our findings illuminate how digitally oriented industrial policies can optimize labor investment decisions and advance long-term economic objectives.",
+  "keywords": "Information technology; Labor investment efficiency; Technological innovation; Internal information ",
+  "jel": "O33 M51 L16",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026004090",
+    "title": "Does informatization improve labor investment efficiency? Evidence from China’s IT and industrial integration pilot zones",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Does informatization improve labor investment efficiency? Evidence from China’s IT and industrial integration pilot zones"
+}

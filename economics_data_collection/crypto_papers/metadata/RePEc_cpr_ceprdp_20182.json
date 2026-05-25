@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20182",
+  "author": "Adalid, Ramon & Ferrari, Alessandro & Hannon, Andrew & Lane, Philip & Velasco, Sofia",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20182.html",
+  "abstract": "The role of monetary analysis at the ECB has evolved over the past several decades, expanding from a narrow focus on the quantity of money towards a comprehensive assessment of monetary policy transmission and the credit creation process. This natural evolution was driven by the vulnerabilities of the transmission mechanism unveiled by the global financial crisis and the sovereign debt crisis, along with the need to better understand the new transmission channels set in motion by unconventional monetary policy. The move has also been facilitated by the increased availability of granular data and a parallel expansion in computation capacity. For these reasons, monetary analysis plays a central role at a central bank like the ECB which, as part of a data-dependent approach, has monetary policy transmission as a key element of its reaction function. We illustrate this role by discussing how monetary analysis contributed to the assessment of financing conditions during the pandemic, how it informed the diagnosis of the 2021-2022 surges in inflation, and how it contributed to the calibration of the tightening cycle. Finally, we explore some of the challenges that monetary analysis may face in the years to come.",
+  "keywords": "",
+  "jel": "E42 E52",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20182",
+    "title": "Modern Monetary Analysis",
+    "creationdate": "Apr 2025",
+    "revisiondate": "",
+    "number": "20182",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Apr"
+  },
+  "extracted_title": "Modern Monetary Analysis"
+}

@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Services Research",
+    "publisher": "Springer;Western Finance Association",
+    "link": "https://ideas.repec.org/s/kap/jfsres.html",
+    "handle": "repec:kap:jfsres"
+  },
+  "status": "valid",
+  "handle": "repec:kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00461-1",
+  "author": "Anastasia Cozarenco & Steven Ongena",
+  "doi": "10.1007/s10693-025-00461-1",
+  "link": "https://ideas.repec.org/a/kap/jfsres/v69y2026i1d10.1007_s10693-025-00461-1.html",
+  "abstract": " This paper introduces the special issue of the Journal of Financial Services Research titled “Social and Environmental Financial Services: Where do we Stand?” which highlights recent advancements in social and environmental finance. We draw on five contributions that collectively expand our understanding of how targeted financial interventions, disclosure practices, and regulatory frameworks affect inclusion, firm performance, and sustainability. The social finance papers emphasize the importance of microfinance “plus” services, subsidized lending, and tax incentive programs in increasing access to financing and promoting development. The environmental finance papers examine how banks’ environmental disclosures and the European Union Taxonomy affect credit allocation and pricing. By bridging the social and environmental dimensions, this introduction outlines the emerging challenges, regulatory shifts, and directions for further research to create more integrated and impact-oriented financial services.",
+  "keywords": "Social finance; Environmental finance; Sustainable finance; Climate change; Financial inclusion; Inn",
+  "jel": "G21 G23 L21 L31 O50 P36",
+  "bibliographic": {
+    "handle": "kap:jfsres:v:69:y:2026:i:1:d:10.1007_s10693-025-00461-1",
+    "title": "Social and Environmental Financial Services: Where Do We Stand?",
+    "year": 2026,
+    "month": "April",
+    "issue": "1",
+    "pages": "1-16",
+    "journal": null,
+    "volume": 69,
+    "download": "3"
+  },
+  "extracted_title": "Social and Environmental Financial Services: Where Do We Stand?"
+}

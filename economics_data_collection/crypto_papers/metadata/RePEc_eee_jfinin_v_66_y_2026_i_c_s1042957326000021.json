@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Journal of Financial Intermediation",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/jfinin.html",
+    "handle": "repec:eee:jfinin"
+  },
+  "status": "valid",
+  "handle": "repec:eee:jfinin:v:66:y:2026:i:c:s1042957326000021",
+  "author": "Casu, Barbara & Chiaramonte, Laura & Cucinelli, Doriana",
+  "doi": "10.1016/j.jfi.2026.101195",
+  "link": "https://ideas.repec.org/a/eee/jfinin/v66y2026ics1042957326000021.html",
+  "abstract": "We evaluate the joint impact of structural liquidity regulation and unconventional monetary policy on Eurozone banks’ lending. Using an extensive bank-level quarterly dataset from 2008 to 2020, we study the introduction of the Net Stable Funding Ratio (NSFR) under Basel III and the European Central Bank’s Longer-Term Refinancing Operations (LTROs) and Targeted LTROs (TLTROs). We find that while the NSFR had no effect on aggregate lending, it led to an increase in short-term lending and a reduction in long-term lending, consistent with lower maturity transformation. LTRO participation is associated with higher medium- and long-term lending, and our results indicate that this effect is conditional on banks’ structural liquidity positions: banks with rising NSFRs were able to use LTRO and TLTRO funding to sustain long-term credit supply. These findings suggest that central bank liquidity interventions can mitigate the adjustment costs of tighter liquidity regulation during the transition period, enabling banks close to regulatory compliance to maintain longer-maturity lending.",
+  "keywords": "Bank lending; Basel III; Liquidity regulation; Unconventional monetary policy",
+  "jel": "G01 G21",
+  "bibliographic": {
+    "handle": "eee:jfinin:v:66:y:2026:i:c:s1042957326000021",
+    "title": "Bank lending, liquidity regulation and unconventional monetary policies in the Eurozone",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 66,
+    "download": "3"
+  },
+  "extracted_title": "Bank lending, liquidity regulation and unconventional monetary policies in the Eurozone"
+}

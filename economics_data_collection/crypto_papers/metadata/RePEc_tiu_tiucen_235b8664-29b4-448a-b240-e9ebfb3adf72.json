@@ -1,0 +1,28 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "Discussion Paper",
+    "publisher": "Tilburg University, Center for Economic Research",
+    "link": "https://ideas.repec.org/s/tiu/tiucen.html",
+    "handle": "repec:tiu:tiucen"
+  },
+  "status": "valid",
+  "handle": "repec:tiu:tiucen:235b8664-29b4-448a-b240-e9ebfb3adf72",
+  "author": "Carli, Francesco & Cecchi, Francesco & Fritz, Manuela & Lensink, Robert & Uras, Burak",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/tiu/tiucen/235b8664-29b4-448a-b240-e9ebfb3adf72.html",
+  "abstract": "&quot; We study the effects of asymmetric joint liability on peer monitoring, moral hazard, and default in microfinance. We develop a structural model of group lending under moral hazard and test its implications in a lab-in-the-field experiment with microfinance clients in urban Bolivia. The model shows that symmetric joint liability contracts can weaken incentives for peer monitoring and lead to coordinated defaults. By designating one group member as a lead borrower with differential interest rates, asymmetric joint liability restores monitoring incentives and mitigates moral hazard. Consistent with the model, experimental evidence shows that asymmetric joint liability contracts increase peer monitoring and loan repayment, particularly among borrowers who find joint liability acceptable.&quot;<br><small>(This abstract was borrowed from another version of this item.)</small>",
+  "keywords": "microfinance; asymmetric joint liability; group leader; peer monitoring; strategic default; lab-in-t",
+  "jel": "C7 G21",
+  "bibliographic": {
+    "handle": "tiu:tiucen:235b8664-29b4-448a-b240-e9ebfb3adf72",
+    "title": "Reviving Joint Liability Contracts: Asymmetric Joint Liability Loans and Moral Hazard",
+    "creationdate": "2026",
+    "revisiondate": "",
+    "number": "2026-007",
+    "length": null,
+    "download": "2",
+    "year": "2026"
+  },
+  "extracted_title": "Reviving Joint Liability Contracts: Asymmetric Joint Liability Loans and Moral Hazard"
+}

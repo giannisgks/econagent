@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "Hequation Review",
+    "publisher": "Hequation",
+    "link": "https://ideas.repec.org/s/heq/heqrev.html",
+    "handle": "repec:heq:heqrev"
+  },
+  "status": "valid",
+  "handle": "repec:heq:heqrev:v1y2026i2a2",
+  "author": "Olaniyi Evans",
+  "doi": "10.6084/m9.figshare.32340861",
+  "link": "https://ideas.repec.org/a/heq/heqrev/v1y2026i2a2.html",
+  "abstract": "Financial services across the Global South are being structurally reorganised. Embedded finance and artificial intelligence are dismantling the bank-as-destination model, inserting credit, payments and insurance into the ambient layer of digital commerce. Drawing on comparative evidence from Southeast Asia, Latin America and Africa, this note examines the structural drivers, regulatory architectures and investment implications of this transition. The central finding is that technology amplifies institutional quality: where governance is credible and public digital infrastructure is sound, embedded finance generates genuine inclusion; where it is absent, it deepens dependency.",
+  "keywords": "Embedded finance; digital public infrastructure; AI-driven credit; financial inclusion; Global South",
+  "jel": "F36 O33 O16 G28 G21",
+  "bibliographic": {
+    "handle": "heq:heqrev:v1y2026i2a2",
+    "title": "When the Platform Becomes the Bank: Embedded Finance, Artificial Intelligence, and the Politics of Inclusion in the Global South",
+    "year": 2026,
+    "month": null,
+    "issue": "2",
+    "pages": "7-12",
+    "journal": null,
+    "volume": 1,
+    "download": "2"
+  },
+  "extracted_title": "When the Platform Becomes the Bank: Embedded Finance, Artificial Intelligence, and the Politics of Inclusion in the Global South"
+}

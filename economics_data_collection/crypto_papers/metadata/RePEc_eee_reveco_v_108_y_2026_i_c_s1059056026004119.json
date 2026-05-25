@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "article",
+    "name": "International Review of Economics & Finance",
+    "publisher": "Elsevier",
+    "link": "https://ideas.repec.org/s/eee/reveco.html",
+    "handle": "repec:eee:reveco"
+  },
+  "status": "valid",
+  "handle": "repec:eee:reveco:v:108:y:2026:i:c:s1059056026004119",
+  "author": "Tang, Qiang & Xu, Kui & Zou, Mengqi & Huo, Lihua",
+  "doi": "10.1016/j.iref.2026.105298",
+  "link": "https://ideas.repec.org/a/eee/reveco/v108y2026ics1059056026004119.html",
+  "abstract": "The global rise of Financial Technology (FinTech) is transforming the economic landscape by deeply integrating finance and technology. Against this backdrop, how to cultivate new quality productive forces to achieve high-quality and sustainable development has become a globally significant frontier issue. Drawing on the experience of China, this study explores the impact of FinTech development on corporate new quality productive forces and its underlying mechanisms. The study finds that FinTech development significantly enhances corporate new quality productive forces, a core conclusion that remains robust after a series of rigorous tests. Mechanism analysis indicates that this effect is primarily achieved by improving market resource allocation efficiency, alleviating corporate financing constraints, and stimulating corporate innovation vitality. Heterogeneity tests reveal that the enhancing effect of FinTech development on corporate new quality productive forces is more pronounced in environments with higher market competition, among non-state-owned enterprises, within smaller-scale firms, and in regions with lower levels of marketization. Theoretically, this study expands the research paradigm concerning the theoretical conceptualization and driving factors of corporate new quality productive forces. Practically, it provides empirical evidence from a major emerging market economy for optimizing the development pathways of FinTech globally, promoting its deep integration with the real economy, empowering high-quality development of the real economy, and fostering advanced productive forces.",
+  "keywords": "FinTech development; Corporate new quality productive forces; Market resources allocation; Financing",
+  "jel": "D61 G21 G23 O33",
+  "bibliographic": {
+    "handle": "eee:reveco:v:108:y:2026:i:c:s1059056026004119",
+    "title": "Can FinTech empower companies to develop corporate new quality productive forces? Evidence from Chinese listed companies",
+    "year": 2026,
+    "month": null,
+    "issue": "C",
+    "pages": null,
+    "journal": null,
+    "volume": 108,
+    "download": "3"
+  },
+  "extracted_title": "Can FinTech empower companies to develop corporate new quality productive forces? Evidence from Chinese listed companies"
+}

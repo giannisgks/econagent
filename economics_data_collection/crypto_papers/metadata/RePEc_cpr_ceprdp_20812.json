@@ -1,0 +1,29 @@
+{
+  "series": {
+    "type": "paper",
+    "name": "CEPR Discussion Papers",
+    "publisher": "Centre for Economic Policy Research",
+    "link": "https://ideas.repec.org/s/cpr/ceprdp.html",
+    "handle": "repec:cpr:ceprdp"
+  },
+  "status": "valid",
+  "handle": "repec:cpr:ceprdp:20812",
+  "author": "Genc, Egemen & Moench, Emanuel & Pazarbasi, Altan",
+  "doi": null,
+  "link": "https://ideas.repec.org/p/cpr/ceprdp/20812.html",
+  "abstract": "Using equity mutual fund holdings and transactions, we show that managers actively tilt toward high-beta stocks when monetary policy is contractionary and short rates rise. This â€œreaching for betaâ€ is persistent, elevates sector-wide net buying of high-beta stocks, and attracts fund inflows under tighter policy. It raises funds' raw but not risk-adjusted returns and induces temporary stock-level price pressure that subsequently reverts. We show that reaching for beta is consistent with fund managers counteracting investor outflows by boosting expected returns. Unlike reaching for yield in bonds, tighter policy increases risk-taking in equities, revealing a beta channel of monetary policy transmission.",
+  "keywords": "Risk-shifting",
+  "jel": "E44 G11 G12 G23",
+  "bibliographic": {
+    "handle": "cpr:ceprdp:20812",
+    "title": "Reaching for Beta",
+    "creationdate": "Nov 2025",
+    "revisiondate": "",
+    "number": "20812",
+    "length": null,
+    "download": "2",
+    "year": "2025",
+    "month": "Nov"
+  },
+  "extracted_title": "Reaching for Beta"
+}
